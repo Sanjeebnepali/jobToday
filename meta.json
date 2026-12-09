@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-08T20:09:04.519232+00:00",
-  "total_jobs": 1116,
-  "live_count": 1116,
+  "last_updated": "2026-12-09T05:23:43.902004+00:00",
+  "total_jobs": 1098,
+  "live_count": 1098,
   "retained_count": 0,
   "retention_hours": 10,
   "sources": {
@@ -10,8 +10,8 @@
       "matched": 15
     },
     "WeWorkRemotely": {
-      "scanned": 521,
-      "matched": 521
+      "scanned": 520,
+      "matched": 520
     },
     "Arbeitnow": {
       "scanned": 300,
@@ -30,8 +30,8 @@
       "matched": 100
     },
     "Himalayas": {
-      "scanned": 100,
-      "matched": 100
+      "scanned": 83,
+      "matched": 83
     },
     "Hacker News": {
       "scanned": 25,
