@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-15T04:46:48.803321+00:00",
+  "last_updated": "2026-12-16T00:58:07.289608+00:00",
   "total_jobs": 1129,
   "live_count": 1129,
   "retained_count": 0,
   "retention_hours": 10,
   "sources": {
     "Remotive": {
-      "scanned": 12,
-      "matched": 12
+      "scanned": 11,
+      "matched": 11
     },
     "WeWorkRemotely": {
-      "scanned": 541,
-      "matched": 541
+      "scanned": 540,
+      "matched": 540
     },
     "Arbeitnow": {
       "scanned": 300,
@@ -22,8 +22,8 @@
       "matched": 50
     },
     "Working Nomads": {
-      "scanned": 38,
-      "matched": 38
+      "scanned": 40,
+      "matched": 40
     },
     "RemoteOK": {
       "scanned": 100,
