@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-20T07:48:07.090196+00:00",
-  "total_jobs": 1066,
-  "live_count": 1066,
+  "last_updated": "2026-12-20T14:12:32.198810+00:00",
+  "total_jobs": 1067,
+  "live_count": 1067,
   "retained_count": 0,
   "retention_hours": 10,
   "sources": {
     "Remotive": {
-      "scanned": 13,
-      "matched": 13
+      "scanned": 14,
+      "matched": 14
     },
     "WeWorkRemotely": {
       "scanned": 478,
