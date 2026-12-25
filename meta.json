@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-24T21:10:49.083422+00:00",
-  "total_jobs": 987,
-  "live_count": 987,
+  "last_updated": "2026-12-25T02:17:01.991905+00:00",
+  "total_jobs": 972,
+  "live_count": 972,
   "retained_count": 0,
   "retention_hours": 10,
   "sources": {
@@ -30,8 +30,8 @@
       "matched": 100
     },
     "Himalayas": {
-      "scanned": 98,
-      "matched": 98
+      "scanned": 83,
+      "matched": 83
     },
     "Hacker News": {
       "scanned": 25,
