@@ -1,6 +1,6 @@
 window.JOB_DATA = {
   "meta": {
-    "last_updated": "2026-12-29T00:53:07.112102+00:00",
+    "last_updated": "2026-12-29T07:58:48.041757+00:00",
     "total_jobs": 919,
     "live_count": 919,
     "retained_count": 0,
@@ -11,8 +11,8 @@ window.JOB_DATA = {
         "matched": 10
       },
       "WeWorkRemotely": {
-        "scanned": 342,
-        "matched": 342
+        "scanned": 332,
+        "matched": 332
       },
       "Arbeitnow": {
         "scanned": 300,
@@ -31,8 +31,8 @@ window.JOB_DATA = {
         "matched": 100
       },
       "Himalayas": {
-        "scanned": 88,
-        "matched": 88
+        "scanned": 98,
+        "matched": 98
       },
       "Hacker News": {
         "scanned": 25,
@@ -41,6 +41,3790 @@ window.JOB_DATA = {
     }
   },
   "jobs": [
+    {
+      "id": "arbeitnow:pic-layout-engineer-aachen-154938",
+      "title": "PIC Layout Engineer (f/m/d)",
+      "company": "Black Semiconductor GmbH",
+      "location": "Aachen, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/pic-layout-engineer-aachen-154938",
+      "tags": "Design Enablement Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About us We see the semiconductor industry as a realm of possibility. We see opportunity. We see the profound impact that our graphene solutions will have in transforming the industry. We invite you to join us in…",
+      "posted_date": 1798526417,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
+      "title": "Senior Data Engineer - Data Platform & Analytics (m/f/x) - Based in Germany",
+      "company": "Cara Care",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/cara-care/remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
+      "tags": "Health Wellness and Fitness Remote Full time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full time",
+      "excerpt": "Cara Care, a digital health company backed by Bayer AG, is on a mission to improve people’s digestive health through technology. As we expand our product portfolio and modernize our platform, we’re looking for a…",
+      "posted_date": 1798525219,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:system-engineer-100-remote-worms-344675",
+      "title": "🇩🇪 System Engineer (m/w/d) – 100% Remote",
+      "company": "Powerprozesse",
+      "location": "Worms",
+      "url": "https://www.arbeitnow.com/jobs/companies/powerprozesse/system-engineer-100-remote-worms-344675",
+      "tags": "Internet and software professional Full-time permanent mid",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full-time permanent, mid",
+      "excerpt": "Jede Hausverwaltung, die zu uns wechselt, hat bisher anders gearbeitet: mit einem alten Verwaltungsprogramm, Ordnern voller Dokumente, einer Telefonanlage und ein paar Excel-Listen. Du sorgst dafür, dass sie gut bei uns…",
+      "posted_date": 1798525207,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:it-systemadministrator-100-remote-worms-218843",
+      "title": "🇩🇪 IT-Systemadministrator (m/w/d) – 100% Remote",
+      "company": "Powerprozesse",
+      "location": "Worms",
+      "url": "https://www.arbeitnow.com/jobs/companies/powerprozesse/it-systemadministrator-100-remote-worms-218843",
+      "tags": "Internet and software professional Full-time permanent mid",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full-time permanent, mid",
+      "excerpt": "Jede Hausverwaltung, die zu uns wechselt, hat bisher anders gearbeitet: mit einem alten Verwaltungsprogramm, Ordnern voller Dokumente, einer Telefonanlage und ein paar Excel-Listen. Du sorgst dafür, dass sie gut bei uns…",
+      "posted_date": 1798525207,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:director-tiktok-shop-social-commerce-dach-frankfurt-am-main-98581",
+      "title": "Director - TikTok Shop (Social Commerce) DACH (m/f/d)",
+      "company": "Sharkninjaoperatingllc",
+      "location": "Frankfurt am Main",
+      "url": "https://www.arbeitnow.com/jobs/companies/sharkninjaoperatingllc/director-tiktok-shop-social-commerce-dach-frankfurt-am-main-98581",
+      "tags": "30000 - DTC Digital Experience",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;About Us&lt;/span&gt;&lt;/strong&gt;&lt;span…",
+      "posted_date": 1798516516,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-product-engineer-germany-275520",
+      "title": "Product Engineer",
+      "company": "Reversinglabs",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520",
+      "tags": "Research Computer Software Remote Full time mid-senior",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full time, mid-senior",
+      "excerpt": "At ReversingLabs, we provide the world’s largest threat intelligence repository to protect software development and power advanced security solutions, keeping leading cybersecurity organizations and Fortune 500…",
+      "posted_date": 1798514414,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:it-support-engineer-end-user-computing-support-ratingen-87979",
+      "title": "IT Support Engineer - End User Computing Support",
+      "company": "Future Cloud Technologies",
+      "location": "Ratingen",
+      "url": "https://www.arbeitnow.com/jobs/companies/future-cloud-technologies/it-support-engineer-end-user-computing-support-ratingen-87979",
+      "tags": "Helpdesk Freelancer / independent contractor (freiberufler / selbstständiger) freelance entry",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Freelancer / independent contractor (freiberufler / selbstständiger), freelance, entry",
+      "excerpt": "IT Support Engineer - End User Computing Support Future Cloud Technologies delivers specialized IT services and consulting from its Ratingen office, providing dedicated infrastructure and end-user support for growing…",
+      "posted_date": 1798507833,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:manager-of-data-science-analytics-money-movement-and-revenue-streams-berlin-203150",
+      "title": "Manager of Data Science & Analytics, Money Movement and Revenue Streams",
+      "company": "Vinteden",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/vinteden/manager-of-data-science-analytics-money-movement-and-revenue-streams-berlin-203150",
+      "tags": "Data Science & Analytics",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;Brief info about Vinted&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt; &lt;p data-renderer-start-pos=&quot;1796&quot;&gt;Our mission is to make second-hand the…",
+      "posted_date": 1798505717,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:projektleiterin-dc-berlin-164380",
+      "title": "Projektleiter:in DC (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/projektleiterin-dc-berlin-164380",
+      "tags": "Installation PV Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:zimmermannin-berlin-184701",
+      "title": "Zimmermann:in (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/zimmermannin-berlin-184701",
+      "tags": "Installation PV Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:gerustbaumeisterin-berlin-258063",
+      "title": "Gerüstbaumeister:in (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/gerustbaumeisterin-berlin-258063",
+      "tags": "Installation PV Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:dachdeckerin-berlin-11652",
+      "title": "Dachdecker:in (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/dachdeckerin-berlin-11652",
+      "tags": "Installation PV Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:zimmermannmeisterin-berlin-235660",
+      "title": "Zimmermannmeister:in (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/zimmermannmeisterin-berlin-235660",
+      "tags": "Installation PV Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:gerustbauerin-berlin-367198",
+      "title": "Gerüstbauer:in (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/gerustbauerin-berlin-367198",
+      "tags": "Installation PV Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:dachdeckermeisterin-berlin-335281",
+      "title": "Dachdeckermeister:in (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/dachdeckermeisterin-berlin-335281",
+      "tags": "Installation PV Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:analyst-cgo-office-berlin-257574",
+      "title": "Analyst CGO Office  (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/analyst-cgo-office-berlin-257574",
+      "tags": "Headquarter Growth Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:intern-strategic-projects-business-operations-berlin-250937",
+      "title": "Intern Strategic Projects & Business Operations (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-strategic-projects-business-operations-berlin-250937",
+      "tags": "Installation PV Intern",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Intern",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:praktikantin-fur-strategische-projekte-business-analytics-berlin-237760",
+      "title": "Praktikant:in für Strategische Projekte & Business Analytics (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/praktikantin-fur-strategische-projekte-business-analytics-berlin-237760",
+      "tags": "Installation PV Intern",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Intern",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:intern-automation-ai-data-analytics-berlin-400764",
+      "title": "Intern – Automation, AI & Data Analytics (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-automation-ai-data-analytics-berlin-400764",
+      "tags": "Installation PV Intern",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Intern",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:growth-intern-berlin-227568",
+      "title": "Growth Intern (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/growth-intern-berlin-227568",
+      "tags": "Installation PV Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:associate-strategy-cgo-office-berlin-464063",
+      "title": "Associate Strategy & CGO Office (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/associate-strategy-cgo-office-berlin-464063",
+      "tags": "Installation Wärmepumpe Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-forward-deployed-google-workspace-engineer-berlin-307839",
+      "title": "Senior Forward Deployed Google Workspace Engineer (m/f/d)",
+      "company": "Zoi",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/zoi/senior-forward-deployed-google-workspace-engineer-berlin-307839",
+      "tags": "Forward Deployed Engineer Mid fulltime permanent",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Mid, fulltime permanent",
+      "excerpt": "YOUR BRILLIANT FUTURE IN TECH IS NOW&nbsp; Welcome to the world of Zoi! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don't just advise: we…",
+      "posted_date": 1798504299,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:fde-data-berlin-209295",
+      "title": "FDE Data  (m/f/d)",
+      "company": "Zoi",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/zoi/fde-data-berlin-209295",
+      "tags": "Forward Deployed Engineer Mid fulltime permanent",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Mid, fulltime permanent",
+      "excerpt": "YOUR BRILLIANT FUTURE IN TECH IS NOW Welcome to the world of Zoi! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don't just advise: we implement,…",
+      "posted_date": 1798504299,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-senior-product-engineer-germany-76337",
+      "title": "Senior Product Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-76337",
+      "tags": "Product Remote Experienced fulltime permanent",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Experienced, fulltime permanent",
+      "excerpt": "Senior Product Engineer (m/f/x)&nbsp; Location: EU/UK&nbsp; (Remote)&nbsp; EUR 70,000 – EUR 100,000&nbsp; &nbsp; Who You’ll Work For : &nbsp; &nbsp; At Makersite, we're pioneering the future of sustainable product…",
+      "posted_date": 1798504294,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-strategic-account-manager-public-sector-karlsruhe-285781",
+      "title": "Strategic Account Manager Public Sector (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-285781",
+      "tags": "Core Cluster Sales Remote Experienced fulltime permanent",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Experienced, fulltime permanent",
+      "excerpt": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum…",
+      "posted_date": 1798504291,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:deal-strategy-associate-emea-london-110590",
+      "title": "Deal Strategy Associate, EMEA",
+      "company": "Profound",
+      "location": "London, England",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/profound/deal-strategy-associate-emea-london-110590",
+      "tags": "Finance Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Profound is the fastest-growing AI marketing platform, used by 20% of the Fortune 500 including Comcast, Estée Lauder, and Walmart, and innovators like Ramp, MongoDB, and Figma. It is where marketing teams do the work:…",
+      "posted_date": 1798526418,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:associate-director-earned-media-37856",
+      "title": "Associate Director (Earned Media)",
+      "company": "Realchemistry",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/realchemistry/associate-director-earned-media-37856",
+      "tags": "Integrated Communications",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of…",
+      "posted_date": 1798516517,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-account-executive-fund-administration-vc-pe-london-442277",
+      "title": "(Senior) Account Executive | Fund Administration | VC & PE",
+      "company": "bunch",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/bunch/senior-account-executive-fund-administration-vc-pe-london-442277",
+      "tags": "Commercial Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure, AI-powered workflows and expert fund services. If you…",
+      "posted_date": 1798515620,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:revenue-operations-manager-london-303565",
+      "title": "Revenue Operations Manager  - London",
+      "company": "Perk",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/perk/revenue-operations-manager-london-303565",
+      "tags": "Sales Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About Us Perk (formerly TravelPerk) is the intelligent platform for travel and spend management. Built to tackle the time-consuming, manual work that gets in the way of real work, our tools automate everything from…",
+      "posted_date": 1798515616,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:account-executive-london-63155",
+      "title": "Account Executive",
+      "company": "SumUp",
+      "location": "London, England, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sumup/account-executive-london-63155",
+      "tags": "",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "&nbsp; &nbsp; &nbsp; About the team Join our high-energy team in London and help us bring smarter payment solutions to growing businesses across the UK and Europe. At SumUp, we're on a mission to empower merchants by…",
+      "posted_date": 1798508733,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:principal-consultant-supply-chain-security-141578",
+      "title": "Principal Consultant - Supply Chain Security",
+      "company": "Controlplane",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/controlplane/principal-consultant-supply-chain-security-141578",
+      "tags": "Engineering",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "&lt;p&gt;&lt;strong&gt;Report To:&lt;/strong&gt; Head of Delivery and Operations&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Employment Status:&lt;/strong&gt; Full Time&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Salary:&lt;/strong&gt; Up to…",
+      "posted_date": 1798505718,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:principal-ai-security-consultant-397183",
+      "title": "Principal AI Security Consultant",
+      "company": "Controlplane",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/controlplane/principal-ai-security-consultant-397183",
+      "tags": "Engineering",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "&lt;p&gt;&lt;strong&gt;Report To:&lt;/strong&gt; Consulting Delivery Manager &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Employment Status:&lt;/strong&gt; Full Time&lt;/p&gt;…",
+      "posted_date": 1798505718,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-ad-sales-manager-agency-sales-uk-london-89397",
+      "title": "Senior Ad Sales Manager, Agency Sales (UK)",
+      "company": "Vinteden",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/vinteden/senior-ad-sales-manager-agency-sales-uk-london-89397",
+      "tags": "Business & Commercial",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;Brief info about Vinted&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt; &lt;p data-renderer-start-pos=&quot;1796&quot;&gt;Our mission is to make second-hand the…",
+      "posted_date": 1798505717,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-it-support-specialist-london-178371",
+      "title": "(Senior) IT Support Specialist",
+      "company": "Lyft",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lyft/senior-it-support-specialist-london-178371",
+      "tags": "All Talent Team Access",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "&lt;p&gt;Lyft started with a single ride in San Francisco in 2012. Today, we’re a global mobility platform shaping the future of transportation. We connect millions of riders and drivers across North America and Europe,…",
+      "posted_date": 1798505716,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:engineering-performance-manager-aldgate-80731",
+      "title": "Engineering Performance Manager",
+      "company": "Cloudscaler",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cloudscaler/engineering-performance-manager-aldgate-80731",
+      "tags": "Delivery Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Engineering Performance Manager Team: Consulting (front office) Reports to: Chief Consulting Officer Line management: Up to 40 Academy and Cloud Engineers Location: London/Hybrid. Some travel to client sites and…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:resourcing-pmo-coordinator-aldgate-167309",
+      "title": "Resourcing & PMO Coordinator",
+      "company": "Cloudscaler",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cloudscaler/resourcing-pmo-coordinator-aldgate-167309",
+      "tags": "Delivery Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Role: Resourcing &amp; PMO Coordinator Team: Delivery Reports to: Chief Consulting Officer Salary: £30,000 to £34,000 About Cloudscaler Cloudscaler is a rapidly growing cloud consultancy. We partner with ambitious…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:treasury-operations-analyst-london-245326",
+      "title": "Treasury Operations Analyst",
+      "company": "Taptapsend",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/taptapsend/treasury-operations-analyst-london-245326",
+      "tags": "Treasury Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Role Taptap Send is seeking a highly organised and motivated individual to join our Treasury Operations team and help us grow our business. In this role, you will report to the Director of Payments and touch all aspects…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:analytics-engineer-london-161912",
+      "title": "Analytics Engineer",
+      "company": "Taptapsend",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/taptapsend/analytics-engineer-london-161912",
+      "tags": "Finance Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Tired of being told “that’s not your scope”? Plenty of good analysts hit the same wall: you query the data but never build the pipelines, you’re boxed into one lane, and more scope means waiting your turn. Here, it’s…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-people-operations-manager-london-180553",
+      "title": "Senior People Operations Manager",
+      "company": "Taptapsend",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/taptapsend/senior-people-operations-manager-london-180553",
+      "tags": "People Operations Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Senior enough for the hardest conversation in the building. Hands-on enough to build what comes next. Most senior People roles focus on either strategic decision-making or operational delivery. This one gives you both.…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:customer-success-manager-bristol-493231",
+      "title": "Customer Success Manager",
+      "company": "Legal 500",
+      "location": "Bristol",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/customer-success-manager-bristol-493231",
+      "tags": "Commercial Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About Legal 500 Legal 500 is a global legal market research, data and intelligence business. Our research helps corporate clients make informed decisions about legal representation and gives law firms insight into their…",
+      "posted_date": 1798504811,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:staff-product-manager-agentic-experience-paris-288659",
+      "title": "Staff Product Manager, Agentic Experience",
+      "company": "Photoroom",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/photoroom/staff-product-manager-agentic-experience-paris-288659",
+      "tags": "R&D Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About us Founded in 2019 and part of Y Combinator’s Summer 2020 cohort, Photoroom is the leading AI photo and video solution for e-commerce, helping businesses sell at first sight. Backed by Series B funding, we’ve…",
+      "posted_date": 1798526417,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-backend-engineer-django-paris-369567",
+      "title": "Senior Backend Engineer - (Django)",
+      "company": "Photoroom",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/photoroom/senior-backend-engineer-django-paris-369567",
+      "tags": "R&D Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About us Founded in 2019 and part of Y Combinator’s Summer 2020 cohort, Photoroom is the leading AI photo and video solution for e-commerce, helping businesses sell at first sight. Backed by Series B funding, we’ve…",
+      "posted_date": 1798526417,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-product-manager-self-serve-api-paris-241086",
+      "title": "Senior Product Manager, Self-Serve API",
+      "company": "Photoroom",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/photoroom/senior-product-manager-self-serve-api-paris-241086",
+      "tags": "R&D Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About us Founded in 2019 and part of Y Combinator’s Summer 2020 cohort, Photoroom is the leading AI photo and video solution for e-commerce, helping businesses sell at first sight. Backed by Series B funding, we’ve…",
+      "posted_date": 1798526417,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:stagiaire-ingenieure-production-wissous-284569",
+      "title": "Stagiaire ingénieur(e) production",
+      "company": "Isembard",
+      "location": "Wissous",
+      "url": "https://www.arbeitnow.fr/jobs/companies/isembard/stagiaire-ingenieure-production-wissous-284569",
+      "tags": "Production Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "À propos d’Isembard Isembard reconstruit la capacité industrielle grâce à un réseau connecté d’usines. Nous réunissons des personnes qualifiées, des machines-outils de pointe et notre propre logiciel, MasonOS, pour…",
+      "posted_date": 1798515616,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:pre-sales-sales-engineer-paris-france-marseille-france-bordeaux-france-nantes-france-strasbourg-france-lyon-france-62469",
+      "title": "Pre-Sales / Sales Engineer",
+      "company": "Alan",
+      "location": "Paris, France; Marseille, France; Bordeaux, France; Nantes, France; Strasbourg, France; Lyon, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/pre-sales-sales-engineer-paris-france-marseille-france-bordeaux-france-nantes-france-strasbourg-france-lyon-france-62469",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:account-executive-small-businesses-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-fr-319987",
+      "title": "Account Executive 🇫🇷 (Small Businesses)",
+      "company": "Alan",
+      "location": "Paris, France; Bordeaux, France; Lyon, France; Marseille, France; Biarritz, France; Nantes, France; Annecy, France; Lille, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/account-executive-small-businesses-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-fr-319987",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:account-executive-small-businesses-paris-france-52023",
+      "title": "Account Executive 🇫🇷 (Small Businesses)",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/account-executive-small-businesses-paris-france-52023",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:partnership-manager-accountant-sector-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-fr-38050",
+      "title": "Partnership Manager - Accountant Sector",
+      "company": "Alan",
+      "location": "Paris, France; Bordeaux, France; Lyon, France; Marseille, France; Biarritz, France; Nantes, France; Annecy, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/partnership-manager-accountant-sector-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-fr-38050",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:partnership-manager-accountant-sector-paris-france-426736",
+      "title": "Partnership Manager - Accountant Sector",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/partnership-manager-accountant-sector-paris-france-426736",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:account-executive-mid-market-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-france-24228",
+      "title": "Account Executive 🇫🇷 (Mid-market)",
+      "company": "Alan",
+      "location": "Paris, France; Bordeaux, France; Lyon, France; Marseille, France; Biarritz, France; Nantes, France; Annecy, France; Lille, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/account-executive-mid-market-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-france-24228",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:sales-planning-strategy-paris-france-brussels-belgium-barcelona-spain-126708",
+      "title": "Sales Planning & Strategy",
+      "company": "Alan",
+      "location": "Paris, France; Brussels, Belgium; Barcelona, Spain",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/sales-planning-strategy-paris-france-brussels-belgium-barcelona-spain-126708",
+      "tags": "Business Strategy & Operations Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:sales-planning-strategy-paris-france-153232",
+      "title": "Sales Planning & Strategy",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/sales-planning-strategy-paris-france-153232",
+      "tags": "Business Strategy & Operations Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:marketing-operations-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-france-madrid-spain-90256",
+      "title": "Marketing Operations",
+      "company": "Alan",
+      "location": "Paris, France; Bordeaux, France; Lyon, France; Marseille, France; Biarritz, France; Nantes, France; Annecy, France; Madrid, Spain; Barcelona, Spain",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/marketing-operations-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-france-madrid-spain-90256",
+      "tags": "Business Strategy & Operations Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-revenue-ops-paris-france-37025",
+      "title": "Senior Revenue Ops",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/senior-revenue-ops-paris-france-37025",
+      "tags": "Business Strategy & Operations Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:sales-team-lead-bdr-small-mid-market-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-288833",
+      "title": "Sales Team Lead (BDR / Small / Mid-market)",
+      "company": "Alan",
+      "location": "Paris, France; Bordeaux, France; Lyon, France; Marseille, France; Biarritz, France; Nantes, France; Annecy, France; Lille, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/sales-team-lead-bdr-small-mid-market-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-288833",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:sales-team-lead-bdr-small-mid-market-paris-france-428228",
+      "title": "Sales Team Lead (BDR / Small / Mid-market)",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/sales-team-lead-bdr-small-mid-market-paris-france-428228",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:key-account-manager-public-sector-paris-france-161670",
+      "title": "Key Account Manager - Public Sector",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/key-account-manager-public-sector-paris-france-161670",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:bid-tender-manager-paris-france-27272",
+      "title": "Bid & Tender Manager",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/bid-tender-manager-paris-france-27272",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:key-account-manager-paris-france-360765",
+      "title": "Key Account Manager 🇫🇷",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/key-account-manager-paris-france-360765",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:key-account-manager-paris-france-lyon-france-marseille-france-bordeaux-france-annecy-france-140563",
+      "title": "Key Account Manager 🇫🇷",
+      "company": "Alan",
+      "location": "Paris, France; Bordeaux, France; Marseille, France; Annecy, France; Lyon, France;",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/key-account-manager-paris-france-lyon-france-marseille-france-bordeaux-france-annecy-france-140563",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:inbound-sales-paris-france-357730",
+      "title": "Inbound Sales 🇫🇷",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/inbound-sales-paris-france-357730",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:enterprise-account-executive-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-france-lille-33395",
+      "title": "Enterprise Account Executive",
+      "company": "Alan",
+      "location": "Paris, France; Bordeaux, France; Lyon, France; Marseille, France; Biarritz, France; Nantes, France; Annecy, France; Lille, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/enterprise-account-executive-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-france-lille-33395",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:marketing-operations-paris-france-390073",
+      "title": "Marketing Operations",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/marketing-operations-paris-france-390073",
+      "tags": "Business Strategy & Operations Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:enterprise-account-executive-paris-france-262338",
+      "title": "Enterprise Account Executive",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/enterprise-account-executive-paris-france-262338",
+      "tags": "Sales 🇫🇷 Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait.…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:gtm-associate-paris-320786",
+      "title": "GTM Associate - Paris",
+      "company": "Legora",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/legora/gtm-associate-paris-320786",
+      "tags": "Go To Market (GTM) Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About Us Legora is redefining how legal work gets done. Not built for lawyers, built with them. We work alongside the world’s best legal teams, who expect excellence, precision, and speed, and we hold ourselves to the…",
+      "posted_date": 1798504812,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:spontaneous-application-other-roles-paris-278965",
+      "title": "Spontaneous Application - Other Roles",
+      "company": "Owkin",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/owkin/spontaneous-application-other-roles-paris-278965",
+      "tags": "Future Opportunities Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About us Owkin is an agentic AI company pioneering Biological Artificial Superintelligence to solve problems in biology where human researchers alone have failed. Owkin builds K Pro - an AI scientist for pharmaceutical…",
+      "posted_date": 1798504810,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:spontaneous-application-engineering-paris-349134",
+      "title": "Spontaneous Application - Engineering",
+      "company": "Owkin",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/owkin/spontaneous-application-engineering-paris-349134",
+      "tags": "Future Opportunities Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About us Owkin is an agentic AI company pioneering Biological Artificial Superintelligence to solve problems in biology where human researchers alone have failed. Owkin builds K Pro - an AI scientist for pharmaceutical…",
+      "posted_date": 1798504810,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:spontaneous-application-biomedical-paris-111708",
+      "title": "Spontaneous Application - Biomedical",
+      "company": "Owkin",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/owkin/spontaneous-application-biomedical-paris-111708",
+      "tags": "Future Opportunities Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About us Owkin is an agentic AI company pioneering Biological Artificial Superintelligence to solve problems in biology where human researchers alone have failed. Owkin builds K Pro - an AI scientist for pharmaceutical…",
+      "posted_date": 1798504810,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:ingenieur-agronome-nouvelle-aquitaine-marmande-102379",
+      "title": "Ingénieur Agronome /nouvelle aquitaine",
+      "company": "NEXORIA TALENT",
+      "location": "marmande, Nouvelle-Aquitaine, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/nexoria-talent/ingenieur-agronome-nouvelle-aquitaine-marmande-102379",
+      "tags": "Experienced fulltime permanent",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Experienced, fulltime permanent",
+      "excerpt": "Dans le cadre du développement d’une exploitation de production de framboises sous serre (hors-sol, destinée à l’export vers le marché européen), nous recherchons un spécialiste de la culture des fruits rouges pour…",
+      "posted_date": 1798504293,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:ingenieur-agronome-pays-de-la-loire-marmande-312167",
+      "title": "Ingénieur Agronome /pays de la loire",
+      "company": "NEXORIA TALENT",
+      "location": "marmande, Nouvelle-Aquitaine, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/nexoria-talent/ingenieur-agronome-pays-de-la-loire-marmande-312167",
+      "tags": "Experienced fulltime permanent",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Experienced, fulltime permanent",
+      "excerpt": "Dans le cadre du développement d’une exploitation de production de framboises sous serre (hors-sol, destinée à l’export vers le marché européen), nous recherchons un spécialiste de la culture des fruits rouges pour…",
+      "posted_date": 1798504293,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:ingenieur-agronome-angers-55491",
+      "title": "ingénieur agronome /angers",
+      "company": "NEXORIA TALENT",
+      "location": "angers, Pays de la Loire, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/nexoria-talent/ingenieur-agronome-angers-55491",
+      "tags": "Experienced fulltime permanent",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Experienced, fulltime permanent",
+      "excerpt": "Dans le cadre du développement d’une exploitation de production de framboises sous serre (hors-sol, destinée à l’export vers le marché européen), nous recherchons un spécialiste de la culture des fruits rouges pour…",
+      "posted_date": 1798504293,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:customer-success-specialist-paris-320053",
+      "title": "Customer Success Specialist",
+      "company": "Payflows",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/payflows/customer-success-specialist-paris-320053",
+      "tags": "Product Mid fulltime permanent",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Mid, fulltime permanent",
+      "excerpt": "AI is rewriting how enterprises run. Payflows is the platform making it happen. The world’s largest companies are held back by complexity — disconnected systems, slow approvals, and manual workflows across Finance,…",
+      "posted_date": 1798504290,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:customer-success-manager-paris-114954",
+      "title": "Customer Success Manager",
+      "company": "Payflows",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/payflows/customer-success-manager-paris-114954",
+      "tags": "Product Manager fulltime permanent",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Manager, fulltime permanent",
+      "excerpt": "AI is rewriting how enterprises run. Payflows is the platform making it happen. The world’s largest companies are held back by complexity — disconnected systems, slow approvals, and manual workflows across Finance,…",
+      "posted_date": 1798504290,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:head-of-internal-control-operational-risk-cdi-f-h-paris-7455",
+      "title": "Head of Internal Control, Operational Risk - CDI (F/H)",
+      "company": "Lemonway",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/head-of-internal-control-operational-risk-cdi-f-h-paris-7455",
+      "tags": "Experienced fulltime permanent",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Experienced, fulltime permanent",
+      "excerpt": "Lemonway est un établissement de paiement européen agréé, qui accompagne les marketplaces et les plateformes de crowdfunding dans plus de 29 pays. Nous fournissons des services de paiement sécurisés, conformes et…",
+      "posted_date": 1798504290,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-cloud-security-engineer-amsterdam-netherlands-414752",
+      "title": "Senior Cloud Security Engineer",
+      "company": "Manychat",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/manychat/senior-cloud-security-engineer-amsterdam-netherlands-414752",
+      "tags": "Technology Full Time",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "WHO WE ARE 🌍 Creating content that resonates is great — turning that attention into growth is even better. That's what Manychat does. Our AI-powered automations help creators and brands engage with audiences across…",
+      "posted_date": 1798515619,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:talent-acquisition-specialist-12-months-ftc-amsterdam-146321",
+      "title": "Talent Acquisition Specialist (12 months FTC)",
+      "company": "Vinteden",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/talent-acquisition-specialist-12-months-ftc-amsterdam-146321",
+      "tags": "People",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;Brief info about Vinted&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt; &lt;p data-renderer-start-pos=&quot;1796&quot;&gt;Our mission is to make second-hand the…",
+      "posted_date": 1798505717,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-design-engineer-design-system-amsterdam-281121",
+      "title": "Senior Design Engineer, Design System",
+      "company": "Vinteden",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/senior-design-engineer-design-system-amsterdam-281121",
+      "tags": "Design",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;Brief info about Vinted&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt; &lt;p data-renderer-start-pos=&quot;1796&quot;&gt;Our mission is to make second-hand the…",
+      "posted_date": 1798505717,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "arbeitnow:lead-data-scientist-vinted-go-carrier-technology-amsterdam-251582",
+      "title": "Lead Data Scientist, Vinted Go Carrier Technology",
+      "company": "Vinteden",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/lead-data-scientist-vinted-go-carrier-technology-amsterdam-251582",
+      "tags": "Data Science & Analytics",
+      "source": "Arbeitnow",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;Brief info about Vinted&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt; &lt;p data-renderer-start-pos=&quot;1796&quot;&gt;Our mission is to make second-hand the…",
+      "posted_date": 1798505717,
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:168408",
+      "title": "Implementation Support Specialist",
+      "company": "SmithRx",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168408-implementation-support-specialist",
+      "tags": "Project & Program Management Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Who We Are: SmithRx is a rapidly growing, venture-backed Health-Tech company. Our mission is to disrupt the expensive and inefficient Pharmacy Benefit Management (PBM) sector by building a next-generation drug…",
+      "posted_date": "2026-12-29T04:35:13+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172991",
+      "title": "Affirm Bank Treasury Manager",
+      "company": "Affirm",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172991-affirm-bank-treasury-manager",
+      "tags": "Finance & Accounting Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Finance team The Finance team…",
+      "posted_date": "2026-12-29T04:18:23+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172989",
+      "title": "Customer Success Manager",
+      "company": "AssetWatch",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172989-customer-success-manager",
+      "tags": "Customer Support & Success Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "AssetWatch serves global manufacturers by powering manufacturing uptime through the delivery of an unparalleled condition monitoring experience, with a passion to care about the assets our customers care for every day.…",
+      "posted_date": "2026-12-29T04:17:51+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172988",
+      "title": "Affirm Bank Strategic Finance Lead",
+      "company": "Affirm",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172988-affirm-bank-strategic-finance-lead",
+      "tags": "Finance & Accounting Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Finance team The Finance team…",
+      "posted_date": "2026-12-29T04:17:50+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172986",
+      "title": "Business Development Representative",
+      "company": "AssetWatch",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172986-business-development-representative-2",
+      "tags": "Business Development Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "AssetWatch serves global manufacturers by powering manufacturing uptime through the delivery of an unparalleled condition monitoring experience, with a passion to care about the assets our customers care for every day.…",
+      "posted_date": "2026-12-29T04:17:30+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172985",
+      "title": "Social Media Contractor, Participant Community",
+      "company": "dscout",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172985-social-media-contractor-participant-community",
+      "tags": "Marketing & Sales Contract",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Contract",
+      "excerpt": "At Dscout , we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare (Aya, Headspace),…",
+      "posted_date": "2026-12-29T04:17:28+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172984",
+      "title": "Affirm Bank Enterprise Risk Management Manager",
+      "company": "Affirm",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172984-affirm-bank-enterprise-risk-management-manager",
+      "tags": "Finance & Accounting Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Role Reports to the Bank…",
+      "posted_date": "2026-12-29T04:17:27+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172982",
+      "title": "Senior Paid Search Manager",
+      "company": "Launch Potato",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172982-senior-paid-search-manager",
+      "tags": "Marketing & Sales Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "WHO ARE WE? Launch Potato is the discovery and conversion company. We reach tens of millions of people every month through our brands, including FinanceBuzz , All About Cookies , and OnlyInYourState . We turn that…",
+      "posted_date": "2026-12-29T04:17:25+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172981",
+      "title": "B2B Growth Marketing Manager – Industrial/SaaS",
+      "company": "AssetWatch",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172981-b2b-growth-marketing-manager-industrial-saas",
+      "tags": "Marketing & Sales Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "AssetWatch serves global manufacturers by powering manufacturing uptime through the delivery of an unparalleled condition monitoring experience, with a passion to care about the assets our customers care for every day.…",
+      "posted_date": "2026-12-29T04:17:24+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172979",
+      "title": "Sr. Associate Business Development Director I",
+      "company": "ICON plc",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172979-sr-associate-business-development-director-i-2",
+      "tags": "Business Development Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "ICON Prime is seeking an entrepreneurial, high-impact Associate Business Development Director to expand our defense business across the military services, from military construction (MILCON) to defense technology…",
+      "posted_date": "2026-12-29T04:17:22+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172978",
+      "title": "Senior Collections Specialist",
+      "company": "dscout",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172978-senior-collections-specialist",
+      "tags": "Finance & Accounting Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Dscout , we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare (Aya, Headspace),…",
+      "posted_date": "2026-12-29T04:17:20+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172977",
+      "title": "Affirm Bank Accounting Lead",
+      "company": "Affirm",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172977-affirm-bank-accounting-lead",
+      "tags": "Finance & Accounting Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Finance team The Finance team…",
+      "posted_date": "2026-12-29T04:17:19+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:168648",
+      "title": "Dispatch Specialist",
+      "company": "Solari, Inc.",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168648-dispatch-specialist",
+      "tags": "Healthcare & Medical Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Job Details: The Job/What You’ll Do: The Dispatch Specialist I is responsible for managing dispatch functions for crisis line services. The Dispatch Specialist is responsible for facilitating, tracking, and ensuring…",
+      "posted_date": "2026-12-29T04:15:12+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:168877",
+      "title": "Electrical Assessor II",
+      "company": "CannonDesign",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168877-electrical-assessor-ii",
+      "tags": "Product & Operations Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "The Opportunity: Facility Optimization Solutions, LLC (FOS), is a subsidiary of CannonDesign . At FOS, it’s all about the people. We’re constantly growing, and that’s where this new opportunity comes in. This role is…",
+      "posted_date": "2026-12-29T03:30:13+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172975",
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "GitLab",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/172975-data-scientist-enterprise-analytics",
+      "tags": "Data Science & Analytics Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…",
+      "posted_date": "2026-12-29T03:20:40+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172974",
+      "title": "Head of Business Development, LATAM",
+      "company": "OpenAI",
+      "location": "Brazil",
+      "url": "https://jobicy.com/jobs/172974-head-of-business-development-latam-2",
+      "tags": "Business Development Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "About the Role The Head of Business Development, LATAM will lead OpenAI ’s regional BD strategy and execution. You will serve as the single-threaded point of contact for regional leadership across the full Business…",
+      "posted_date": "2026-12-29T03:20:25+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172973",
+      "title": "Enterprise Core Sales Engineer - France",
+      "company": "Samsara",
+      "location": "France",
+      "url": "https://jobicy.com/jobs/172973-enterprise-core-sales-engineer-france-2",
+      "tags": "Sales Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop…",
+      "posted_date": "2026-12-29T03:20:23+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172972",
+      "title": "Candidate Experience Specialist, Contractor (AUS)",
+      "company": "GitLab",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/172972-candidate-experience-specialist-contractor-aus-2",
+      "tags": "HR & Recruiting Contract",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Contract",
+      "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…",
+      "posted_date": "2026-12-29T03:18:11+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172970",
+      "title": "Enterprise Core Sales Engineer - DACH",
+      "company": "Samsara",
+      "location": "Germany",
+      "url": "https://jobicy.com/jobs/172970-enterprise-core-sales-engineer-dach-2",
+      "tags": "Sales Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop…",
+      "posted_date": "2026-12-29T03:17:54+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172969",
+      "title": "Manager, Business Development - Poland",
+      "company": "Banyan Software",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/172969-manager-business-development-poland-2",
+      "tags": "Business Development Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. With a buy-grow-and-hold-for-life approach and a permanent capital base, Banyan…",
+      "posted_date": "2026-12-29T03:17:53+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172968",
+      "title": "Senior Data Engineer",
+      "company": "WOO X",
+      "location": "APAC",
+      "url": "https://jobicy.com/jobs/172968-senior-data-engineer",
+      "tags": "Data Science & Analytics Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "About WOO X WOO X is a global centralised crypto trading platform offering spot and perpetual futures trading. With roots in quantitative trading, we focus on the details that matter to traders: liquidity, execution…",
+      "posted_date": "2026-12-29T03:17:51+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172967",
+      "title": "Sr. Customer Success Manager",
+      "company": "Firework",
+      "location": "Bulgaria,  Romania",
+      "url": "https://jobicy.com/jobs/172967-sr-customer-success-manager",
+      "tags": "Customer Support & Success Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "About Firework Join Firework – Where Innovation Meets Impact Firework is revolutionizing connected commerce with the world’s most advanced and largest AI-powered video commerce platform, trusted by global brands and…",
+      "posted_date": "2026-12-29T03:17:49+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172966",
+      "title": "Sales Development Representative (Permanent work from home)",
+      "company": "Lightspeed Commerce",
+      "location": "Philippines",
+      "url": "https://jobicy.com/jobs/172966-sales-development-representative-permanent-work-from-home-2",
+      "tags": "Sales Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Hi there! Thanks for stopping by 👋 Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We have bike enthusiasts, foodies, video game heroes, dog and…",
+      "posted_date": "2026-12-29T03:17:48+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172965",
+      "title": "Support Engineer (APAC - Weekends)",
+      "company": "Supabase",
+      "location": "APAC",
+      "url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2",
+      "tags": "Technical Support Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are…",
+      "posted_date": "2026-12-29T03:17:46+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172964",
+      "title": "Enterprise Account Executive, CEE",
+      "company": "Horizon3.ai",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/172964-enterprise-account-executive-cee-2",
+      "tags": "Sales Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them.…",
+      "posted_date": "2026-12-29T03:17:44+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:171943",
+      "title": "Manager, Network Contracting",
+      "company": "Oscar",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171943-manager-network-contracting",
+      "tags": "Healthcare & Medical Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Oscar is hiring a Manager to join our Network Contracting Team. About the role: The Manager, Network Contracting &amp; Services is responsible for managing a team of individuals who support specific healthcare providers…",
+      "posted_date": "2026-12-29T02:30:12+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172963",
+      "title": "QA/Test Engineer",
+      "company": "Oddball",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172963-qa-test-engineer",
+      "tags": "QA & Testing Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that…",
+      "posted_date": "2026-12-29T02:17:21+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172961",
+      "title": "Full Stack Engineer",
+      "company": "Oddball",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172961-full-stack-engineer-3",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that…",
+      "posted_date": "2026-12-29T02:17:06+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "jobicy:172960",
+      "title": "Staff product designer",
+      "company": "Nivoda",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172960-staff-product-designer",
+      "tags": "Web, UI & UX Design Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "About Nivoda Nivoda is the operating system for the global jewellery industry. Our B2B marketplace connects diamond, gemstone, melee, bridal, and ready-to-wear jewellery businesses across 70+ countries, giving…",
+      "posted_date": "2026-12-29T02:17:05+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172958",
+      "title": "Front End Accessibility Engineer",
+      "company": "Oddball",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172958-front-end-accessibility-engineer",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that…",
+      "posted_date": "2026-12-29T02:16:47+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Frontend"
+      ]
+    },
+    {
+      "id": "jobicy:172957",
+      "title": "Senior Product Manager, Pricing",
+      "company": "Nivoda",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172957-senior-product-manager-pricing",
+      "tags": "Product & Operations Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "About Nivoda Nivoda is the operating system for the global jewellery industry. Our marketplace connects jewellers with suppliers of diamonds, gemstones, melee and finished jewellery in 70+ countries, with more than…",
+      "posted_date": "2026-12-29T02:16:45+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172955",
+      "title": "Digital Solutions Architect",
+      "company": "Oddball",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172955-digital-solutions-architect",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that…",
+      "posted_date": "2026-12-29T02:16:43+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172954",
+      "title": "Product Marketing Manager",
+      "company": "Aurora Solar",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172954-product-marketing-manager",
+      "tags": "Marketing & Sales Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "About Aurora Solar Aurora is on a mission to create a future of solar for all. Our award-winning software puts the power of data and technology into the hands of every solar professional to make solar adoption simple…",
+      "posted_date": "2026-12-29T02:16:42+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172952",
+      "title": "Senior Product Marketing Manager",
+      "company": "Nivoda",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172952-senior-product-marketing-manager",
+      "tags": "Marketing & Sales Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "About Nivoda Nivoda is the global B2B marketplace for diamonds and jewellery, operating in more than 70 countries. We connect jewellers with suppliers, and a serious credit business underpins the platform. Our…",
+      "posted_date": "2026-12-29T02:16:13+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172948",
+      "title": "Data Engineer",
+      "company": "Oddball",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172948-data-engineer",
+      "tags": "Data Science & Analytics Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that…",
+      "posted_date": "2026-12-29T02:16:11+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172947",
+      "title": "Mid-Market Account Executive",
+      "company": "Aurora Solar",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172947-mid-market-account-executive",
+      "tags": "Sales Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "About Aurora Solar Aurora is on a mission to create a future of solar for all. Our award-winning software puts the power of data and technology into the hands of every solar professional to make solar adoption simple…",
+      "posted_date": "2026-12-29T02:16:10+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172944",
+      "title": "Senior Product Manager - Growth",
+      "company": "Nivoda",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172944-senior-product-manager-growth",
+      "tags": "Product & Operations Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Senior Product Manager — Growth 🚀 About Nivoda Nivoda is a fast-growing B2B marketplace transforming the global diamond and gemstone industry. We connect thousands of suppliers and retailers across 100+ countries,…",
+      "posted_date": "2026-12-29T02:16:08+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:165320",
+      "title": "Manager, Government Pricing",
+      "company": "Model N",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/165320-manager-government-pricing",
+      "tags": "Finance & Accounting Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who…",
+      "posted_date": "2026-12-29T02:00:12+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:165151",
+      "title": "Senior Product Manager – Agentic Platform",
+      "company": "PointClickCare",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/165151-senior-product-manager-agentic-platform",
+      "tags": "Product & Operations Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "Job Title: Senior Product Manager – Agentic Platform Location: USA – Remote **Travel to Office expectations** For Remote Roles : If this role is remote, there will be in-office events that will require travel to and…",
+      "posted_date": "2026-12-29T01:25:10+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172943",
+      "title": "Senior Software Engineer, Fullstack (Repayments UX)",
+      "company": "Affirm",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/172943-senior-software-engineer-fullstack-repayments-ux",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Repayment UX Engineering team is…",
+      "posted_date": "2026-12-29T01:21:24+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "jobicy:172942",
+      "title": "Senior Software Engineer, Fullstack (International Accelerator)",
+      "company": "Affirm",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/172942-senior-software-engineer-fullstack-international-accelerator",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The International Accelerator…",
+      "posted_date": "2026-12-29T01:21:08+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "jobicy:172940",
+      "title": "Senior Software Engineer, Backend (International Payments)",
+      "company": "Affirm",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/172940-senior-software-engineer-backend-international-payments",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. At Affirm, we exist for the moments…",
+      "posted_date": "2026-12-29T01:20:44+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jobicy:172938",
+      "title": "Senior Software Engineer, Backend (Identity International)",
+      "company": "Affirm",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/172938-senior-software-engineer-backend-identity-international",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Affirm’s Identity team is…",
+      "posted_date": "2026-12-29T01:20:42+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jobicy:172936",
+      "title": "Senior Software Engineer, Back-end, (Fraud)",
+      "company": "Affirm",
+      "location": "Spain",
+      "url": "https://jobicy.com/jobs/172936-senior-software-engineer-back-end-fraud",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Fraud Engineering organization…",
+      "posted_date": "2026-12-29T01:20:25+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jobicy:172934",
+      "title": "Senior Software Engineer, Back-end (Fraud)",
+      "company": "Affirm",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/172934-senior-software-engineer-back-end-fraud-2",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Fraud Engineering organization…",
+      "posted_date": "2026-12-29T01:20:23+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jobicy:172932",
+      "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
+      "company": "Affirm",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/172932-senior-software-engineer-backend-card-integrations-and-payments-experience",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. We are reinventing credit cards in the…",
+      "posted_date": "2026-12-29T01:18:07+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jobicy:172930",
+      "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+      "company": "Affirm",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/172930-senior-software-engineer-backend-analytics-engineering-eu",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Engineering team The…",
+      "posted_date": "2026-12-29T01:18:05+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jobicy:172928",
+      "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
+      "company": "Affirm",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/172928-senior-site-reliability-engineer-sre-platform-reliability",
+      "tags": "DevOps & Infrastructure Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Site Reliability Engineering at Affirm…",
+      "posted_date": "2026-12-29T01:17:43+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172926",
+      "title": "Senior Product Manager",
+      "company": "Affirm",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/172926-senior-product-manager",
+      "tags": "Product & Operations Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Affirm is reinventing credit to make it…",
+      "posted_date": "2026-12-29T01:17:42+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jobicy:172924",
+      "title": "Senior Manager, Software Engineering (Card)",
+      "company": "Affirm",
+      "location": "Spain",
+      "url": "https://jobicy.com/jobs/172924-senior-manager-software-engineering-card",
+      "tags": "Software Engineering Full-Time",
+      "source": "Jobicy",
+      "salary": "",
+      "employment_type": "Full-Time",
+      "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Engineering team The…",
+      "posted_date": "2026-12-29T01:17:40+00:00",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:qima:Commercial Excellence Manager",
+      "title": "Commercial Excellence Manager",
+      "company": "QIMA",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/qima",
+      "tags": "Commercial-Excellence-Manager Sales-Operations-Manager Sales-Enablement-Manager Revenue-Operations-Manager Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "The purpose of the Commercial Excellence Manager is to raise the commercial effectiveness of QIMA Consumer Products: how well our people sell, how consistently we run the sales process and manage the funnel, how we use…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:stanley-consultants:Senior Electrical Engineer - Transmission",
+      "title": "Senior Electrical Engineer - Transmission",
+      "company": "Stanley Consultants",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/stanley-consultants",
+      "tags": "Electrical-Engineer Transmission-Engineer Power-Systems-Engineer High-Voltage-Engineer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Stanley Consultants is an award-winning and industry-leading global consulting engineering firm, with an unmatched commitment to culture, values, and ethics.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:angeheuert-gmbh-personalberatung:Sales Development Representative (m/w/d) B2B Akquise, steile Karriere",
+      "title": "Sales Development Representative (m/w/d) B2B Akquise, steile Karriere",
+      "company": "ANGEHEUERT GmbH Personalberatung",
+      "location": "Switzerland",
+      "url": "https://himalayas.app/jobs/angeheuert-gmbh-personalberatung",
+      "tags": "Sales-Development-Representative Business-Development-Representative Lead-Generation-Specialist Sales-Prospecting Entry-level Full Time",
+      "source": "Himalayas",
+      "salary": "CHF 65k – CHF 65k",
+      "employment_type": "Full Time",
+      "excerpt": "Als Sales Development Representative (m|w|d) bringst du die Mobilität von morgen auf den Schweizer Markt.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Junior"
+      ]
+    },
+    {
+      "id": "himalayas:allata:AI Architect",
+      "title": "AI Architect",
+      "company": "Allata",
+      "location": "Argentina",
+      "url": "https://himalayas.app/jobs/allata",
+      "tags": "AI-Architect AI-Engineer Software-Architect Quality-Assurance-Architect Test-Automation-Architect Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Allata is a global consulting and technology services firm founded in 2016, with 350+ employees across the US, India, and Argentina.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:banco-topazio:Gerente Comercial",
+      "title": "Gerente Comercial",
+      "company": "Banco Topázio",
+      "location": "Brazil",
+      "url": "https://himalayas.app/jobs/banco-topazio",
+      "tags": "Commercial-Manager Sales-Manager Banking-Sales-Management Business-Development-Manager Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Estamos em busca de um(a) Gerente Comercial para fazer parte de um time comprometido e de alta performance, disposto a ajudar o cliente a construir o futuro do seu negócio.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:southland-industries:Senior Technology Analyst - Stratus",
+      "title": "Senior Technology Analyst - Stratus",
+      "company": "Southland Industries",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/southland-industries",
+      "tags": "Technology-Analyst Technical-Support-Specialist Application-Support-Specialist Desktop-Support-Engineer Software-Support-Engineer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$93k – $143k",
+      "employment_type": "Full Time",
+      "excerpt": "Position Summary The Senior Technology Analyst - Stratus provides advanced technical support for Stratus, Revit and other design technology applications used by Southland's engineering, detailing, BIM, AEC/VDC, and…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:oasis-health-partners:Implementation Coordinator",
+      "title": "Implementation Coordinator",
+      "company": "Oasis Health Partners",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/oasis-health-partners",
+      "tags": "Implementation-Coordinator Implementation-Manager Program-Manager Project-Manager Healthcare-Operations-Manager Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "$75k – $90k",
+      "employment_type": "Full Time",
+      "excerpt": "Who You Are You are passionate about improving local primary care.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:simplyright-gmbh:Homeoffice: Sales Consultant (m/w/d) | Fixgehalt + Erfolgsprovision",
+      "title": "Homeoffice: Sales Consultant (m/w/d) | Fixgehalt + Erfolgsprovision",
+      "company": "Simplyright GmbH",
+      "location": "Turkey",
+      "url": "https://himalayas.app/jobs/simplyright-gmbh",
+      "tags": "Sales-Consultant Sales Account-Executive Inside-Sales-Representative Mid-level Contractor",
+      "source": "Himalayas",
+      "salary": "EUR 2k – EUR 2k",
+      "employment_type": "Contractor",
+      "excerpt": "Wichtig: Diese Position richtet sich ausschließlich an Bewerber:innen mit Wohnsitz in der Türkei.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:red-amigo-dal-s-a-p-i-de-c-v-s-o-f-o-m-e-n-r:Data Scientist",
+      "title": "Data Scientist",
+      "company": "Red Amigo DAL S.A.P.I. de C.V. S.O.F.O.M. E.N.R",
+      "location": "Mexico",
+      "url": "https://himalayas.app/jobs/red-amigo-dal-s-a-p-i-de-c-v-s-o-f-o-m-e-n-r",
+      "tags": "Data-Scientist Machine-Learning-Scientist Applied-Scientist Quantitative-Analyst Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Acerca de Konfío Somos una empresa de tecnología financiera (Fintech) en México que ha ayudado a más de 70 mil clientes a hacer realidad sus proyectos y objetivos.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:micro1:Tax Practitioner, Federal Individual Income Tax (CPA/EA/Tax Attorney)",
+      "title": "Tax Practitioner, Federal Individual Income Tax (CPA/EA/Tax Attorney)",
+      "company": "micro1",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/micro1",
+      "tags": "CPA-Tax-Professional Tax-Professional US-Tax-Accountant CPA-Tax-Accountant Private-Client-Tax-Specialist Tax-Accountant Individual-Tax-Services Mid-level Senior Contractor",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Contractor",
+      "excerpt": "Role Title: Tax Practitioner, Federal Individual Income Tax (CPA/EA/Tax Attorney) Role Type: Contractor Location: Remote micro1 is engaging Tax Practitioners, Federal Individual Income Tax (CPA/EA/Tax Attorney)s to…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:centurylink:Lead Operations Engineer - Public Sector (Remote, US)",
+      "title": "Lead Operations Engineer - Public Sector (Remote, US)",
+      "company": "CenturyLink",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/centurylink",
+      "tags": "Operations-Engineer Site-Reliability-Engineer Observability-Engineer DevOps-Engineer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$106k – $155k",
+      "employment_type": "Full Time",
+      "excerpt": "Lumen is the trusted network for the AI‑powered world, connecting people, data, and applications through our expansive fiber network and connected ecosystem.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:senati:A006 Docente de Robótica educativa y Programación para niños - Modalidad Virtual",
+      "title": "A006 Docente de Robótica educativa y Programación para niños - Modalidad Virtual",
+      "company": "SENATI",
+      "location": "Peru",
+      "url": "https://himalayas.app/jobs/senati",
+      "tags": "Programming-Instructor Robotics-Education Technology-Teacher Children's-Program-Educator Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "SENATI, institución líder en formación tecnológica y certificada como Great Place to Work® Perú, se encuentra en búsqueda del mejor talento para ocupar la posición de Docente de Programación y Tecnología…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:die-tierversicherer:Bezahltes Pflichtpraktikum Vertrieb / Sales (m/w/d) mit Perspektive auf eine Wer",
+      "title": "Bezahltes Pflichtpraktikum Vertrieb / Sales (m/w/d) mit Perspektive auf eine Wer",
+      "company": "Die Tierversicherer",
+      "location": "Germany",
+      "url": "https://himalayas.app/jobs/die-tierversicherer",
+      "tags": "Sales Telesales-Representative Sales-Development-Representative Entry-level Intern",
+      "source": "Himalayas",
+      "salary": "EUR 500 – EUR 800",
+      "employment_type": "Intern",
+      "excerpt": "Du bist aktuell Student:in eines Bachelor- oder Masterstudiengangs und möchtest möglichst viel über KI-gestützten Vertrieb, digitale Prozesse & Sales lernen?",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Junior"
+      ]
+    },
+    {
+      "id": "himalayas:southland-industries:Lead Technology Analyst - Stratus",
+      "title": "Lead Technology Analyst - Stratus",
+      "company": "Southland Industries",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/southland-industries",
+      "tags": "Technology-Analyst Business-Systems-Analyst Systems-Analyst Technical-Project-Manager Software-Project-Manager Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$103k – $157k",
+      "employment_type": "Full Time",
+      "excerpt": "Position Summary The Lead Technology Analyst - Stratus serves as the primary liaison between business stakeholders and external development partners to deliver custom technology solutions supporting Southland's design,…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:allcares:Senior Sales Development Representative",
+      "title": "Senior Sales Development Representative",
+      "company": "AllCares",
+      "location": "Jersey, South Africa, United Kingdom",
+      "url": "https://himalayas.app/jobs/allcares",
+      "tags": "Sales-Development-Representative Business-Development-Representative Outbound-Sales-Representative Lead-Generation-Specialist Senior Contractor",
+      "source": "Himalayas",
+      "salary": "GBP 45k – GBP 55k",
+      "employment_type": "Contractor",
+      "excerpt": "About Firstlight Firstlight is a software group serving the private wealth sector.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:lithic:Senior Software Engineer, Card Authorization",
+      "title": "Senior Software Engineer, Card Authorization",
+      "company": "Lithic",
+      "location": "Czechia, Netherlands, Poland, United States",
+      "url": "https://himalayas.app/jobs/lithic",
+      "tags": "Software-Engineer Backend-Engineer Payments-Engineer FinTech-Engineer Anti-Fraud-Engineer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$160k – $200k",
+      "employment_type": "Full Time",
+      "excerpt": "Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "himalayas:pearson:Specialist, Project Management",
+      "title": "Specialist, Project Management",
+      "company": "Pearson",
+      "location": "India",
+      "url": "https://himalayas.app/jobs/pearson",
+      "tags": "Content-Project-Manager Project-Manager Publishing-Project-Manager Content-Development-Project-Manager Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "ROLE SUMMARY Primary Focus: The Content Project Manager (CPM) is responsible for delivering the full end-to-end content package, encompassing chapter, module, or lesson text; images; videos and animations; interactive…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:zeta-global:Director, Security Operations",
+      "title": "Director, Security Operations",
+      "company": "Zeta Global",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/zeta-global",
+      "tags": "Director-Of-Security-Operations SOC-Director Security-Operations-Lead Security-Operations-Director Incident-Response-Director Director Full Time",
+      "source": "Himalayas",
+      "salary": "$250k – $300k",
+      "employment_type": "Full Time",
+      "excerpt": "WHO WE ARE Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that leverages advanced artificial intelligence (AI) and trillions of consumer signals to make it easier for marketers to acquire, grow, and retain…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:rise8:Cleared Senior Cybersecurity Engineer (Top Secret)",
+      "title": "Cleared Senior Cybersecurity Engineer (Top Secret)",
+      "company": "Rise8",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/rise8",
+      "tags": "Cybersecurity-Engineer Security-Engineer Cloud-Security-Engineer DevSecOps-Engineer GRC-Engineer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$144k – $180k",
+      "employment_type": "Full Time",
+      "excerpt": "Your Dream. Our Team. About Rise8 Rise8 builds custom, secure software for government organizations, measuring success by impact: lives saved, time returned, and missions advanced.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:global-abb:Associate Project Manager - Small Projects & Support",
+      "title": "Associate Project Manager - Small Projects & Support",
+      "company": "ABB",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/global-abb",
+      "tags": "Project-Manager Project-Coordinator Project-Support-Specialist Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "$75k – $95k",
+      "employment_type": "Full Time",
+      "excerpt": "At ABB, we help industries run leaner and cleaner—and every person here makes that happen.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:seja-globalweb:ANALISTA DE REQUISITOS PL",
+      "title": "ANALISTA DE REQUISITOS PL",
+      "company": "Seja Globalweb",
+      "location": "Brazil",
+      "url": "https://himalayas.app/jobs/seja-globalweb",
+      "tags": "Requirements-Analyst Systems-Analyst Software-Business-Analyst Product-Analyst Entry-level Contractor",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Contractor",
+      "excerpt": "Nosso time é formado por excelentes profissionais da área da tecnologia.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Junior"
+      ]
+    },
+    {
+      "id": "himalayas:smartsheet:Senior Manager, Indirect Tax",
+      "title": "Senior Manager, Indirect Tax",
+      "company": "Smartsheet",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/smartsheet",
+      "tags": "Indirect-Tax-Manager Tax-Manager Tax-Compliance-Manager Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$150k – $190k",
+      "employment_type": "Full Time",
+      "excerpt": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:vxforward:Salesforce Technical Architect - Remote",
+      "title": "Salesforce Technical Architect - Remote",
+      "company": "VXForward",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/vxforward",
+      "tags": "Technical-Architect Salesforce-Solutions-Architect Salesforce-Consultant Cloud-Solutions-Architect Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "$90 – $95",
+      "employment_type": "Full Time",
+      "excerpt": "Join our innovative team and help us in shaping the future of Technology!",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:rsm:Talent Acquistion Sourcer",
+      "title": "Talent Acquistion Sourcer",
+      "company": "RSM",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/rsm",
+      "tags": "Talent-Acquisition-Sourcer Talent-Sourcing-Specialist Recruiter Sourcing-Recruiter Talent-Acquisition-Specialist Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "$61k – $102k",
+      "employment_type": "Full Time",
+      "excerpt": "We are the leading provider of professional services to the middle market globally, our purpose is to instill confidence in a world of change, empowering our clients and people to realize their full potential.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:ixilix:Backend Software Engineer (Go/Python)",
+      "title": "Backend Software Engineer (Go/Python)",
+      "company": "IXILIX",
+      "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "url": "https://himalayas.app/jobs/ixilix",
+      "tags": "Backend-Engineer Software-Engineer Go-Developer Python-Developer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Ixilix is a technology-driven company that builds high-quality solutions and long-term partnerships.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "himalayas:ge-vernova:Field Engineer Intern",
+      "title": "Field Engineer Intern",
+      "company": "GE Vernova",
+      "location": "Thailand",
+      "url": "https://himalayas.app/jobs/ge-vernova",
+      "tags": "Field-Engineer Engineering Intern Technical-Intern Entry-level Intern",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Intern",
+      "excerpt": "Job Description Summary Job Description Role Summary- Works on projects related to a particular function depending on their prior coursework and degree program.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Junior"
+      ]
+    },
+    {
+      "id": "himalayas:mdy:Trabajo desde Casa / A.T.C",
+      "title": "Trabajo desde Casa / A.T.C",
+      "company": "MDY",
+      "location": "Peru",
+      "url": "https://himalayas.app/jobs/mdy",
+      "tags": "Customer-Service Call-Center-Representative Entry-level Full Time",
+      "source": "Himalayas",
+      "salary": "PEN 1k – PEN 2k",
+      "employment_type": "Full Time",
+      "excerpt": "MDY Customer Experience, importante Empresa Transnacional de BPO (Business Process Outsourcing) , con más de 28 años en el rubro de Telecomunicaciones, que cuenta con operaciones en Latinoamérica brindando servicios a…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Junior"
+      ]
+    },
+    {
+      "id": "himalayas:comcast:Virtual - Outbound Senior Customer Account Manager Representative",
+      "title": "Virtual - Outbound Senior Customer Account Manager Representative",
+      "company": "Comcast",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/comcast",
+      "tags": "Customer-Account-Manager Account-Manager Sales Business-Development-Manager Customer-Success-Manager Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$19 – $35",
+      "employment_type": "Full Time",
+      "excerpt": "Comcast Business offers a suite of Connectivity, Communications, Networking, Cybersecurity, Wireless, and Managed Solutions to help global organizations of all sizes prepare for what’s next.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:fusion-consulting:IT Project Manager – OT Security in Pharma (m/f/d)",
+      "title": "IT Project Manager – OT Security in Pharma (m/f/d)",
+      "company": "Fusion Consulting",
+      "location": "Hungary",
+      "url": "https://himalayas.app/jobs/fusion-consulting",
+      "tags": "IT-Project-Manager OT-Security-Project-Manager Cyber-Security-Project-Manager Information-Security-Project-Manager Technical-Project-Manager Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "We are looking for an experienced IT Project Manager with a strong background in OT Security to support cybersecurity and infrastructure projects within the pharmaceutical industry.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:konecta-brasil:Asesor de ventas / S/1400 / Turno Mañana / R E M O TO / Entregamos PC desdes que",
+      "title": "Asesor de ventas / S/1400 / Turno Mañana / R E M O TO / Entregamos PC desdes que",
+      "company": "Konecta Brasil",
+      "location": "Peru",
+      "url": "https://himalayas.app/jobs/konecta-brasil",
+      "tags": "Asesor-De-Ventas Sales Telemarketing-Representatives Entry-level Temporary",
+      "source": "Himalayas",
+      "salary": "PEN 1k – PEN 1k",
+      "employment_type": "Temporary",
+      "excerpt": "¡Somos una de las mejores empresas dentro del TOP 11 del Great Place to Work y aquí fomentamos y respetamos la igualdad de género, la inclusión y la diversidad!",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Junior"
+      ]
+    },
+    {
+      "id": "himalayas:realtruck:Sr. Treasury Manager",
+      "title": "Sr. Treasury Manager",
+      "company": "RealTruck",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/realtruck",
+      "tags": "Treasury-Manager Cash-Management-Manager Treasury-Analyst Finance-Manager Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "POSITION SUMMARY The Sr. Treasury Manager will oversee cash management for the United States and Canada, with potential expansion to global operations over time.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:darkroom:Performance Video Editor",
+      "title": "Performance Video Editor",
+      "company": "Darkroom",
+      "location": "Brazil, Portugal, Spain",
+      "url": "https://himalayas.app/jobs/darkroom",
+      "tags": "Performance-Video-Editor Performance-Video-Editing Performance-Creative-Video-Editor Performance-Video-Producer DTC-Performance-Video-Editor Performance-Marketing-Video-Editor Performance-Video-Content-Producer Video-Editor Video-Editor-Motion-Designer Editor Video-Producer Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About Darkroom Darkroom is the leading next-generation growth marketing firm engineering the brands of tomorrow.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:igsrs:Ingeniero/a Sénior en Fiabilidad Humana (HRA)",
+      "title": "Ingeniero/a Sénior en Fiabilidad Humana (HRA)",
+      "company": "Intertek",
+      "location": "Spain",
+      "url": "https://himalayas.app/jobs/igsrs",
+      "tags": "Human-Reliability-Engineer Nuclear-Safety-Engineer Reliability-Engineer Safety-Analyst Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Desde Intertek España queremos ampliar nuestro equipo de Ingeniería y Seguridad Nuclear con la incorporación de un/a Ingeniero/a Sénior especializado/a en Fiabilidad Humana (HRA) para participar en proyectos nacionales…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:workiva:Senior Leave & Accommodations Partner (US, Canada, Brazil)",
+      "title": "Senior Leave & Accommodations Partner (US, Canada, Brazil)",
+      "company": "Workiva",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/workiva",
+      "tags": "Leave-and-Accommodations-Partner Leave-Administration-Specialist Employee-Relations HR-Compliance-Specialist Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$86k – $140k",
+      "employment_type": "Full Time",
+      "excerpt": "Summary People Services is the central point of support for employees and managers at key moments in the employee lifecycle.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:lyra-health:Client Support Specialist",
+      "title": "Client Support Specialist",
+      "company": "Lyra Health",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/lyra-health",
+      "tags": "Customer-Support-Specialist Customer-Service Client-Services-Specialist Healthcare-Support-Specialist Entry-level Full Time",
+      "source": "Himalayas",
+      "salary": "$24 – $24",
+      "employment_type": "Full Time",
+      "excerpt": "About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Junior"
+      ]
+    },
+    {
+      "id": "himalayas:wintermeyer-ventures:Senior Full-Stack Engineer, AI Applications",
+      "title": "Senior Full-Stack Engineer, AI Applications",
+      "company": "Wintermeyer Ventures",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/wintermeyer-ventures",
+      "tags": "Full-Stack-Engineer AI-Engineer Technical-Lead Software-Engineer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$150k – $220k",
+      "employment_type": "Full Time",
+      "excerpt": "Clera is a recruiting firm. We're hiring for this role on behalf of a client.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "himalayas:catalyst-education:Software Engineer",
+      "title": "Software Engineer",
+      "company": "Catalyst Education",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/catalyst-education",
+      "tags": "Software-Engineer Full-Stack-Engineer Frontend-Engineer Backend-Engineer AI-Engineer Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "$120k – $120k",
+      "employment_type": "Full Time",
+      "excerpt": "SOFTWARE ENGINEER FULL STACK, AI-ENABLED DELIVERY: REACT ⚫ NODE.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Frontend",
+        "Backend",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "himalayas:concntric:Account Executive - West",
+      "title": "Account Executive - West",
+      "company": "ConCntric",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/concntric",
+      "tags": "Account-Executive Saas-Account-Executive Construction-Technology-Sales Territory-Sales-Representative Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "$110k – $130k",
+      "employment_type": "Full Time",
+      "excerpt": "Are you ready to transform how the world's most ambitious construction projects come to life?",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:veracity-insurance:Principal Security Engineer",
+      "title": "Principal Security Engineer",
+      "company": "Veracity Insurance",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/veracity-insurance",
+      "tags": "Security-Engineer Cloud-Security-Engineer Application-Security-Engineer DevSecOps-Engineer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$150k – $170k",
+      "employment_type": "Full Time",
+      "excerpt": "At Veracity, we aim to be a different kind of insurance partner – one that is free from outside investors, venture capital, or the pressures of a corporate parent.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:global-recruitment-solutions-llc:Principal Software & Controls Test Engineer – HIL / Embedded Systems",
+      "title": "Principal Software & Controls Test Engineer – HIL / Embedded Systems",
+      "company": "GLOBAL Recruitment Solutions LLC",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/global-recruitment-solutions-llc",
+      "tags": "Software-Test-Engineer Controls-Test-Engineer HIL-Test-Engineer Embedded-Test-Engineer Vehicle-Software-Validation-Engineer Senior Temporary",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Temporary",
+      "excerpt": "Principal Software & Controls Test Engineer – HIL / Embedded Systems Job Type: Contract – Minimum 6 months Start Date: ASAP Openings: 3 Work Arrangement: Two remote opportunities and one onsite position.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:commandlink:Principal Software Engineer",
+      "title": "Principal Software Engineer",
+      "company": "CommandLink",
+      "location": "United Kingdom",
+      "url": "https://himalayas.app/jobs/commandlink",
+      "tags": "Principal-Software-Engineer Software-Engineer Backend-Engineer AI-Engineer Platform-Engineer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$170k – $210k",
+      "employment_type": "Full Time",
+      "excerpt": "About Command|Link Command|Link is a global SaaS Platform providing network, voice services, and IT security solutions, helping corporations consolidate their core infrastructure into a single vendor and layering on a…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "himalayas:quartile:Strategist, SEM",
+      "title": "Strategist, SEM",
+      "company": "Quartile",
+      "location": "Brazil",
+      "url": "https://himalayas.app/jobs/quartile",
+      "tags": "SEM-Strategist Digital-Marketing-Strategist Performance-Marketing-Specialist Search-Engine-Marketing-Specialist Paid-Search-Specialist Mid-level Contractor",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Contractor",
+      "excerpt": "WHO WE ARE: Quartile, the world's largest retail media optimization platform, is a trusted partner for multichannel e-commerce success.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:atento:Analista Operações - Unidades Ceará (Home Office)",
+      "title": "Analista Operações - Unidades Ceará (Home Office)",
+      "company": "Atento",
+      "location": "Brazil",
+      "url": "https://himalayas.app/jobs/atento",
+      "tags": "Operations-Analyst Electrical-Operations-Analyst Energy-Operations-Analyst Power-Systems-Operations-Analyst Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Temos oportunidade de emprego chegandooooo... 💥💥💥 Essa vaga é pra você, que é apaixonado em fazer a diferença, gerar resultados, se colocar no lugar do outro e resolver problemas de forma rápida e efetiva, seu lugar é…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:global-recruitment-solutions-llc:Associate CAD Designer – Creo",
+      "title": "Associate CAD Designer – Creo",
+      "company": "GLOBAL Recruitment Solutions LLC",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/global-recruitment-solutions-llc",
+      "tags": "CAD-Designer Mechanical-Draftsman Mechanical-Design-Engineer Mid-level Temporary",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Temporary",
+      "excerpt": "Associate CAD Designer – Creo (Remote) Location: Remote – United States Job Type: Contract Duration: Initial 3-month assignment with strong potential for ongoing extensions Openings: 2 Start Date: ASAP Schedule: Must be…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:delta-exchange:AI Evaluation Engineer",
+      "title": "AI Evaluation Engineer",
+      "company": "Delta Exchange",
+      "location": "India",
+      "url": "https://himalayas.app/jobs/delta-exchange",
+      "tags": "AI-Evaluation-Engineer AI-QA-Engineer ML-Evaluation-Engineer LLM-Engineer AI-Testing-Engineer Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About the Company Delta Exchange is an online trading platform for crypto derivatives.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:softexpert:Técnico(a) de Suporte",
+      "title": "Técnico(a) de Suporte",
+      "company": "SoftExpert",
+      "location": "Brazil",
+      "url": "https://himalayas.app/jobs/softexpert",
+      "tags": "Technical-Support-Specialist IT-Support-Specialist Support-Technician Service-Desk-Analyst Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "A SoftExpert desenvolve uma plataforma de software integrada e personalizável que ajuda empresas a aprimorar a gestão, fortalecer a conformidade e a governança e evoluir seus processos por meio da tecnologia.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:natera:Regional Customer Support Specialist - Temp-to-Hire Opportunity",
+      "title": "Regional Customer Support Specialist - Temp-to-Hire Opportunity",
+      "company": "Natera",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/natera",
+      "tags": "Customer-Support-Specialist Customer-Service Territory-Manager Order-Management-Specialist Client-Services-Coordinator Mid-level Temporary",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Temporary",
+      "excerpt": "POSITION SUMMARY: The Regional Customer Support Specialist, also known internally as the Territory Manager, supports Natera’s division and provides world class service to customers consisting of medical professionals,…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:sezzle:Senior Software Engineer (Colombia)",
+      "title": "Senior Software Engineer (Colombia)",
+      "company": "Sezzle",
+      "location": "Colombia",
+      "url": "https://himalayas.app/jobs/sezzle",
+      "tags": "Software-Engineer Backend-Engineer Full-Stack-Developer API-Developer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$5k – $10k",
+      "employment_type": "Full Time",
+      "excerpt": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments,…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "himalayas:sezzle:Senior Software Engineer (Argentina)",
+      "title": "Senior Software Engineer (Argentina)",
+      "company": "Sezzle",
+      "location": "Argentina",
+      "url": "https://himalayas.app/jobs/sezzle",
+      "tags": "Software-Engineer Backend-Engineer Full-Stack-Engineer Golang-Developer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$5k – $10k",
+      "employment_type": "Full Time",
+      "excerpt": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments,…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "himalayas:kimbrell-agency:Work From Home Life Insurance Agent - Fort Lauderdale",
+      "title": "Work From Home Life Insurance Agent - Fort Lauderdale",
+      "company": "Kimbrell Agency",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/kimbrell-agency",
+      "tags": "Life-Insurance-Agent Insurance-Sales-Agent Account-Executive Mid-level Contractor",
+      "source": "Himalayas",
+      "salary": "$50k – $100k",
+      "employment_type": "Contractor",
+      "excerpt": "Kimbrell Agency Remote (Fort Lauderdale, FL area) Employment Type: Contractor Compensation $50,000 to $100,000 per year (plus commission) If you're reading this and thinking, \"Insurance?",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:university-of-mississippi-medical-center:Network Engineer-Senior | Division of Information Systems",
+      "title": "Network Engineer-Senior | Division of Information Systems",
+      "company": "University of Mississippi Medical Center",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/university-of-mississippi-medical-center",
+      "tags": "Network-Engineer Infrastructure-Engineer Network-Systems-Engineer Network-Security-Engineer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Hello, Thank you for your interest in career opportunities with the University of Mississippi Medical Center.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:motive:Support Account Manager",
+      "title": "Support Account Manager",
+      "company": "Motive",
+      "location": "Pakistan",
+      "url": "https://himalayas.app/jobs/motive",
+      "tags": "Support-Account-Manager Account-Manager Customer-Support-Specialist Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:aspirion:Medical Records & Documentation Assistant (Contractor) (Fully Remote)",
+      "title": "Medical Records & Documentation Assistant (Contractor) (Fully Remote)",
+      "company": "Aspirion",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/aspirion",
+      "tags": "Medical-Records-Assistant Medical-Documentation-Specialist Healthcare-Administrative-Assistant Medical-Records-Coordinator Mid-level Contractor",
+      "source": "Himalayas",
+      "salary": "$15 – $21",
+      "employment_type": "Contractor",
+      "excerpt": "About Aspirion At Aspirion, our mission is simple and meaningful: to help healthcare providers get paid accurately, quickly, and transparently for the care they deliver.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:ollie-pets:Director, Health and Nutrition (DACVIM (Nutrition))",
+      "title": "Director, Health and Nutrition (DACVIM (Nutrition))",
+      "company": "Ollie Pets",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/ollie-pets",
+      "tags": "Director-Of-Health-And-Nutrition Veterinary-Nutrition Animal-Nutrition-Director Veterinary-Research-Director Animal-Health-Director Director Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Ollie was born with the mission of improving the lives of pets and pet parents nationwide.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:reiz-tech-uab:GERMAN-SPEAKING IT DATABASE ADMINISTRATOR (EU ONLY)",
+      "title": "GERMAN-SPEAKING IT DATABASE ADMINISTRATOR (EU ONLY)",
+      "company": "REIZ TECH UAB",
+      "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
+      "url": "https://himalayas.app/jobs/reiz-tech-uab",
+      "tags": "Database-Administrator Database-Engineer SQL-Database-Administrator Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "EUR 4k – EUR 4k",
+      "employment_type": "Full Time",
+      "excerpt": "ABOUT THE COMPANY Reiz Tech is more than just an IT company.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:axogen:Clinical Research Associate II (Prostate Specialty)",
+      "title": "Clinical Research Associate II (Prostate Specialty)",
+      "company": "Axogen",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/axogen",
+      "tags": "Clinical-Research-Associate Clinical-Trial-Associate Clinical-Research-Specialist Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "$84k – $105k",
+      "employment_type": "Full Time",
+      "excerpt": "Axogen is committed to building and maintaining a strong and gratifying company culture that fosters professional growth.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:zallpy-software-ltda:Tech Lead Node.js/React",
+      "title": "Tech Lead Node.js/React",
+      "company": "Zallpy Software LTDA",
+      "location": "Brazil",
+      "url": "https://himalayas.app/jobs/zallpy-software-ltda",
+      "tags": "Technical-Lead Developer Software-Engineer Full-Stack-Developer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Here at Zallpy, technology is born from curious, collaborative people with a desire to do things well.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "himalayas:connect-for-people:Estrategista de Marketing e Growth",
+      "title": "Estrategista de Marketing e Growth",
+      "company": "Connect For People",
+      "location": "Brazil",
+      "url": "https://himalayas.app/jobs/connect-for-people",
+      "tags": "Marketing-Strategist Growth-Marketing-Manager B2B-Marketing-Manager Demand-Generation-Manager Account-Based-Marketing-Manager Senior Contractor",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Contractor",
+      "excerpt": "A Groovia está em busca de uma pessoa estrategista de Marketing e Growth, com perfil mão na massa, visão de negócio e experiência em geração de demanda B2B, para fortalecer sua presença no mercado e gerar oportunidades…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:wood-river-federal:Specialist, Information System Security III (E2 Code: SISS3)",
+      "title": "Specialist, Information System Security III (E2 Code: SISS3)",
+      "company": "Wood River Federal",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/wood-river-federal",
+      "tags": "Information-Security-Specialist Cybersecurity-Specialist Cybersecurity-Compliance-Analyst Cybersecurity-Analyst Cyber-Information-Assurance-Analyst Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Intelligent Technology, LLC, a Wood River Federal company, is seeking a Cyberlog Analyst who will provide our customer with RMF Process support in accordance with Department of Defense Instruction (DoDI) 8510.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:hays-electrical-services:Electrical Estimator - Industrial",
+      "title": "Electrical Estimator - Industrial",
+      "company": "Hays Electrical Services",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/hays-electrical-services",
+      "tags": "Electrical-Estimator Construction-Estimator Commercial-Estimator Industrial-Estimator Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Hays Electrical Services is seeking experienced Electrical Estimators with Industrial/Renewables experience to lead accurate, competitive estimates for complex electrical construction projects.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:zact:Sales Coordinator",
+      "title": "Sales Coordinator",
+      "company": "Zact",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/zact",
+      "tags": "Sales-Coordinator Sales-Operations-Coordinator Business-Development-Coordinator Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About the Role Zact helps banks offer commercial cards, expense management and integrated payables to their business clients under the bank’s own brand.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:connect-for-people:Analista de Marketing",
+      "title": "Analista de Marketing",
+      "company": "Connect For People",
+      "location": "Brazil",
+      "url": "https://himalayas.app/jobs/connect-for-people",
+      "tags": "Marketing-Operations-Analyst Digital-Marketing-Analyst Marketing-Automation-Specialist Mid-level Contractor",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Contractor",
+      "excerpt": "A Connect For People é uma consultoria especializada em Recrutamento e Seleção, que conecta empresas a profissionais qualificados por meio de processos seletivos estratégicos e personalizados.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:maleda-tech:Program Manager, Revenue Strategy",
+      "title": "Program Manager, Revenue Strategy",
+      "company": "Maleda Tech",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/maleda-tech",
+      "tags": "Program-Manager Revenue-Strategy-Program-Manager Revenue-Operations-Manager Senior Temporary",
+      "source": "Himalayas",
+      "salary": "$82 – $92",
+      "employment_type": "Temporary",
+      "excerpt": "About the Role We are engaging a Program Manager for a six-month contract assignment supporting the Revenue Strategy team of an AI-powered software platform company.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:partner-service-sac:100 º/º Remoto Trabaja desde casa Home office Con o Sin Experiencia /Asesor de C",
+      "title": "100 º/º Remoto Trabaja desde casa Home office Con o Sin Experiencia /Asesor de C",
+      "company": "Partner Service SAC",
+      "location": "Peru",
+      "url": "https://himalayas.app/jobs/partner-service-sac",
+      "tags": "Sales-Associate Telesales-Representative Sales-Advisor Customer-Service Entry-level Full Time",
+      "source": "Himalayas",
+      "salary": "PEN 922 – PEN 1k",
+      "employment_type": "Full Time",
+      "excerpt": "TRABAJA CON PARTNER SERVICE Y CRECE CON NOSOTROS!",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Junior"
+      ]
+    },
+    {
+      "id": "himalayas:altia:60370 - Software Test Automation Engineer",
+      "title": "60370 - Software Test Automation Engineer",
+      "company": "Altia",
+      "location": "Belgium",
+      "url": "https://himalayas.app/jobs/altia",
+      "tags": "Software-Test-Automation-Engineer Automation-Testing Software-Test-Engineer QA-Automation-Engineer QA-Tester Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "EUR 53k – EUR 53k",
+      "employment_type": "Full Time",
+      "excerpt": "Software Test Automation Engineer - EU Institution Project ALTIA (IT Consultancy company) is hiring a Software Test Automation Engineer already based and currently living in Brussels (Belgium).",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:fotofinder-systems:Senior Solution Architect",
+      "title": "Senior Solution Architect",
+      "company": "FotoFinder Systems",
+      "location": "Germany",
+      "url": "https://himalayas.app/jobs/fotofinder-systems",
+      "tags": "Solutions-Architect Enterprise-Architect Cloud-Architect Healthcare-IT-Architect Integration-Architect Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "We are seeking an experienced Senior Solution Architect to design, integrate, and support complex healthcare IT and MedTech enterprise solutions across international customer environments.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:stefanini:Scrum Master - PM",
+      "title": "Scrum Master - PM",
+      "company": "Stefanini",
+      "location": "Honduras",
+      "url": "https://himalayas.app/jobs/stefanini",
+      "tags": "Scrum-Master Project-Manager Agile-Project-Manager Technical-Project-Manager Senior Temporary",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Temporary",
+      "excerpt": "¡Sé parte de Stefanini! En Stefanini somos más de 30.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:multiplier:Managing Director of Program Finance",
+      "title": "Managing Director of Program Finance",
+      "company": "Multiplier",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/multiplier",
+      "tags": "Program-Finance-Director Director-of-Finance Nonprofit-Finance-Director Grant-Financial-Management-Director Director Full Time",
+      "source": "Himalayas",
+      "salary": "$175k – $180k",
+      "employment_type": "Full Time",
+      "excerpt": "About the Organization: Multiplier’s mission is to accelerate impact for initiatives focused on protecting and fostering a healthy, sustainable, resilient, and equitable world.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:fedwriters:Weather Forecast Modeling Scientist",
+      "title": "Weather Forecast Modeling Scientist",
+      "company": "FedWriters",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/fedwriters",
+      "tags": "Atmospheric-Modeling-Scientist Data-Assimilation-Scientist Computational-Meteorologist Weather-Forecaster HPC-Modeling-Specialist Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$83k – $87k",
+      "employment_type": "Full Time",
+      "excerpt": "MPAS-JEDI is the backbone of NSSL's next-generation convective-scale modeling and data assimilation work — and it needs someone who can keep the software, the science, and the HPC infrastructure all moving together.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:fedwriters:Policy/Research Analyst",
+      "title": "Policy/Research Analyst",
+      "company": "FedWriters",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/fedwriters",
+      "tags": "Policy-Analyst Research-Analyst Regulatory-Analyst Program-Analyst Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "$38 – $51",
+      "employment_type": "Full Time",
+      "excerpt": "As a Policy/Research Analyst, you will support the U.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:acecpas:Accounting Recruiter (US Accounting & Finance Roles)",
+      "title": "Accounting Recruiter (US Accounting & Finance Roles)",
+      "company": "AceCPAs",
+      "location": "Pakistan",
+      "url": "https://himalayas.app/jobs/acecpas",
+      "tags": "Accounting-Recruiter Technical-Recruiter Finance-Recruiter Talent-Acquisition-Specialist Mid-level Contractor",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Contractor",
+      "excerpt": "Accounting Recruiter (US Accounting & Finance Roles) ACE CPAs | Full-Time [Contractor] | Remote ([Pakistan]) | Night Shift, Monday to Friday (7 PM to 4 AM PKT) ACE CPAs is hiring an Accounting Recruiter to hire…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:capgemini-technology-services:FBS SAP PaPM Developer",
+      "title": "FBS SAP PaPM Developer",
+      "company": "Capgemini Technology Services",
+      "location": "India",
+      "url": "https://himalayas.app/jobs/capgemini-technology-services",
+      "tags": "SAP-PaPM-Developer Sap-Developer SAP-Finance-Consultant SAP-Finance-Analyst SAP-Application-Developer Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "The SAP Finance Team supports the core Finance platform for general ledger and all modules that support Finance operations, including various Reporting and Analytics platforms.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:wrs-health:Product Designer",
+      "title": "Product Designer",
+      "company": "WRS Health",
+      "location": "Indonesia",
+      "url": "https://himalayas.app/jobs/wrs-health",
+      "tags": "Product-Manager Product-Designer UX-Researcher Business-Analyst Project-Manager Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Company Overview Voted #1 EHR by PC Mag, WRS Health delivers fully integrated cloud-based EMR and practice management solutions to its clients.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:compex-legal-services:Senior Systems & Security Engineer",
+      "title": "Senior Systems & Security Engineer",
+      "company": "Compex Legal Services",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/compex-legal-services",
+      "tags": "Systems-Engineer Security-Engineer Infrastructure-Engineer Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$160k – $180k",
+      "employment_type": "Full Time",
+      "excerpt": "About the Role We’re looking for an experienced Senior Systems & Security Engineer to help strengthen and secure our IT environment while keeping our systems reliable, scalable, and running smoothly.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:new-energy-nexus:Engagement Manager (South Korea)",
+      "title": "Engagement Manager (South Korea)",
+      "company": "New Energy Nexus",
+      "location": "South Korea",
+      "url": "https://himalayas.app/jobs/new-energy-nexus",
+      "tags": "Engagement-Manager Business-Development-Manager Partnerships-Manager Program-Manager Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Who We Are New Energy Nexus (NEX) is an international NGO that supports climate solutions and builds a more equitable clean energy economy.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:mdy:Trabaja desde Casa Remoto / No ventas / Full ATC Mañana / Sueldo Fijo + Bonos + ",
+      "title": "Trabaja desde Casa Remoto / No ventas / Full ATC Mañana / Sueldo Fijo + Bonos + ",
+      "company": "MDY",
+      "location": "Peru",
+      "url": "https://himalayas.app/jobs/mdy",
+      "tags": "Customer-Service Corporate-Customer-Service-Specialist Call-Center-Representative Entry-level Temporary",
+      "source": "Himalayas",
+      "salary": "PEN 1k – PEN 2k",
+      "employment_type": "Temporary",
+      "excerpt": "MDY Customere Experience, importante empresa transnacional de BPO (Business Process Outsourcing), con más de 29 años en el rubro de Telecomunicaciones y operaciones en Latinoamérica, brinda servicios a reconocidas…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Junior"
+      ]
+    },
+    {
+      "id": "himalayas:the-atlantic-monthly-group-llc:Director, Consumer Strategy & Growth",
+      "title": "Director, Consumer Strategy & Growth",
+      "company": "The Atlantic Monthly Group LLC",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/the-atlantic-monthly-group-llc",
+      "tags": "Director-of-Consumer-Strategy-and-Growth Growth-Marketing-Director Subscription-Strategy-Director Marketing-Technology-Director Director-Of-Product-Operations Director Full Time",
+      "source": "Himalayas",
+      "salary": "$100k – $150k",
+      "employment_type": "Full Time",
+      "excerpt": "The Atlantic is seeking a strategic and technically fluent Director of Consumer Strategy & Growth (CSG) to help shape the marketing and subscription technology that powers our consumer business.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:accenture:Health PBM Operations Manager (Specialty Pharma, PBM) ",
+      "title": "Health PBM Operations Manager (Specialty Pharma, PBM) ",
+      "company": "Accenture",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/accenture",
+      "tags": "Operations-Manager Healthcare-Consultant PBM-Manager Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$80k – $294k",
+      "employment_type": "Full Time",
+      "excerpt": "Accenture is a global leader in professional services, helping organizations worldwide transform their operations, enhance their growth, and deliver sustainable outcomes across industries.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:mcgaw:Managing Consultant, MarTech (EMEA)",
+      "title": "Managing Consultant, MarTech (EMEA)",
+      "company": "McGaw",
+      "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "url": "https://himalayas.app/jobs/mcgaw",
+      "tags": "Managing-Consultant MarTech-Consultant Marketing-Technology-Consultant Digital-Marketing-Consultant Marketing-Operations-Consultant MarTech-Manager Marketing-Technology-Manager Senior-Marketing-Technology-Lead Technology-Consulting-Manager MarTech-Consulting Marketing-Cloud-Consultant Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$70k – $125k",
+      "employment_type": "Full Time",
+      "excerpt": "Managing Consultant, MarTech (EMEA) Location: Remote.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:evercommerce:EverHealth - Senior Product Marketing Manager (Remote, US)",
+      "title": "EverHealth - Senior Product Marketing Manager (Remote, US)",
+      "company": "EverCommerce",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/evercommerce",
+      "tags": "Product-Marketing-Manager Healthcare-Marketing-Manager SaaS-Product-Marketing-Manager Go-To-Market-Manager Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$135k – $145k",
+      "employment_type": "Full Time",
+      "excerpt": "EverCommerce (Nasdaq: EVCM) is a leading service commerce platform, providing vertically-tailored, integrated SaaS solutions that help more than 745,000 global service-based businesses accelerate growth, streamline…",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:new-energy-nexus:Growth Associate",
+      "title": "Growth Associate",
+      "company": "New Energy Nexus",
+      "location": "Malaysia",
+      "url": "https://himalayas.app/jobs/new-energy-nexus",
+      "tags": "Growth-Associate Business-Development-Associate Fundraising-Associate Market-Research-Associate Nonprofit-Program-Manager Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "ABOUT NEW ENERGY NEXUS New Energy Nexus (NEX) is an international NGO that supports climate solutions and builds a more equitable clean energy economy.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:chess-com:Principal People Business Partner",
+      "title": "Principal People Business Partner",
+      "company": "Chess.com",
+      "location": "Canada, United States",
+      "url": "https://himalayas.app/jobs/chess-com",
+      "tags": "People-Business-Partner HR-Business-Partner People-Operations-Business-Partner Senior Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "About Us Chess. com is one of the largest gaming sites in the world and the #1 platform for playing, learning, and enjoying chess.",
+      "posted_date": "",
+      "first_seen": "2026-12-29T07:58:48.041757+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
     {
       "id": "wwr:https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote",
       "title": "System One: Software QA / Test Automation Engineer - 2 positions - 100% remote",
@@ -54,7 +3838,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Ashburn, Virginia Job Description Job Description Job Title: Software QA / Test Automation Engineer Number of positions: 2, Mid and Senior Level Location: 100 % remote BUT local to MD, VA, DC Type:…",
       "posted_date": "Mon, 28 Dec 2026 16:08:03 +0000",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -72,7 +3856,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Vienna, Virginia Job Description Job Description Job Title: Senior Mainframe Assembler/Programmer Location: REMOTE Pay Rate: Open to established 1099 and W2 Position Type: Multiyear Contract Candidates…",
       "posted_date": "Mon, 28 Dec 2026 16:06:15 +0000",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -90,7 +3874,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Washington, District of Columbia Job Description Job Description PeopleSoft Developer (100% Remote, EST Hours) – Job ID: 7588Location: 100% Remote (Must work EST time zone hours) Client Location: Clemson,…",
       "posted_date": "Mon, 28 Dec 2026 16:03:31 +0000",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -108,7 +3892,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Houston, NA, United States Company Description WNS, part of Capgemini, is an Agentic AI-powered leader in intelligent operations and transformation, serving more than 700 clients across 10 industries,…",
       "posted_date": "Tue, 29 Dec 2026 00:40:14 +0000",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -126,7 +3910,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States About the team The API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform…",
       "posted_date": "Mon, 28 Dec 2026 21:40:14 +0000",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -144,7 +3928,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world.…",
       "posted_date": "Mon, 28 Dec 2026 18:00:29 +0000",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -162,7 +3946,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US, CA, Santa Clara NVIDIA is redefining accelerated computing and powering the next era of artificial intelligence. Our data-center platforms bring together GPUs, CPUs, networking, systems, and software…",
       "posted_date": "Mon, 28 Dec 2026 17:20:17 +0000",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -180,7 +3964,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: India Remote Who are we and what do we do? BrowserStack is the world's leading software testing platform powering over two million tests every day across 22 global data centers. BrowserStack's products…",
       "posted_date": "Mon, 28 Dec 2026 16:40:16 +0000",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -198,7 +3982,7 @@ window.JOB_DATA = {
       "excerpt": "Stagetime ist eine innovative Agentur, die sich auf kreative Werbe- und Marketingstrategien spezialisiert hat. Unser Fokus liegt darauf, Markenidentitäten zu entwickeln, die nicht nur nachhaltig beeindrucken, sondern…",
       "posted_date": 1798498833,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -216,7 +4000,7 @@ window.JOB_DATA = {
       "excerpt": "Wir sind Clementine Media – ein kleines, modernes Startup, das Stadt- und Gemeindeverwaltungen dabei hilft, trotz Fachkräftemangel die richtigen Mitarbeiter zu gewinnen. 🚀 Unser Ansatz: Neuro-Recruiting, smarte…",
       "posted_date": 1798495239,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -234,7 +4018,7 @@ window.JOB_DATA = {
       "excerpt": "Wie wird aus der ersten Podcastfolge eine Fortbildung, zu der Ärzt:innen regelmäßig zurückkehren? Als Growth Marketing Manager entwickelst du mit unseren Gründern die Strategie dafür und setzt sie selbst um. Dein Ziel…",
       "posted_date": 1798495239,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -252,7 +4036,7 @@ window.JOB_DATA = {
       "excerpt": "Eine Idee entsteht im Gespräch mit unserem COO. Du entwickelst mit einem Redakteur einen ersten Prototyp, testest ihn an einer Fortbildungsreihe und sorgst dafür, dass die Redaktion ihn bei der nächsten Reihe selbst…",
       "posted_date": 1798495239,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -270,7 +4054,7 @@ window.JOB_DATA = {
       "excerpt": "About the Role A senior legal partner will help grow an AI-enabled legal services business while continuing to serve a personally established client base. This role combines client leadership, business development, and…",
       "posted_date": 1798494014,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -288,7 +4072,7 @@ window.JOB_DATA = {
       "excerpt": "We are currently looking for an ambitious and diligent individual to join our Strategic Valuation &amp; Modeling team in Frankfurt or Munich as a Senior Manager. In this role, you will work with experts in the field of…",
       "posted_date": 1798493496,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -306,7 +4090,7 @@ window.JOB_DATA = {
       "excerpt": "Du willst keine Tickets abarbeiten, sondern Partnerschaften führen, die junge Menschen messbar weiterbringen? Und das in Vollzeit (100 %), komplett remote? Dann lies weiter. Worum es geht TEACHY ist ein junges, mehrfach…",
       "posted_date": 1798493434,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -324,7 +4108,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and be a Force for Good.&lt;/strong&gt;&lt;/h4&gt; &lt;p&gt;At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s…",
       "posted_date": 1798484119,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -342,7 +4126,7 @@ window.JOB_DATA = {
       "excerpt": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer,…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -360,7 +4144,7 @@ window.JOB_DATA = {
       "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Android"
       ]
@@ -378,7 +4162,7 @@ window.JOB_DATA = {
       "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Mobile"
       ]
@@ -396,7 +4180,7 @@ window.JOB_DATA = {
       "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -414,7 +4198,7 @@ window.JOB_DATA = {
       "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -432,7 +4216,7 @@ window.JOB_DATA = {
       "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -450,7 +4234,7 @@ window.JOB_DATA = {
       "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -468,7 +4252,7 @@ window.JOB_DATA = {
       "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -486,7 +4270,7 @@ window.JOB_DATA = {
       "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -504,7 +4288,7 @@ window.JOB_DATA = {
       "excerpt": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -522,7 +4306,7 @@ window.JOB_DATA = {
       "excerpt": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -540,7 +4324,7 @@ window.JOB_DATA = {
       "excerpt": "Our story: Every year millions of people are either filing their taxes in fear or giving up on their tax refund altogether. We're working on fixing that. Our intuitive app enables anyone, regardless of education or…",
       "posted_date": 1798483213,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -558,7 +4342,7 @@ window.JOB_DATA = {
       "excerpt": "Gestalte das perfekte Foodji-Erlebnis Ein großartiges Produkt allein reicht nicht – echte Kundenzufriedenheit entsteht durch starke Beziehungen und einen klaren Blick auf die Entwicklung des Kundenportfolios. Du machst…",
       "posted_date": 1798482688,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -576,7 +4360,7 @@ window.JOB_DATA = {
       "excerpt": "Automating the future and building the systems that make Foodji scale Automation &amp; AI sind dein Spielfeld und du weißt genau, wie man sie in echten Mehrwert verwandelt. Du bringst Struktur in komplexe Prozesse,…",
       "posted_date": 1798482688,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -594,7 +4378,7 @@ window.JOB_DATA = {
       "excerpt": "Wir öffnen eine neue, zentrale Position in unserem Team: eine Person, die Recruiting nicht als Aufgabe, sondern als Handwerk und Hebel für Unternehmenserfolg versteht. Du übernimmst Verantwortung für die Besetzung von…",
       "posted_date": 1798482688,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -612,7 +4396,7 @@ window.JOB_DATA = {
       "excerpt": "Foodji macht frisches, gutes Essen im Büro jederzeit verfügbar. Unsere autonomen Foodjis stehen in bald tausend Unternehmen in Deutschland, jede Transaktion, jede Lieferung und jedes Gericht erzeugt Daten. Diesen…",
       "posted_date": 1798482688,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -630,7 +4414,7 @@ window.JOB_DATA = {
       "excerpt": "Wir suchen Student*innen mit ENERGY für Berlin Bei Octopus treiben wir die Energiewende voran: fair, einfach und mit Fokus auf erneuerbare Energien. Und du bringst das Thema zu den Leuten! Das gibt´s bei uns:&nbsp;…",
       "posted_date": 1798481337,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -648,7 +4432,7 @@ window.JOB_DATA = {
       "excerpt": "Ready to lead, disrupt and reinvent the sleep industry? We are Emma – The Sleep Company . Founded in 2015, we have grown into the world’s largest direct-to-consumer (D2C) sleep brand, with a presence in over 20 markets…",
       "posted_date": 1798481335,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -666,7 +4450,7 @@ window.JOB_DATA = {
       "excerpt": "Als Microsoft Copilot Studio und AI Solutions Consultant (m/w/d) entwickelst du intelligente und skalierbare KI Lösungen für unsere Kunden. &nbsp; Du begleitest wertvolle Anwendungsfälle von der ersten Idee über…",
       "posted_date": 1798481333,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -684,7 +4468,7 @@ window.JOB_DATA = {
       "excerpt": "Deine Mission bei uns Wir bei Plantura revolutionieren die Art, wie Menschen Pflanzen entdecken, kaufen und erfolgreich pflegen. Unser Ziel: Europas führende digitale Plattform für alles rund um Pflanzen. Damit wir…",
       "posted_date": 1798494440,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -702,7 +4486,7 @@ window.JOB_DATA = {
       "excerpt": "TenMedia ist ein erfolgreiches Softwareunternehmen im Herzen Berlins. Wir sind seit über 14 Jahren auf den Betrieb und die Entwicklung von Individualsoftware spezialisiert. Wir suchen ab sofort einen Praktikanten…",
       "posted_date": 1798473642,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -720,7 +4504,7 @@ window.JOB_DATA = {
       "excerpt": "Seit über 14 Jahren entwickeln wir bei TenMedia Individualsoftware für Mittelstand, öffentliche Hand und KRITIS-Betreiber. Unsere Software läuft dort, wo Ausfälle keine Option sind: in Behörden, bei kritischen…",
       "posted_date": 1798473642,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -738,7 +4522,7 @@ window.JOB_DATA = {
       "excerpt": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes…",
       "posted_date": 1798472412,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -756,7 +4540,7 @@ window.JOB_DATA = {
       "excerpt": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes…",
       "posted_date": 1798472412,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -774,7 +4558,7 @@ window.JOB_DATA = {
       "excerpt": "At Upvest, we are on a mission to make investing as easy as spending money . Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and…",
       "posted_date": 1798472411,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -792,7 +4576,7 @@ window.JOB_DATA = {
       "excerpt": "We’re Heidi. We're building the future of healthcare by giving every clinician the earth's finest AI Care Partner. Our platform has absorbed the administrative chaos of 175 million patient visits and supported 67…",
       "posted_date": 1798472410,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -810,7 +4594,7 @@ window.JOB_DATA = {
       "excerpt": "Immobilienverwaltung 2.0 – gestalte mit uns die Zukunft der Branche. Wir wollen aus einer klassischen Hausverwaltung ein technologiegetriebenes Immobilienunternehmen machen. Und dafür suchen wir dich. Bei der BANSE…",
       "posted_date": 1798471850,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -828,7 +4612,7 @@ window.JOB_DATA = {
       "excerpt": "Über uns Die NDI – Neue Deutsche Infrastruktur GmbH ist ein Berliner Technologieunternehmen, das digitale Infrastrukturen für ein resilientes und souveränes Deutschland baut. Wir entwickeln, integrieren und betreiben…",
       "posted_date": 1798487242,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -846,7 +4630,7 @@ window.JOB_DATA = {
       "excerpt": "Project Bay Workation Hotel UG · Lietzow (Rügen), Deutschland · Hybrid · Vollzeit (40 Stunden/Woche) · befristet bis Mai/Juni 2028 Project Bay ist der erste Coworking-Living Space mit direktem Meerzugang und der…",
       "posted_date": 1798470050,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -864,7 +4648,7 @@ window.JOB_DATA = {
       "excerpt": "Hamburg (hybrid) · Teilzeit, ca. 20 Std./Woche – Ausbau auf Vollzeit möglich · ab sofort WAS DICH ERWARTET Agvolution wächst: Mit agmeo, Insights und climavi bauen wir drei Produkte rund um Boden, Klima und Pflanze, und…",
       "posted_date": 1798470050,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -882,7 +4666,7 @@ window.JOB_DATA = {
       "excerpt": "Hamburg (hybrid) oder remote (Deutschland) · Vollzeit · ab sofort WAS DICH ERWARTET Mit agmeo bauen wir die KI-Plattform für die Landwirtschaft: agmeo Farm verbindet alle Umsysteme eines Betriebs in einer Oberfläche,…",
       "posted_date": 1798470050,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -900,7 +4684,7 @@ window.JOB_DATA = {
       "excerpt": "About Qunomedical Help Us Put Patients First and Enhance Healthcare Provider Efficiency at Qunomedical Why Join Us? At Qunomedical, we’re transforming healthcare by placing patients at the heart of everything we do.…",
       "posted_date": 1798470050,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -918,7 +4702,7 @@ window.JOB_DATA = {
       "excerpt": "Technik und Menschen verstehen Du reparierst das Gerät und erklärst, wie es läuft. Wir entwickeln, bauen und betreiben als Familienunternehmen Solarparks, Windparks, Großbatteriespeicher und Umspannwerke für den eigenen…",
       "posted_date": 1798470049,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -936,7 +4720,7 @@ window.JOB_DATA = {
       "excerpt": "Du erkennst im Gespräch schnell, wer wirklich passt, und wartest nicht darauf, dass sich die richtigen Leute von selbst bewerben? Dann lies weiter. Über uns Yunicorn Ventures baut Personal Brands im Finanz- und…",
       "posted_date": 1798470049,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -954,7 +4738,7 @@ window.JOB_DATA = {
       "excerpt": "Why Faculty? For the last 12 years, we have deployed AI in mission critical settings where failure is not an option, and helped leading AI labs – including OpenAI, Anthropic and Google Deepmind – to make sure their…",
       "posted_date": 1798494016,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -972,7 +4756,7 @@ window.JOB_DATA = {
       "excerpt": "Why Faculty? For the last 12 years, we have deployed AI in mission critical settings where failure is not an option, and helped leading AI labs – including OpenAI, Anthropic and Google Deepmind – to make sure their…",
       "posted_date": 1798494016,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -990,7 +4774,7 @@ window.JOB_DATA = {
       "excerpt": "About the Role Join an engineering team building an AI-powered research platform that helps organizations understand customer needs. You will work across product and platform initiatives, taking on complex problems from…",
       "posted_date": 1798494015,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1008,7 +4792,7 @@ window.JOB_DATA = {
       "excerpt": "About the Role Join an engineering team building AI solutions for commercial insurance. This full-stack, client-facing role combines deploying AI agents with improving the core platform based on what you learn in the…",
       "posted_date": 1798494015,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1026,7 +4810,7 @@ window.JOB_DATA = {
       "excerpt": "🚀 About WRITER WRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work…",
       "posted_date": 1798494014,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1044,7 +4828,7 @@ window.JOB_DATA = {
       "excerpt": "🚀 About WRITER WRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work…",
       "posted_date": 1798494014,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1062,7 +4846,7 @@ window.JOB_DATA = {
       "excerpt": "🚀 About WRITER WRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work…",
       "posted_date": 1798494014,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1080,7 +4864,7 @@ window.JOB_DATA = {
       "excerpt": "🚀 About WRITER WRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work…",
       "posted_date": 1798494014,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1098,7 +4882,7 @@ window.JOB_DATA = {
       "excerpt": "🚀 About WRITER WRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work…",
       "posted_date": 1798494014,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1116,7 +4900,7 @@ window.JOB_DATA = {
       "excerpt": "🚀 About WRITER WRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work…",
       "posted_date": 1798494014,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1134,7 +4918,7 @@ window.JOB_DATA = {
       "excerpt": "We're Scan.com , the digital health scale-up making diagnostics accessible, fast, and transparent. Our technology speeds up diagnoses for timely treatments, improving healthcare outcomes for hundreds of patients each…",
       "posted_date": 1798494014,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1152,7 +4936,7 @@ window.JOB_DATA = {
       "excerpt": "About Us At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our…",
       "posted_date": 1798494014,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1170,7 +4954,7 @@ window.JOB_DATA = {
       "excerpt": "We’re on a mission to back the UK’s small businesses like no one else 🚀 Small businesses are the backbone of the economy, and we’re here to help them win. We’ve built a platform that uses clever data to get them the…",
       "posted_date": 1798494013,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1188,7 +4972,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;🚀 We’re on a mission to make money work for everyone.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We’re waving goodbye to the complicated and…",
       "posted_date": 1798484123,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1206,7 +4990,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About Legend&lt;/strong&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;em&gt;Legend is a…",
       "posted_date": 1798484122,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1224,7 +5008,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and be a Force for Good.&lt;/strong&gt;&lt;/h4&gt; &lt;p&gt;At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s…",
       "posted_date": 1798484120,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1242,7 +5026,7 @@ window.JOB_DATA = {
       "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
       "posted_date": 1798483214,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1260,7 +5044,7 @@ window.JOB_DATA = {
       "excerpt": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people…",
       "posted_date": 1798483213,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1278,7 +5062,7 @@ window.JOB_DATA = {
       "excerpt": "As Event Marketing Manager, EMEA, you will help shape how developers, platform teams, and open-source communities experience Coder in person and online. You will plan and execute events that build awareness, create…",
       "posted_date": 1798483213,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1296,7 +5080,7 @@ window.JOB_DATA = {
       "excerpt": "We Are Breaking The Law LawAdvisor was founded in 2015 in Melbourne, Australia with a fearless and ambitious belief: that everybody should have access to justice. We hypothesised that the high costs, inefficiencies, and…",
       "posted_date": 1798482691,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1314,7 +5098,7 @@ window.JOB_DATA = {
       "excerpt": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions&nbsp;for the world's top…",
       "posted_date": 1798481339,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1332,7 +5116,7 @@ window.JOB_DATA = {
       "excerpt": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions&nbsp;for the world's top…",
       "posted_date": 1798481339,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1350,7 +5134,7 @@ window.JOB_DATA = {
       "excerpt": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions&nbsp;for the world's top…",
       "posted_date": 1798481339,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1368,7 +5152,7 @@ window.JOB_DATA = {
       "excerpt": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions&nbsp;for the world's top…",
       "posted_date": 1798481339,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1386,7 +5170,7 @@ window.JOB_DATA = {
       "excerpt": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions&nbsp;for the world's top…",
       "posted_date": 1798481339,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1404,7 +5188,7 @@ window.JOB_DATA = {
       "excerpt": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions&nbsp;for the world's top…",
       "posted_date": 1798481339,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1422,7 +5206,7 @@ window.JOB_DATA = {
       "excerpt": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions&nbsp;for the world's top…",
       "posted_date": 1798481339,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1440,7 +5224,7 @@ window.JOB_DATA = {
       "excerpt": "Quantinuum are seeking an Advance Compiler Engineer to join our growing Quantum Software team in Cambridge, UK. In this role, you will help shape the design and implementation of the next generation TKET quantum…",
       "posted_date": 1798481338,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1458,7 +5242,7 @@ window.JOB_DATA = {
       "excerpt": "About Octopus Electroverse We’re making electric vehicle ownership as smart and as simple as possible, by building the giant, virtual charging platform of the future. In just five years, Octopus Electroverse has grown…",
       "posted_date": 1798481338,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -1476,7 +5260,7 @@ window.JOB_DATA = {
       "excerpt": "What we do. Electric Car Leasing &nbsp; Why we do it. Greener. Fairer. Future. &nbsp; We’re looking for a Senior Fullstack Software Engineer (Python and React) to join our product and engineering team building the…",
       "posted_date": 1798481338,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -1494,7 +5278,7 @@ window.JOB_DATA = {
       "excerpt": "Help us make a big green dent in the universe. We're on a mission to drive the global renewable energy revolution, and we need many more people to help us make our vision a reality. &nbsp; Octopus Energy Generation…",
       "posted_date": 1798481338,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1512,7 +5296,7 @@ window.JOB_DATA = {
       "excerpt": "Master Data Management Supplier Engagement Lead, Global Business Services &nbsp; At IVC Evidensia, we are a leading veterinary services provider in Europe and North America with more than 2,500 clinics and hospitals…",
       "posted_date": 1798481338,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1530,7 +5314,7 @@ window.JOB_DATA = {
       "excerpt": "Are you a bit tired of the standard, old-fashioned way of doing things in the construction industry?&nbsp; Do you get deep satisfaction from making things run more efficiently using a good dose of common sense and maybe…",
       "posted_date": 1798481337,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1548,7 +5332,7 @@ window.JOB_DATA = {
       "excerpt": "Are you a seasoned project controls guru that is a bit tired of the standard old-fashioned way of doing things in the construction industry?&nbsp; Do you get deep satisfaction from making things run more efficiently…",
       "posted_date": 1798481337,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1566,277 +5350,7 @@ window.JOB_DATA = {
       "excerpt": "Are you a seasoned construction planner that is a bit tired of the standard old-fashioned way of doing things in the construction industry? Do you get deep satisfaction from making things run more efficiently using a…",
       "posted_date": 1798481337,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-cyber-underwriter-london-any-location-342047",
-      "title": "Senior Cyber Underwriter, London",
-      "company": "Uk Coalition",
-      "location": "Any location",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/uk-coalition/senior-cyber-underwriter-london-any-location-342047",
-      "tags": "GTM - UK",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;About us&lt;/span&gt;&lt;/h4&gt; &lt;p&gt;Coalition is the world&#39;s first Active Insurance provider designed to…",
-      "posted_date": 1798473327,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:digital-native-ai-account-executive-london-7728",
-      "title": "Digital Native AI Account Executive",
-      "company": "Assemblyai",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/assemblyai/digital-native-ai-account-executive-london-7728",
-      "tags": "Sales",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h3&gt;&lt;strong&gt;Why AssemblyAI&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice…",
-      "posted_date": 1798473326,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:strategic-account-executive-uki-public-sector-london-90856",
-      "title": "Strategic Account Executive (UKI) - Public Sector",
-      "company": "Datadog",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/strategic-account-executive-uki-public-sector-london-90856",
-      "tags": "Enterprise Sales",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p&gt;Our Strategic Account Executives target and close new business with Datadog’s largest, most strategic customers and prospects. In this role you’ll be focused on uncovering the pain points organizations face as…",
-      "posted_date": 1798473325,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:strategic-account-executive-uki-london-108915",
-      "title": "Strategic Account Executive (UKI)",
-      "company": "Datadog",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/strategic-account-executive-uki-london-108915",
-      "tags": "Enterprise Sales",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p&gt;Our Strategic Account Executives target and close new business with Datadog’s largest, most strategic customers and prospects. In this role you’ll be focused on uncovering the pain points organizations face as…",
-      "posted_date": 1798473325,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-sales-engineer-public-sector-uk-london-107714",
-      "title": "Senior Sales Engineer - Public Sector (UK)",
-      "company": "Datadog",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/senior-sales-engineer-public-sector-uk-london-107714",
-      "tags": "Enterprise Sales Engineering",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;As an Enterprise Sales Engineer, you will provide technical expertise through sales presentations, product demonstrations, and supporting technical evaluations…",
-      "posted_date": 1798473325,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:enterprise-account-executive-uki-public-sector-london-253267",
-      "title": "Enterprise Account Executive (UKI) - Public Sector",
-      "company": "Datadog",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/enterprise-account-executive-uki-public-sector-london-253267",
-      "tags": "Enterprise Sales",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p&gt;Our Enterprise Sales Executives target and close new business with Datadog’s largest, most strategic customers and prospects. In this role you’ll be focused on uncovering the pain points organizations face as…",
-      "posted_date": 1798473325,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:enterprise-account-executive-uki-london-298839",
-      "title": "Enterprise Account Executive - UKI",
-      "company": "Datadog",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/enterprise-account-executive-uki-london-298839",
-      "tags": "Enterprise Sales",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p&gt;Our Enterprise Sales Executives target and close new business with Datadog’s largest, most strategic customers and prospects. In this role you’ll be focused on uncovering the pain points organizations face as…",
-      "posted_date": 1798473325,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-product-manager-450964",
-      "title": "Senior Product Manager",
-      "company": "Affirm",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/affirm/senior-product-manager-450964",
-      "tags": "Product Marketing",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what…",
-      "posted_date": 1798473323,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-brand-designer-web-london-133336",
-      "title": "Senior Brand Designer, Web",
-      "company": "Synthesia",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/synthesia/senior-brand-designer-web-london-133336",
-      "tags": "Marketing Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Synthesia is the world’s leading AI video platform for business, used by over 90% of the Fortune 100. Founded in 2017, the company is headquartered in London, with offices and teams across Europe and the US. As AI…",
-      "posted_date": 1798472414,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-frontend-engineer-marketing-website-london-263616",
-      "title": "Senior Frontend Engineer, Marketing Website",
-      "company": "Synthesia",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/synthesia/senior-frontend-engineer-marketing-website-london-263616",
-      "tags": "Marketing Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Synthesia is the world’s leading AI video platform for business, used by over 90% of the Fortune 100. Founded in 2017, the company is headquartered in London, with offices and teams across Europe and the US. As AI…",
-      "posted_date": 1798472414,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Frontend"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-lifecycle-manager-london-299080",
-      "title": "Senior Lifecycle Manager",
-      "company": "Synthesia",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/synthesia/senior-lifecycle-manager-london-299080",
-      "tags": "Marketing Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Synthesia is the world’s leading AI video platform for business, used by over 90% of the Fortune 100. Founded in 2017, the company is headquartered in London, with offices and teams across Europe and the US. As AI…",
-      "posted_date": 1798472414,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:global-head-of-programmatic-product-london-216833",
-      "title": "Global Head of Programmatic Product",
-      "company": "Jellyfish",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/jellyfish/global-head-of-programmatic-product-london-216833",
-      "tags": "Paid Media Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "At Jellyfish, we believe in the power of diverse perspectives and inclusive collaboration. We welcome individuals who excel in collaborative, varied teams and value the unique contributions that each person brings to…",
-      "posted_date": 1798472413,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:partner-marketing-manager-london-237309",
-      "title": "Partner Marketing Manager",
-      "company": "Omnea",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/partner-marketing-manager-london-237309",
-      "tags": "Go To Market Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes…",
-      "posted_date": 1798472412,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:comms-manager-london-245510",
-      "title": "Comms Manager",
-      "company": "Omnea",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/comms-manager-london-245510",
-      "tags": "Go To Market Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes…",
-      "posted_date": 1798472412,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-events-manager-london-273283",
-      "title": "Senior Events Manager",
-      "company": "Omnea",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/senior-events-manager-london-273283",
-      "tags": "Go To Market Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes…",
-      "posted_date": 1798472412,
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1854,7 +5368,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Who is Tenable?&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Tenable® is the exposure management company, helping organizations understand and reduce cyber risk…",
       "posted_date": 1798494919,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1872,7 +5386,7 @@ window.JOB_DATA = {
       "excerpt": "Chez Exotec, nous mettons l’excellence technologique au service de la redéfinition des relations entre humains et robots. A travers le monde, nos solutions révolutionnent la façon dont nos client·e·s délivrent leurs…",
       "posted_date": 1798489210,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1890,7 +5404,7 @@ window.JOB_DATA = {
       "excerpt": "Votre mission Vous aimez comprendre les systèmes de bout en bout, du matériel jusqu’aux services Linux, et résoudre des problématiques techniques complexes ? Au sein de l’équipe Infra Core d’Exotec, vous concevez,…",
       "posted_date": 1798489210,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1908,7 +5422,7 @@ window.JOB_DATA = {
       "excerpt": "🌟 VO2 GROUP : Leader français indépendant en conseil Tech et Digital Entre conseil stratégique et réalisation technologique, nous cultivons un esprit \"boutique\" : de l'excellence, de l'humain et une forte culture de…",
       "posted_date": 1798481339,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1926,7 +5440,7 @@ window.JOB_DATA = {
       "excerpt": "Manager – Conseil Comptable&nbsp;et Support Opérationnel CFGI se développe et embauche des candidats passionnés par l’opérationnel, le conseil comptable et financier, et ayant une expérience dans un “Big 4”, pour…",
       "posted_date": 1798481335,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1944,7 +5458,7 @@ window.JOB_DATA = {
       "excerpt": "Work alongside our innovative team based in Auckland, New Zealand! We are seeking talented individuals excited about the opportunity to learn, expand their skillset and support our company, while also seeking an…",
       "posted_date": 1798481335,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1962,7 +5476,7 @@ window.JOB_DATA = {
       "excerpt": "🪐&nbsp;Discover our galaxy &nbsp; Join the Future of Work ! Malt is Europe's leading freelance marketplace, connecting over 1,000,000 talented freelancers with 100,000+ companies. Founded in 2013, we're transforming how…",
       "posted_date": 1798481335,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1980,7 +5494,7 @@ window.JOB_DATA = {
       "excerpt": "🪐&nbsp;Discover our galaxy &nbsp; Join the Future of Work ! Malt is Europe's leading freelance marketplace, connecting over 1,000,000 talented freelancers with 100,000+ companies. Founded in 2013, we're transforming how…",
       "posted_date": 1798481335,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -1998,7 +5512,7 @@ window.JOB_DATA = {
       "excerpt": "Unison is a telecom and renewables infrastructure investment firm funded in partnership with Ardian - the global investment house based in Paris with over $150 billion in assets under management. Unison commenced…",
       "posted_date": 1798481334,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2016,7 +5530,7 @@ window.JOB_DATA = {
       "excerpt": "💼What your missions will be: Own Bigblue’s Content Strategy: &nbsp;Develop and execute a content roadmap spanning customer stories, newsletters, landing pages, and high-impact video content. Lead Social Media: Manage…",
       "posted_date": 1798481333,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2034,7 +5548,7 @@ window.JOB_DATA = {
       "excerpt": "E-commerce is booming — but independent brands still struggle to match the seamless logistics of giants like Amazon. At Bigblue , we’re on a mission to change that. We help brands by democratizing best-in-class…",
       "posted_date": 1798481333,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2052,7 +5566,7 @@ window.JOB_DATA = {
       "excerpt": "OTO Technology accompagne ses clients dans la mise en place et le développement de solutions IT. Depuis 2011, nos équipes misent sur l’intelligence collective et l’engagement de ses collaborateurs pour fournir un…",
       "posted_date": 1798477246,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2070,7 +5584,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;p&gt;We’re looking for Software Engineering Interns to help build and scale the systems that power Datadog’s observability and security platform. Interns contribute directly to real-world engineering challenges…",
       "posted_date": 1798473325,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2088,7 +5602,7 @@ window.JOB_DATA = {
       "excerpt": "About Jellyfish Jellyfish is a global, full-service digital agency bringing strategy, creative, data, media planning and buying, and technology together under one roof. With 1,600 Jellies across 38 offices, we are…",
       "posted_date": 1798472413,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2106,7 +5620,7 @@ window.JOB_DATA = {
       "excerpt": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes…",
       "posted_date": 1798472412,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2124,7 +5638,7 @@ window.JOB_DATA = {
       "excerpt": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes…",
       "posted_date": 1798472412,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2142,7 +5656,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Flexport:&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;At Flexport, we believe global trade can move the human race forward. That’s why it’s our…",
       "posted_date": 1798494919,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2160,7 +5674,7 @@ window.JOB_DATA = {
       "excerpt": "The PureGym Way As part of the international PureGym Group , we are the second largest European gym operator . With over 700 gyms worldwide , you can currently find us in the UK, USA, Saudi Arabia, Switzerland and…",
       "posted_date": 1798493497,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2178,7 +5692,7 @@ window.JOB_DATA = {
       "excerpt": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people…",
       "posted_date": 1798483213,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2196,7 +5710,7 @@ window.JOB_DATA = {
       "excerpt": "Scholar Rock is delivering muscle-targeted breakthroughs to transform the treatment of spinal muscular atrophy (SMA) and other rare neuromuscular diseases where muscle atrophy remains a critical unmet need. As a global…",
       "posted_date": 1798481335,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2214,7 +5728,7 @@ window.JOB_DATA = {
       "excerpt": "Scholar Rock is delivering muscle-targeted breakthroughs to transform the treatment of spinal muscular atrophy (SMA) and other rare neuromuscular diseases where muscle atrophy remains a critical unmet need. As a global…",
       "posted_date": 1798481335,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2232,7 +5746,7 @@ window.JOB_DATA = {
       "excerpt": "Scholar Rock is delivering muscle-targeted breakthroughs to transform the treatment of spinal muscular atrophy (SMA) and other rare neuromuscular diseases where muscle atrophy remains a critical unmet need. As a global…",
       "posted_date": 1798481335,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2250,7 +5764,7 @@ window.JOB_DATA = {
       "excerpt": "Scholar Rock is delivering muscle-targeted breakthroughs to transform the treatment of spinal muscular atrophy (SMA) and other rare neuromuscular diseases where muscle atrophy remains a critical unmet need. As a global…",
       "posted_date": 1798481335,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2268,7 +5782,7 @@ window.JOB_DATA = {
       "excerpt": "Für ein langfristiges Projekt bei unserem Kunden in Bern (mit Remote-Anteil), suchen wir einen Senior Business Engineer (m/w/d) - Avaloq / Market Operations. Key Facts Start: 01.01.2027 Dauer: Nicht bekannt Auslastung:…",
       "posted_date": 1798470049,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2286,7 +5800,7 @@ window.JOB_DATA = {
       "excerpt": "About us Sierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they…",
       "posted_date": 1798483212,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2304,7 +5818,7 @@ window.JOB_DATA = {
       "excerpt": "Geef leiding aan industriële miljoenenprojecten door heel Europa. 🌍 Als Senior Projectmanager Industriële Sloop bij Van Vliet Demolition draag je de volledige financiële en operationele eindverantwoordelijkheid voor…",
       "posted_date": 1798482691,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2322,7 +5836,7 @@ window.JOB_DATA = {
       "excerpt": "About Finom &nbsp; Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one…",
       "posted_date": 1798481338,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -2340,907 +5854,7 @@ window.JOB_DATA = {
       "excerpt": "ABOUT INSIFY We sell a mix of insurance products to small businesses (SME's) in the Netherlands, Germany and France, and we are in the process of scaling into more markets.&nbsp; Insurance infrastructure is brutal to…",
       "posted_date": 1798481334,
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172853",
-      "title": "Senior Frontend Software Engineer | Fraud Services",
-      "company": "Wellhub",
-      "location": "Brazil",
-      "url": "https://jobicy.com/jobs/172853-senior-frontend-software-engineer-fraud-services",
-      "tags": "Software Engineering Part-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Part-Time",
-      "excerpt": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness,…",
-      "posted_date": "2026-12-28T21:51:23+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Frontend"
-      ]
-    },
-    {
-      "id": "jobicy:172850",
-      "title": "Financial Systems Senior Manager (NetSuite)",
-      "company": "Wellhub",
-      "location": "Brazil",
-      "url": "https://jobicy.com/jobs/172850-financial-systems-senior-manager-netsuite",
-      "tags": "Finance & Accounting Part-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Part-Time",
-      "excerpt": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness,…",
-      "posted_date": "2026-12-28T21:50:44+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:169220",
-      "title": "Staff Engineer (100% Remote within Spain)",
-      "company": "Docplanner",
-      "location": "Spain",
-      "url": "https://jobicy.com/jobs/169220-staff-engineer-100-remote-within-spain",
-      "tags": "Software Engineering Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Welcome to the good side of tech 👋 You might have heard about us, but with a different name: Doctoralia. It all started 12 years ago when we asked ourselves: is anyone in healthcare thinking about patients? We jumped in…",
-      "posted_date": "2026-12-28T21:40:21+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172837",
-      "title": "Partnerships Operations Associate",
-      "company": "TRM Labs",
-      "location": "Ireland,  UK,  USA",
-      "url": "https://jobicy.com/jobs/172837-partnerships-operations-associate",
-      "tags": "Business Development Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build…",
-      "posted_date": "2026-12-28T21:38:44+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172831",
-      "title": "Techical Support",
-      "company": "Binance",
-      "location": "Hong Kong",
-      "url": "https://jobicy.com/jobs/172831-techical-support",
-      "tags": "Technical Support Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T21:37:26+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172820",
-      "title": "Regulatory Governance Manager",
-      "company": "Binance",
-      "location": "Brazil,  Mexico,  UAE,  UK,  USA",
-      "url": "https://jobicy.com/jobs/172820-regulatory-governance-manager",
-      "tags": "Legal & Compliance Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T21:36:27+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172817",
-      "title": "Product Designer",
-      "company": "Binance",
-      "location": "Singapore",
-      "url": "https://jobicy.com/jobs/172817-product-designer",
-      "tags": "Web, UI & UX Design Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T21:35:55+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172813",
-      "title": "OTC Sales Trader",
-      "company": "Binance",
-      "location": "Hong Kong,  UAE",
-      "url": "https://jobicy.com/jobs/172813-otc-sales-trader",
-      "tags": "Finance & Accounting Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T21:35:53+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172725",
-      "title": "Data Protection & Quality Management Officer",
-      "company": "Orcrist Technologies",
-      "location": "Germany",
-      "url": "https://jobicy.com/jobs/172725-data-protection-quality-management-officer",
-      "tags": "Legal & Compliance Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "ORCRIST Technologies was founded in Berlin in 2023 by technology visionaries and security experts and now has more than 150 employees. The medium-sized company operates independently and without external financing. It…",
-      "posted_date": "2026-12-28T21:21:33+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172714",
-      "title": "Senior Solutions Engineer | UK | Remote",
-      "company": "Grafana Labs",
-      "location": "UK",
-      "url": "https://jobicy.com/jobs/172714-senior-solutions-engineer-uk-remote",
-      "tags": "Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale.…",
-      "posted_date": "2026-12-28T21:16:55+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172713",
-      "title": "Influencer Marketing Coordinator (Jr. Associate)",
-      "company": "Fresh Prints",
-      "location": "Philippines",
-      "url": "https://jobicy.com/jobs/172713-influencer-marketing-coordinator-jr-associate",
-      "tags": "Marketing & Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Fresh Prints is hiring an Influencer Marketing Coordinator to find, reach, and manage the creators behind our campus campaigns. You will own the top of our influencer pipeline: scouting creators who fit our audience,…",
-      "posted_date": "2026-12-28T21:16:53+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:171934",
-      "title": "Bilingual Registered Nurse - Oscar Virtual Care",
-      "company": "Oscar",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/171934-bilingual-registered-nurse-oscar-virtual-care",
-      "tags": "Healthcare & Medical Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Oscar Health is hiring a Bilingual Registered Nurse to join our Oscar Virtual Care team. About the role: You will provide and coordinate care for Oscar members in a virtual patient centered medical home. You will work…",
-      "posted_date": "2026-12-28T21:10:15+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:171933",
-      "title": "Bilingual Nurse Practitioner / Physician Assistant - Oscar Virtual Care (Part-time)",
-      "company": "Oscar",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/171933-bilingual-nurse-practitioner-physician-assistant-oscar-virtual-care-part-time",
-      "tags": "Healthcare & Medical Part-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Part-Time",
-      "excerpt": "Hi, we're Oscar Medical Group. We're hiring a Nurse Practitioner or Physician Assistant to join our Virtual Urgent Care team. At Oscar Medical Group, we are refactoring healthcare. We want to help each of our members…",
-      "posted_date": "2026-12-28T20:55:14+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172710",
-      "title": "Board Certified Behavior Analyst (BCBA) Tuition Reimbursement Offered!!",
-      "company": "Above and Beyond Therapy",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172710-board-certified-behavior-analyst-bcba-tuition-reimbursement-offered",
-      "tags": "Healthcare & Medical Part-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Part-Time",
-      "excerpt": "Above and Beyond Therapy is looking for exceptional Board Certified Behavior Analysts (BCBAs) to join our team. We invest in the delivery of outstanding quality care by designing an environment where all employees can…",
-      "posted_date": "2026-12-28T20:17:14+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172709",
-      "title": "AI Product Manager, Agents & Orchestration",
-      "company": "1mind",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172709-ai-product-manager-agents-orchestration",
-      "tags": "Product & Operations Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "AI Product Manager, Agents &amp; Orchestration This is a fully remote opportunity and can be worked from any location in the United States. About Us 1mind is building the next generation of revenue teams. We are…",
-      "posted_date": "2026-12-28T20:17:13+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172708",
-      "title": "Strategic Account Executive - Inference",
-      "company": "Prime Intellect",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172708-strategic-account-executive-inference",
-      "tags": "Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Own Your Intelligence Prime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team. We believe every company should own…",
-      "posted_date": "2026-12-28T20:16:55+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172707",
-      "title": "Security Engineer, AI Platform",
-      "company": "Brain Co.",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172707-security-engineer-ai-platform",
-      "tags": "Cybersecurity Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Our Mission Rebuild the global economy for the AI era. About Brain Co. Most of the economy was built before AI. Brain Co. builds AI-first organizations so the institutions everyone depends on can serve more people, take…",
-      "posted_date": "2026-12-28T20:16:53+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172706",
-      "title": "Medical Director, Child and Adolescent Psychiatrist",
-      "company": "Brightline",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172706-medical-director-child-and-adolescent-psychiatrist",
-      "tags": "Healthcare & Medical Part-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Part-Time",
-      "excerpt": "Medical Director, Psychiatry (Child and Adolescent Psychiatrist, Part-Time, Remote) About the Role We are searching for a board-certified Child and Adolescent Psychiatrist to serve as part-time Medical Director of our…",
-      "posted_date": "2026-12-28T20:16:51+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172705",
-      "title": "Associate Attorney",
-      "company": "Tyson &#038; Mendes LLP",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172705-associate-attorney-2",
-      "tags": "Legal & Compliance Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Join Tyson &amp; Mendes | Associate Attorney | San Antonio, Texas Elevate Your Trial Skills. Grow Your Career. Be Part of an Exceptional Team. Please note: An active bar license in the State of Texas, a minimum of three…",
-      "posted_date": "2026-12-28T20:16:50+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172702",
-      "title": "Marketing Manager, Brazil",
-      "company": "Ahrefs",
-      "location": "Brazil",
-      "url": "https://jobicy.com/jobs/172702-marketing-manager-brazil-2",
-      "tags": "Marketing & Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "About Ahrefs Ahrefs is an all-in-one marketing intelligence platform used by marketers, businesses and agencies around the world. Our tools help people understand search demand, analyse competitors, improve website…",
-      "posted_date": "2026-12-28T20:16:16+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172701",
-      "title": "Certified Peer - Delaware",
-      "company": "Marigold Health",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172701-certified-peer-delaware-2",
-      "tags": "Healthcare & Medical Part-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Part-Time",
-      "excerpt": "Great opportunity for recovery coaches and peers to have a voice and make a difference! Marigold Health is looking for an innovative peer/recovery coach to help people find their path to wellness and reduced substance…",
-      "posted_date": "2026-12-28T20:16:14+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172699",
-      "title": "Payments Lead",
-      "company": "Kalshi",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172699-payments-lead-2",
-      "tags": "Product & Operations Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Kalshi is defining a new category Kalshi has defined a new category: prediction markets. Kalshi allows people to trade on the outcome of any events and turn any question about the future into a financial asset. Kalshi…",
-      "posted_date": "2026-12-28T20:16:12+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172698",
-      "title": "Board Certified Behavior Analyst (BCBA) REMOTE",
-      "company": "Above and Beyond Therapy",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172698-board-certified-behavior-analyst-bcba-remote",
-      "tags": "Healthcare & Medical Part-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Part-Time",
-      "excerpt": "Above &amp; Beyond Therapy is excited to enter Maryland! We are looking for local BCBAs to join our team! Above and Beyond Therapy is looking for exceptional Board Certified Behavior Analysts (BCBAs) to join our team.…",
-      "posted_date": "2026-12-28T20:16:11+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172697",
-      "title": "Head of Sales - Inference",
-      "company": "Prime Intellect",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172697-head-of-sales-inference",
-      "tags": "Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Own Your Intelligence Prime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team. We believe every company should own…",
-      "posted_date": "2026-12-28T20:16:09+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:171932",
-      "title": "Bilingual Medical Assistant (Part-Time)",
-      "company": "Oscar",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/171932-bilingual-medical-assistant-part-time",
-      "tags": "Healthcare & Medical Part-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Part-Time",
-      "excerpt": "Hi, we're Oscar Medical Group. We're hiring a Bilingual Medical Assistant to join our Oscar Virtual Care Team. At Oscar Medical Group, we are refactoring healthcare. We want to help each of our members achieve their…",
-      "posted_date": "2026-12-28T20:05:52+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172693",
-      "title": "Monitor Liaison Office - Project Coordinator",
-      "company": "Binance",
-      "location": "Singapore,  UAE,  UK",
-      "url": "https://jobicy.com/jobs/172693-monitor-liaison-office-project-coordinator",
-      "tags": "Legal & Compliance Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T19:37:03+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172692",
-      "title": "Marketing Manager (Thailand)",
-      "company": "Binance",
-      "location": "Thailand",
-      "url": "https://jobicy.com/jobs/172692-marketing-manager-thailand",
-      "tags": "Marketing & Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T19:37:02+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172689",
-      "title": "Lifecycle & CRM - LATAM",
-      "company": "Binance",
-      "location": "Brazil,  Mexico",
-      "url": "https://jobicy.com/jobs/172689-lifecycle-crm-latam-2",
-      "tags": "Marketing & Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T19:36:33+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172685",
-      "title": "Investigative Attorney (1 year contract)",
-      "company": "Binance",
-      "location": "UK,  USA",
-      "url": "https://jobicy.com/jobs/172685-investigative-attorney-1-year-contract",
-      "tags": "Legal & Compliance Contract",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Contract",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T19:35:47+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:171931",
-      "title": "Bilingual Behavioral Health Care Manager",
-      "company": "Oscar",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/171931-bilingual-behavioral-health-care-manager",
-      "tags": "Healthcare & Medical Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Hi, we're Oscar . We're hiring a Bilingual Behavioral Health Care Manager to join our Oscar Virtual Care team. Oscar is the first health insurance company built around a full stack technology platform and a relentless…",
-      "posted_date": "2026-12-28T19:35:18+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172675",
-      "title": "Executive Administrative Assistant",
-      "company": "Binance",
-      "location": "UAE",
-      "url": "https://jobicy.com/jobs/172675-executive-administrative-assistant",
-      "tags": "Admin & Virtual Assistance Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T19:32:42+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172674",
-      "title": "Events & Community Intern(Brazil)",
-      "company": "Binance",
-      "location": "Brazil",
-      "url": "https://jobicy.com/jobs/172674-events-community-intern-brazil",
-      "tags": "Marketing & Sales Internship",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Internship",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T19:32:40+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172670",
-      "title": "Customer Service Representative (Arabic & English)",
-      "company": "Binance",
-      "location": "Malaysia",
-      "url": "https://jobicy.com/jobs/172670-customer-service-representative-arabic-english",
-      "tags": "Customer Support & Success Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T19:32:02+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172665",
-      "title": "Client Manager, VIP/ Institutional Clients- Senior Specialist",
-      "company": "Binance",
-      "location": "Hong Kong",
-      "url": "https://jobicy.com/jobs/172665-client-manager-vip-institutional-clients-senior-specialist",
-      "tags": "Business Development Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T19:32:00+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172663",
-      "title": "Chief Information Security Officer - Japan",
-      "company": "Binance",
-      "location": "Japan",
-      "url": "https://jobicy.com/jobs/172663-chief-information-security-officer-japan",
-      "tags": "Cybersecurity Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T19:31:23+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172651",
-      "title": "Binance Accelerator Program - Growth Marketing (Vietnam)",
-      "company": "Binance",
-      "location": "Vietnam",
-      "url": "https://jobicy.com/jobs/172651-binance-accelerator-program-growth-marketing-vietnam",
-      "tags": "Marketing & Sales Internship",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Internship",
-      "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our…",
-      "posted_date": "2026-12-28T19:30:48+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172631",
-      "title": "Director, Enterprise IT",
-      "company": "Airalo",
-      "location": "Spain,  UK",
-      "url": "https://jobicy.com/jobs/172631-director-enterprise-it",
-      "tags": "DevOps & Infrastructure Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Help Us Build The Future of Travel At Airalo , we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in…",
-      "posted_date": "2026-12-28T19:25:53+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:168034",
-      "title": "Crisis Specialist I",
-      "company": "Solari, Inc.",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/168034-crisis-specialist-i",
-      "tags": "Healthcare & Medical Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Work Location 100% Remote (Applicants must reside in Oklahoma ) Role Focus: Answering incoming 988 crisis calls for the state of Oklahoma. Schedule &amp; Shift Differential Full-Time Commitment: 40 hours/week Extra Pay:…",
-      "posted_date": "2026-12-28T19:05:14+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:167998",
-      "title": "Architect II",
-      "company": "CannonDesign",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/167998-architect-ii",
-      "tags": "Creative & Design Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This position may be filled anywhere in the United States. ABOUT THE ROLE This position will have…",
-      "posted_date": "2026-12-28T18:45:28+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172627",
-      "title": "Enterprise Account Executive - Retail",
-      "company": "Databricks",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172627-enterprise-account-executive-retail",
-      "tags": "Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "SLSQ327R430 Candidates in the listed location(s) are highly encouraged for this role Remote - Dallas (ideal) Remote - Austin Remote - Charlotte, NC Remote - Chicago Remote - Boston As a Strategic Enterprise Account…",
-      "posted_date": "2026-12-28T18:16:56+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172626",
-      "title": "Enterprise Account Executive - Financial Services",
-      "company": "Databricks",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172626-enterprise-account-executive-financial-services-2",
-      "tags": "Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "SLSQ128R82 As an Enterprise Account Executive at Databricks , you are a seasoned sales professional with experience selling to Financial Services accounts. You know how to sell innovation and change through customer…",
-      "posted_date": "2026-12-28T18:16:54+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172625",
-      "title": "Lead Product Manager, Salesforce, Sales Cloud and PRM",
-      "company": "SolarWinds",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172625-lead-product-manager-salesforce-sales-cloud-and-prm",
-      "tags": "Product & Operations Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "At SolarWinds , we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help…",
-      "posted_date": "2026-12-28T18:16:52+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172624",
-      "title": "Enterprise Account Executive, Federal Financials",
-      "company": "Databricks",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172624-enterprise-account-executive-federal-financials",
-      "tags": "Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "SLSQ128R10 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. As an Enterprise Account Executive at Databricks , you are a seasoned sales…",
-      "posted_date": "2026-12-28T18:16:51+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172623",
-      "title": "Lead Product Manager, NetSuite Order-to-Cash",
-      "company": "SolarWinds",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172623-lead-product-manager-netsuite-order-to-cash",
-      "tags": "Product & Operations Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "At SolarWinds , we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help…",
-      "posted_date": "2026-12-28T18:16:49+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172622",
-      "title": "Enterprise Account Executive, Federal Civilian",
-      "company": "Databricks",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172622-enterprise-account-executive-federal-civilian",
-      "tags": "Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "SLSQ427R595 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. As an Enterprise Account Executive at Databricks , you will be responsible for…",
-      "posted_date": "2026-12-28T18:16:24+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172621",
-      "title": "Integrations Architect, Enterprise Applications",
-      "company": "SolarWinds",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172621-integrations-architect-enterprise-applications",
-      "tags": "Software Engineering Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "At SolarWinds , we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help…",
-      "posted_date": "2026-12-28T18:16:23+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172620",
-      "title": "Enterprise Account Executive",
-      "company": "Databricks",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172620-enterprise-account-executive-2",
-      "tags": "Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "P-1022 Ideal locations: Remote - Phoenix Remote - Texas Remote - California Remote - North Carolina Remote - Boston As a Enterprise Account Executive at Databricks , you are a sales professional experienced in leading…",
-      "posted_date": "2026-12-28T18:16:21+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172619",
-      "title": "Senior Product Manager I, Expert Apply",
-      "company": "BOLD",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172619-senior-product-manager-i-expert-apply-2",
-      "tags": "Product & Operations Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "At BOLD , our mission is to transform the lives of job seekers globally through trusted brands like Monster, MyPerfectResume, and FlexJobs. As a Senior Product Manager on our Jobs pillar, you will drive this mission…",
-      "posted_date": "2026-12-28T18:16:19+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172617",
-      "title": "District Partnerships, West",
-      "company": "Goalbook",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172617-district-partnerships-west",
-      "tags": "Sales Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Are you a former educator with business experience looking for your next challenge in the education space? At Goalbook , our mission is to empower teachers to transform instruction so that ALL students can succeed. We…",
-      "posted_date": "2026-12-28T18:16:17+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "jobicy:172614",
-      "title": "Senior Data Scientist, Product Analytics",
-      "company": "BOLD",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172614-senior-data-scientist-product-analytics-2",
-      "tags": "Data Science & Analytics Full-Time",
-      "source": "Jobicy",
-      "salary": "",
-      "employment_type": "Full-Time",
-      "excerpt": "Reporting to VP, Analytics &amp; Data Science, the Senior Data Scientist, Product Analytics will provide critical insights to business partners and strategic support to the executive team. You’ll have a significant…",
-      "posted_date": "2026-12-28T18:16:15+00:00",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -3258,7 +5872,7 @@ window.JOB_DATA = {
       "excerpt": "DISCLAIMER: There may be incorrect openings posted on third party websites.",
       "posted_date": "",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -3276,7 +5890,7 @@ window.JOB_DATA = {
       "excerpt": "About the Role We are looking for an AI-native, forward-deployed Product Designer to drive Brand experience and actions across our product suite.",
       "posted_date": "",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -3294,7 +5908,7 @@ window.JOB_DATA = {
       "excerpt": "Job Title: Software Engineer, Platform Engineering Job Type: Full-time Location: Remote The Role We're looking for a Full-Stack Engineer who enjoys building things from scratch, taking ownership, and moving fast.",
       "posted_date": "",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -3312,7 +5926,7 @@ window.JOB_DATA = {
       "excerpt": "Who we are: Quavo is the industry leader in fraud and disputes management technology, offering the world’s only E2E cloud-based Disputes as a Service solution for issuing financial services organizations.",
       "posted_date": "",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -3330,7 +5944,7 @@ window.JOB_DATA = {
       "excerpt": "Job Description Summary The Customer Service Process Lead is responsible for leading day-to-day operations of the escalations support team and managing elevated customer issues.",
       "posted_date": "",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -3348,1146 +5962,7 @@ window.JOB_DATA = {
       "excerpt": "Contract Clinical Recruiter (Nurse Practitioner Recruitment) Location: Remote, United States Employment Type: Full-Time Contract (1099) | 40 Hours per Week Contract Duration: 90 Days, with Potential to Extend…",
       "posted_date": "",
       "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:samsara:Order Management Specialist",
-      "title": "Order Management Specialist",
-      "company": "Samsara",
-      "location": "Mexico",
-      "url": "https://himalayas.app/jobs/samsara",
-      "tags": "Order-Management-Specialist Deal-Desk-Specialist Order-Management-Analyst Contract-Specialist Sales-Operations-Specialist Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:qoria-com:Associate Education Monitoring Analyst - Shift 2-1030pm",
-      "title": "Associate Education Monitoring Analyst - Shift 2-1030pm",
-      "company": "Qoria",
-      "location": "United Kingdom",
-      "url": "https://himalayas.app/jobs/qoria-com",
-      "tags": "Education-Monitoring-Analyst Content-Moderator Online-Safety-Analyst Safeguards-Analyst Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "GBP 26k – GBP 26k",
-      "employment_type": "Full Time",
-      "excerpt": "Want to deliver tech with purpose, with people who care?",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:qoria-com:Site Reliability Engineer (SRE)",
-      "title": "Site Reliability Engineer (SRE)",
-      "company": "Qoria",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/qoria-com",
-      "tags": "Site-Reliability-Engineer DevOps-Engineer Cloud-Infrastructure-Engineer Platform-Engineer Reliability-Engineer Senior Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Want to deliver tech with purpose, with people who care?",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:stefanini:Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior",
-      "title": "Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior",
-      "company": "Stefanini",
-      "location": "Argentina",
-      "url": "https://himalayas.app/jobs/stefanini",
-      "tags": "Applied-AI-Engineer Automation-Engineer QA-Analyst QA-Manager Senior Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "¡Sé parte de Stefanini! En Stefanini somos más de 30.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:RSA - Flight Centre Your Way (Nationwide, South Africa)",
-      "title": "RSA - Flight Centre Your Way (Nationwide, South Africa)",
-      "company": "Flight Centre Travel Group",
-      "location": "South Africa",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Travel-Consultant Sales-Consultant Customer-Service-Consultant Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "ABOUT THE OPPORTUNITY Do you thrive on creating unforgettable travel experiences and turning customer dreams into reality?",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:nttdata:AI Solutions and Go-to-Market Healthcare Senior Director - REMOTE role in US (Pl",
-      "title": "AI Solutions and Go-to-Market Healthcare Senior Director - REMOTE role in US (Pl",
-      "company": "NTT DATA",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/nttdata",
-      "tags": "AI-Solutions-Director Data-and-AI-Consulting-Director Healthcare-AI-Director Go-To-Market-Director AI-Sales-And-Marketing-Director Director Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Req ID: 395427 NTT DATA strives to hire exceptional, innovative and passionate individuals who want to grow with us.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:wintermeyer-ventures:Founding B2B Sales Representative, AI Infrastructure",
-      "title": "Founding B2B Sales Representative, AI Infrastructure",
-      "company": "Wintermeyer Ventures",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/wintermeyer-ventures",
-      "tags": "Lead-Sales-Representative B2B-Sales-Representative Account-Executive Business-Development-Representative Sales-Development-Representative Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$70k – $100k",
-      "employment_type": "Full Time",
-      "excerpt": "Clera is a recruiting firm. We're hiring for this role on behalf of a client.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:transamerica:Senior Manager, Fund Administration - Transamerica AM",
-      "title": "Senior Manager, Fund Administration - Transamerica AM",
-      "company": "Transamerica",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/transamerica",
-      "tags": "Fund-Administration-Manager Asset-Manager Fund-Operations Portfolio-Operations-Manager Financial-Reporting-Manager Senior Full Time",
-      "source": "Himalayas",
-      "salary": "$150k – $170k",
-      "employment_type": "Full Time",
-      "excerpt": "Job Family Investment Management About Us At Transamerica, hard work, innovative thinking, and personal accountability are qualities we honor and reward.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:sigvaris-management-ag:National Sales Training Manager",
-      "title": "National Sales Training Manager",
-      "company": "Sigvaris Management AG",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/sigvaris-management-ag",
-      "tags": "Sales-Training-Manager National-Sales-Training-Manager Sales-Enablement-Manager Training-Program-Manager Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Sigvaris is currently looking for a National Sales Training Manager to join our Sales Team in the United States.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:smile-train:Full Stack Software Developer",
-      "title": "Full Stack Software Developer",
-      "company": "Smile Train",
-      "location": "Mexico",
-      "url": "https://himalayas.app/jobs/smile-train",
-      "tags": "Full-Stack-Software-Developer Full-Stack-Developer Software-Developer Backend-Engineer Front-End-Developer Mid-level Temporary",
-      "source": "Himalayas",
-      "salary": "$2k – $4k",
-      "employment_type": "Temporary",
-      "excerpt": "About Smile Train Smile Train is the world’s leading cleft-focused organization.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Frontend",
-        "Backend",
-        "Full Stack"
-      ]
-    },
-    {
-      "id": "himalayas:itmd:Account Executive – SaaS & eCommerce Solutions (LATAM)",
-      "title": "Account Executive – SaaS & eCommerce Solutions (LATAM)",
-      "company": "ITMD",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/itmd",
-      "tags": "Account-Executive-LATAM LATAM-Account-Executive Saas-Account-Executive Account-Executive Enterprise-Account-Executive Mid-Market-Account-Executive Executive Other",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Other",
-      "excerpt": "Acerca de ITM Development Con más de 20 años de experiencia en tecnología empresarial, ITM Development ofrece soluciones innovadoras de SaaS, ERP y comercio electrónico (eCommerce) que ayudan a las empresas a optimizar…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:pikzels:Head of Content",
-      "title": "Head of Content",
-      "company": "Pikzels",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/pikzels",
-      "tags": "Head-of-Content Content-Lead Content-Director Head-of-Content-Partnerships Head-Of-Content-EdTech Content-Team-Lead Director-Content-Development Director-Of-Content-Product Director-Of-Content-Marketing Content-Marketing-Director Content-Manager Senior Manager Director Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "We're hiring a Head of Content to take ownership of organic content across Pikzels & inkome.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:humanity-protocol:Business Development Lead",
-      "title": "Business Development Lead",
-      "company": "Humanity Protocol",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/humanity-protocol",
-      "tags": "Business-Development-Lead Business-Developer Business-Development-Team-Lead Business-Development-Leader Business-Development-And-Partnership-Lead Head-of-Business-Development Business-Development-Director Business-Development-Manager Business-Development Business-Development-Executive Senior Full Time",
-      "source": "Himalayas",
-      "salary": "$80k – $100k",
-      "employment_type": "Full Time",
-      "excerpt": "About Humanity Protocol Humanity Protocol is building a Sybil-resistant decentralized identity network powered by Proof of Humanity, enabling applications, protocols, and enterprises to verify unique human users while…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:scalify:Cold Email & LinkedIn Manager (Georgia) | B2B Lead Generation",
-      "title": "Cold Email & LinkedIn Manager (Georgia) | B2B Lead Generation",
-      "company": "Scalify",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/scalify",
-      "tags": "Cold-Email-Outreach-Specialist B2B-Lead-Generation-Specialist Administrative-and-LinkedIn-Lead-Generation-Specialist B2B-Outreach-Manager Cold-Email-Specialist Cold-Email-Lead Cold-Email-Manager Lead-Generation-Manager Lead-Generation-Specialist Lead-Generation-Executive Sales-Development-Manager Mid-level Contractor",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Contractor",
-      "excerpt": "Must have: hands-on command of AI tools such as Claude and GPT, and strong technical aptitude.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:scalify:Facebook Ads Media Buyer (Georgia) | B2B Lead Generation + Creative",
-      "title": "Facebook Ads Media Buyer (Georgia) | B2B Lead Generation + Creative",
-      "company": "Scalify",
-      "location": "Georgia",
-      "url": "https://himalayas.app/jobs/scalify",
-      "tags": "Paid-Media-Buyer Paid-Social-Media-Buyer Media-Buyer Paid-Media-Specialist Mid-level Contractor",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Contractor",
-      "excerpt": "Must have: hands-on command of AI tools such as Claude and GPT, and strong technical aptitude.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:nous-ai-inc:Launch Lead, Thailand: AI oral exams or AI interviews (monthly pay)",
-      "title": "Launch Lead, Thailand: AI oral exams or AI interviews (monthly pay)",
-      "company": "NOUS AI, Inc.",
-      "location": "Thailand",
-      "url": "https://himalayas.app/jobs/nous-ai-inc",
-      "tags": "AI-Product-Launch-Manager Product-Operations-Lead Entry-level Contractor",
-      "source": "Himalayas",
-      "salary": "THB 16k – THB 16k",
-      "employment_type": "Contractor",
-      "excerpt": "Bring AI oral exams to universities, or AI job interviews to companies, in Thailand.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:nous-ai-inc:Launch Lead, Malaysia: AI oral exams or AI interviews (monthly pay)",
-      "title": "Launch Lead, Malaysia: AI oral exams or AI interviews (monthly pay)",
-      "company": "NOUS AI, Inc.",
-      "location": "Malaysia",
-      "url": "https://himalayas.app/jobs/nous-ai-inc",
-      "tags": "AI-Testing-Lead QA-Test-Engineer QA-Automation-Engineer Entry-level Contractor",
-      "source": "Himalayas",
-      "salary": "MYR 2k – MYR 2k",
-      "employment_type": "Contractor",
-      "excerpt": "Bring AI oral exams to universities, or AI job interviews to companies, in Malaysia.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:nous-ai-inc:Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)",
-      "title": "Launch Lead, Indonesia: AI oral exams or AI interviews (monthly pay)",
-      "company": "NOUS AI, Inc.",
-      "location": "Indonesia",
-      "url": "https://himalayas.app/jobs/nous-ai-inc",
-      "tags": "AI-Deployment-Lead Product-Operations-Lead AI-Product-Manager Product-Lead Entry-level Contractor",
-      "source": "Himalayas",
-      "salary": "IDR 3750k – IDR 3750k",
-      "employment_type": "Contractor",
-      "excerpt": "Bring AI oral exams to universities, or AI job interviews to companies, in Indonesia.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:nous-ai-inc:Launch Lead, Philippines: AI oral exams or AI interviews (monthly pay)",
-      "title": "Launch Lead, Philippines: AI oral exams or AI interviews (monthly pay)",
-      "company": "NOUS AI, Inc.",
-      "location": "Philippines",
-      "url": "https://himalayas.app/jobs/nous-ai-inc",
-      "tags": "AI-Testing-Lead AI-Product-Manager Product-Operations-Lead QA-Test-Engineer Entry-level Contractor",
-      "source": "Himalayas",
-      "salary": "PHP 12k – PHP 12k",
-      "employment_type": "Contractor",
-      "excerpt": "Bring AI oral exams to universities, or AI job interviews to companies, in the Philippines.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:nous-ai-inc:Launch Lead, India: AI oral exams or AI job interviews (monthly pay + bonuses)",
-      "title": "Launch Lead, India: AI oral exams or AI job interviews (monthly pay + bonuses)",
-      "company": "NOUS AI, Inc.",
-      "location": "India",
-      "url": "https://himalayas.app/jobs/nous-ai-inc",
-      "tags": "AI-Product-Launch-Manager AI-Go-To-Market-Lead Product-Operations-Lead Product-Lead Growth-Lead Entry-level Contractor",
-      "source": "Himalayas",
-      "salary": "INR 15k – INR 15k",
-      "employment_type": "Contractor",
-      "excerpt": "Bring AI oral exams to universities, or AI job interviews to companies, in India.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:yestonite-ltd:UGC Content Creator",
-      "title": "UGC Content Creator",
-      "company": "Yestonite LTD",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/yestonite-ltd",
-      "tags": "UGC-Content-Creator UGC-Creator UGC-Content-Creation UGC-Video-Producer UGC-Video-Contributor UGC-Producer Content-Creator Social-Media-Content-Creator Video-Producer Mid-level Contractor",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Contractor",
-      "excerpt": "You film short vertical videos on your phone and talk to the camera as you would to a friend.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:yestonite-ltd:Social Media Manager",
-      "title": "Social Media Manager",
-      "company": "Yestonite LTD",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/yestonite-ltd",
-      "tags": "Social-Media-Manager Social-Media-Marketing-Manager Social-Media-Content-Manager Social-Media-Account-Manager Social-Content-Manager Social-Media-Community-Manager Social-Media-Communications-Manager Social-Community-Manager Social-Media-Management Social-Media Mid-level Contractor",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Contractor",
-      "excerpt": "You run our social channels day by day. You plan what goes out, write the captions, publish at the right hour and answer the people who write back, so that a video leads to a conversation and a conversation leads to a…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:yestonite-ltd:Mobile App Developer",
-      "title": "Mobile App Developer",
-      "company": "Yestonite LTD",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/yestonite-ltd",
-      "tags": "Mobile-Application-Developer Mobile-Application-Developer-(IOS-Android) Mobile-Software-Developer Mobile-Apps-Development App-Developer Mobile-IOS-Developer Mobile-Web-App-Developer Mobile-Developer-(Android) Mobile-Development-Specialist iOS-Developer Android-Developer React-Native-Developer Mid-level Contractor",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Contractor",
-      "excerpt": "You build the YesTonite mobile app with React Native, Expo and TypeScript.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "React Native",
-        "Android"
-      ]
-    },
-    {
-      "id": "himalayas:yestonite-ltd:Frontend Developer",
-      "title": "Frontend Developer",
-      "company": "Yestonite LTD",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/yestonite-ltd",
-      "tags": "Front-End-Developer Frontend-React-Developer UI-Frontend-Developer React-Frontend-Developer Frontend-Development Frontend-Engineer UX-UI-Front-End-Developer Frontend-Web-Development Web-Developer Mid-level Contractor",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Contractor",
-      "excerpt": "You build what people see and touch on : the web app for members and the public pages that bring new people in.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Frontend"
-      ]
-    },
-    {
-      "id": "himalayas:yestonite-ltd:Backend Developer",
-      "title": "Backend Developer",
-      "company": "Yestonite LTD",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/yestonite-ltd",
-      "tags": "Backend-Web-Developer Backend-API-Developer Backend-Engineer Backend-Development Backend-Platform-Developer Backend-Systems-Developer API-Developer Software-Developer Mid-level Contractor",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Contractor",
-      "excerpt": "You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "himalayas:yestonite-ltd:Chief Financial Officer (CFO)",
-      "title": "Chief Financial Officer (CFO)",
-      "company": "Yestonite LTD",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/yestonite-ltd",
-      "tags": "Chief-Financial-Officer-(CFO) CFO-(Chief-Financial-Officer) Chief-Financial-Officer CFO CFO-Finance-Director Chief-Accounting-Officer CFO-Executive Director-of-Finance Head-of-Finance Executive Contractor",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Contractor",
-      "excerpt": "You take charge of the finances of a young company: the plan, the numbers and the rules.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:deccan-ai:AI Safety Evaluator – Portuguese (Mexico)",
-      "title": "AI Safety Evaluator – Portuguese (Mexico)",
-      "company": "Deccan AI",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/deccan-ai",
-      "tags": "AI-Safety-Evaluator Portuguese-Language-AI-QA-Specialist AI-Safety-Analyst AI-Safety-Specialist AI-Safety Mid-level Entry-level Part Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Part Time",
-      "excerpt": "Location: Mexico (Candidates must currently reside in Mexico) Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months About the Project We are looking for native or near-native Portuguese speakers currently…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:deccan-ai:AI Safety Evaluator – Spanish (Mexico)",
-      "title": "AI Safety Evaluator – Spanish (Mexico)",
-      "company": "Deccan AI",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/deccan-ai",
-      "tags": "AI-Safety-Evaluator AI-Safety-Analyst AI-Safety-Specialist AI-Safety-Practitioner AI-Safety Mid-level Entry-level Part Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Part Time",
-      "excerpt": "Location: Mexico (Candidates must currently reside in Mexico) Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months About the Project We are looking for native or near-native Mexican Spanish speakers to…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:deccan-ai:AI Safety Evaluator – Taiwan Mandarin",
-      "title": "AI Safety Evaluator – Taiwan Mandarin",
-      "company": "Deccan AI",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/deccan-ai",
-      "tags": "AI-Safety-Evaluator AI-Safety-Evaluation AI-Safety-Assessment AI-Safety-Analyst AI-Safety-Specialist AI-Safety-Testing AI-Safety AI-Evaluator Mid-level Entry-level Part Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Part Time",
-      "excerpt": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Taiwan Mandarin speakers currently residing…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:deccan-ai:AI Safety Evaluator – Japanese",
-      "title": "AI Safety Evaluator – Japanese",
-      "company": "Deccan AI",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/deccan-ai",
-      "tags": "AI-Safety-Evaluator AI-Safety-Evaluation AI-Evaluator AI-Evaluation Mid-level Entry-level Part Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Part Time",
-      "excerpt": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Japanese speakers currently residing in…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:deccan-ai:AI Safety Evaluator – Indonesian",
-      "title": "AI Safety Evaluator – Indonesian",
-      "company": "Deccan AI",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/deccan-ai",
-      "tags": "AI-Safety-Evaluator AI-Safety-Analyst AI-Safety-Evaluation AI-Safety-Assessment AI-Safety-Specialist AI-Safety-Practitioner AI-Safety AI-Evaluator Mid-level Entry-level Part Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Part Time",
-      "excerpt": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Indonesian speakers currently residing in…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:weboconnect:Business Development Manager – High-Ticket Appointment Setting (AI-Assisted)",
-      "title": "Business Development Manager – High-Ticket Appointment Setting (AI-Assisted)",
-      "company": "WeboConnect",
-      "location": "India",
-      "url": "https://himalayas.app/jobs/weboconnect",
-      "tags": "Business-Development-Manager SALES-BUSINESS-DEVELOPMENT-MANAGER B2B-Business-Development-Manager Business-Development-Executive Business-Development-Specialist Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "INR 30k – INR 50k",
-      "employment_type": "Full Time",
-      "excerpt": "Company: WeboConnect (Maverick Mount Technologies Pvt Ltd) — custom software and AI development studio with 10 years of experience.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:bantro:(Senior) Growth & Partnerships Associate",
-      "title": "(Senior) Growth & Partnerships Associate",
-      "company": "Bantro",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/bantro",
-      "tags": "Growth-and-Partnerships-Specialist Partnership-Development-Associate Partnerships-Associate Growth Business-Development-Associate Partnerships-Lead Mid-level Entry-level Senior Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Bantro is a dating app that brings people together through games, shared interests and playful competition.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:hardlaunch:Content Creator (Entry-Level, $3,000/month + Bonuses)",
-      "title": "Content Creator (Entry-Level, $3,000/month + Bonuses)",
-      "company": "HardLaunch",
-      "location": "Remote",
-      "url": "https://himalayas.app/jobs/hardlaunch",
-      "tags": "Content-Creator Social-Media-Content-Creator Content-Developer Entry-level Full Time",
-      "source": "Himalayas",
-      "salary": "$36k – $72k",
-      "employment_type": "Full Time",
-      "excerpt": "About HardLaunch HardLaunch is a fast-growing short-form content agency working with some of the world's leading apps, including Replit and CapCut.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:xenon7:Offensive Security Engineer",
-      "title": "Offensive Security Engineer",
-      "company": "Xenon7",
-      "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-      "url": "https://himalayas.app/jobs/xenon7",
-      "tags": "Offensive-Security-Engineer Penetration-Tester Security-Engineer DevSecOps-Engineer Cloud-Security-Engineer Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "We are currently looking for three Offensive Security Engineers to support our client in the field of CI/CD security, cloud-native security, penetration testing and vulnerability assessment.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:gamestop:AI Engineer",
-      "title": "AI Engineer",
-      "company": "GameStop",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/gamestop",
-      "tags": "AI-Engineer Applied-AI-Engineer Machine-Learning-Engineer AI-Solutions-Engineer Automation-Engineer Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "GameStop is looking for an Applied AI Engineer who combines hands-on AI capability with strong business judgment.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:irth:Product Manager - Asset Integrity for Oil & Gas Pipelines",
-      "title": "Product Manager - Asset Integrity for Oil & Gas Pipelines",
-      "company": "Irth",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/irth",
-      "tags": "Product-Manager Technical-Product-Manager Software-Product-Manager Data-Product-Manager Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About Irth Solutions Irth Solutions is a leading provider of cloud-based SaaS software for damage prevention, asset integrity, stakeholder engagement and land management, helping energy, utility, telecom, and…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:prism-global:Customer Service Executive (Confidential Projects)",
-      "title": "Customer Service Executive (Confidential Projects)",
-      "company": "PRISM",
-      "location": "Malaysia",
-      "url": "https://himalayas.app/jobs/prism-global",
-      "tags": "Customer-Service-Executive Customer-Support-Specialist Client-Services-Representative Sales-Support-Specialist Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "PRISM+ is Singapore’s leading homegrown electronics brand, with a presence across key markets in Australia, Malaysia and the Philippines.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:mutual-of-america-financial-group:Vice President Finance Operations (FINOP)",
-      "title": "Vice President Finance Operations (FINOP)",
-      "company": "Mutual of America Financial Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/mutual-of-america-financial-group",
-      "tags": "Director-Of-Finance-Operations Financial-Operations-Principal Finance-Operations-Director Financial-and-Operations-Principal Finance-Compliance-Director Executive Full Time",
-      "source": "Himalayas",
-      "salary": "$177k – $265k",
-      "employment_type": "Full Time",
-      "excerpt": "Mutual of America Financial Group Job Title: Vice President, Finance Operations (FINOP) Location: Remote or hybrid if one resides in the greater NYC area Who Are We: At Mutual of America Financial Group, we help people…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:experience-it:DBA Oracle | Performance & Troubleshooting. Remoto",
-      "title": "DBA Oracle | Performance & Troubleshooting. Remoto",
-      "company": "Experience IT",
-      "location": "Spain",
-      "url": "https://himalayas.app/jobs/experience-it",
-      "tags": "Database-Administrator Oracle-Database-Administrator Database-Engineer Database-Performance-Engineer Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "EUR 35k – EUR 40k",
-      "employment_type": "Full Time",
-      "excerpt": "En eXperience IT Solutions, apostamos por el talento, la excelencia técnica y la colaboración.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:prince-rupert-port-authority:GIS Specialist (16-Month Contract)",
-      "title": "GIS Specialist (16-Month Contract)",
-      "company": "Prince Rupert Port Authority",
-      "location": "Canada",
-      "url": "https://himalayas.app/jobs/prince-rupert-port-authority",
-      "tags": "GIS-Specialist GIS-Analyst Geospatial-Analyst GIS-Consultant Senior Temporary",
-      "source": "Himalayas",
-      "salary": "CAD 132k – CAD 164k",
-      "employment_type": "Temporary",
-      "excerpt": "POSITION SUMMARY The GIS Specialist manages the creation, execution, and maintenance of GIS solutions at PRPA, guaranteeing that GIS outputs are high-quality, accurate, and delivered on schedule.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:ncr-voyix:Support Agent L1 - US Postal Support",
-      "title": "Support Agent L1 - US Postal Support",
-      "company": "NCR Voyix",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/ncr-voyix",
-      "tags": "Support-Agent Technical-Support-Specialist Help-Desk-Technician IT-Support-Technician Customer-Support-Representative Entry-level Full Time",
-      "source": "Himalayas",
-      "salary": "$35k – $52k",
-      "employment_type": "Full Time",
-      "excerpt": "About NCR VOYIX NCR Voyix Corporation (NYSE: VYX) is a global platform-powered leader in unified commerce for shopping and dining.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:vidiq:Performance Marketer, ChatGPT Ads",
-      "title": "Performance Marketer, ChatGPT Ads",
-      "company": "vidIQ",
-      "location": "India, Portugal, Spain, United States",
-      "url": "https://himalayas.app/jobs/vidiq",
-      "tags": "Performance-Marketing-Manager Performance-Marketing-Specialist Paid-Media-Manager Growth-Marketing-Manager Digital-Marketing-Manager Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$36k – $80k",
-      "employment_type": "Full Time",
-      "excerpt": "About vidIQ vidIQ helps creators grow their channels with data, education and AI-powered tools.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:community-hospital-corporation:Coding Specialist",
-      "title": "Coding Specialist",
-      "company": "Community Hospital Corporation",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/community-hospital-corporation",
-      "tags": "Coding-Specialist Medical-Coder Health-Information-Coder Clinical-Coder Coding-Analyst Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Demonstrates and understands the importance of and respect for the rights, dignity and individuality of each patient in all interactions.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:micro1:Senior Mechanical Design Engineer, Humanoid, Industrial & Home Robotics (Machine",
-      "title": "Senior Mechanical Design Engineer, Humanoid, Industrial & Home Robotics (Machine",
-      "company": "micro1",
-      "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
-      "url": "https://himalayas.app/jobs/micro1",
-      "tags": "Robotics-Engineer Mechanical-Engineer Design-Engineer Mechanical-Design-Engineer Senior Full Time",
-      "source": "Himalayas",
-      "salary": "$100 – $200",
-      "employment_type": "Full Time",
-      "excerpt": "Job Description Role Title: Senior Mechanical Design Engineer, Humanoid, Industrial & Home Robotics (Machined Components) Role Type: Contractor Location: Fully remote.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:ratehawk:Business Development Manager, Kenya",
-      "title": "Business Development Manager, Kenya",
-      "company": "RateHawk",
-      "location": "Kenya",
-      "url": "https://himalayas.app/jobs/ratehawk",
-      "tags": "Business-Development-Manager Sales-Manager Account-Manager Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "RateHawk is part of Emerging Travel Group— a pioneering travel-tech company also known for its two other brands, ZenHotels and Roundtrip, spanning over 220 markets worldwide.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:comptaplace:Gestionnaire de paie - 100% remote",
-      "title": "Gestionnaire de paie - 100% remote",
-      "company": "LegalPlace",
-      "location": "France",
-      "url": "https://himalayas.app/jobs/comptaplace",
-      "tags": "Payroll-Manager Payroll-Specialist Payroll-Administrator HR-Administrator Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "EUR 30k – EUR 30k",
-      "employment_type": "Full Time",
-      "excerpt": "🧐 Qui sommes-nous ? ComptaPlace by LegalPlace, c'est le cabinet d'expertise comptable nouvelle génération du groupe LegalPlace, inscrit à l'Ordre des Experts-Comptables.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:give:Creative Intern",
-      "title": "Creative Intern",
-      "company": "Give",
-      "location": "India",
-      "url": "https://himalayas.app/jobs/give",
-      "tags": "Creative-Intern Video-Production Video-Editing Social-Media-Marketing Content-Production Entry-level Intern",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Intern",
-      "excerpt": "Category: Social Services Location: CREATIVE TEAM INTERNSHI Video Production & Social-First Storytelling Position Overview Give.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:smithers-oasis:Sales & Business Development Specialist",
-      "title": "Sales & Business Development Specialist",
-      "company": "Smithers-Oasis",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/smithers-oasis",
-      "tags": "Sales-Specialist Business-Development-Specialist Account-Executive Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$83k – $95k",
-      "employment_type": "Full Time",
-      "excerpt": "WHO WE ARE: Temprecision International, a subsidiary of Smithers-Oasis Company, sells unique temperature control foam products—branded under Temprecision® Foam and ThermaBrick® Refrigerant Bricks—for high and consistent…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:moneyhash:Integrations Support Engineer [Remote | EMEA]",
-      "title": "Integrations Support Engineer [Remote | EMEA]",
-      "company": "MoneyHash",
-      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "url": "https://himalayas.app/jobs/moneyhash",
-      "tags": "Integration-Support-Engineer Payments Technical-Support-Engineer Integration-Engineer API-Support-Specialist Integration-Support-Analyst Support-Engineer Mid-level Contractor",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Contractor",
-      "excerpt": "About MoneyHash MoneyHash is building the future of API-based payment infrastructure.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:guidepoint-security-llc:Go-To-Market Director",
-      "title": "Go-To-Market Director",
-      "company": "GuidePoint Security LLC",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/guidepoint-security-llc",
-      "tags": "Go-To-Market-Director Sales-Director Marketing-Director Partnerships-Director Commercial-Director Director Full Time",
-      "source": "Himalayas",
-      "salary": "$150k – $215k",
-      "employment_type": "Full Time",
-      "excerpt": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:intetics:1279 | Technical Project Manager / Technical Lead",
-      "title": "1279 | Technical Project Manager / Technical Lead",
-      "company": "Intetics",
-      "location": "France",
-      "url": "https://himalayas.app/jobs/intetics",
-      "tags": "Technical-Project-Manager Technical-Lead Software-Project-Manager IT-Project-Manager Software-Delivery-Manager Senior Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Intetics Inc. , a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital”…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:remote-office:Operations & Delivery Manager",
-      "title": "Operations & Delivery Manager",
-      "company": "Remote Office",
-      "location": "Bangladesh, India",
-      "url": "https://himalayas.app/jobs/remote-office",
-      "tags": "Operations-Manager Delivery-Manager Project-Manager Account-Manager Mid-level Contractor",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Contractor",
-      "excerpt": "This is a remote position. Operations and Delivery Manager Role Details • Title: Operations and Delivery Manager • Businesses: Remote Office and Shift AI • Engagement: Full-time, remote, independent contractor • Reports…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:global-lt:Online Portuguese-speaking Mandarin teacher",
-      "title": "Online Portuguese-speaking Mandarin teacher",
-      "company": "Global LT",
-      "location": "China",
-      "url": "https://himalayas.app/jobs/global-lt",
-      "tags": "Mandarin-Teacher Chinese-Teacher Online-Language-Teacher Mid-level Contractor",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Contractor",
-      "excerpt": "Join the Global LT community and help provide language lessons to business professionals and their families worldwide.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:children-s-wisconsin:Data Analyst III",
-      "title": "Data Analyst III",
-      "company": "Children's Wisconsin",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/children-s-wisconsin",
-      "tags": "Data-Analyst Health-Data-Analyst Business-Intelligence-Analyst Clinical-Data-Analyst Performance-Analyst Senior Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "At Children’s Wisconsin, we believe kids deserve the best.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:twtspain:Desarrollador Full-Stack Senior: Node.js / Angular - 100% Remoto",
-      "title": "Desarrollador Full-Stack Senior: Node.js / Angular - 100% Remoto",
-      "company": "Twtspain",
-      "location": "Spain",
-      "url": "https://himalayas.app/jobs/twtspain",
-      "tags": "Full-Stack-Developer Front-End-Developer Backend-Engineer Web-Developer Senior Full Time",
-      "source": "Himalayas",
-      "salary": "EUR 30k – EUR 35k",
-      "employment_type": "Full Time",
-      "excerpt": "Descripción del puesto Desde THEWHITEAM Consulting buscamos incorporar dos perfiles Full Stack Developer con un mínimo de 3 años de experiencia demostrable en desarrollo Full Stack, con especial énfasis en tecnologías…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Frontend",
-        "Backend",
-        "Full Stack"
-      ]
-    },
-    {
-      "id": "himalayas:abbvie:Territory Supervisor",
-      "title": "Territory Supervisor",
-      "company": "AbbVie",
-      "location": "China",
-      "url": "https://himalayas.app/jobs/abbvie",
-      "tags": "Sales-Supervisor Territory-Manager Area-Sales-Manager Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "AbbVie是机会均等的雇主，致力于诚信经营，推动创新，改变生活以及服务我们的社区。机会均等雇主/退伍军人/残疾人士。 About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical…",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:corrohealth:Vice President, Management Consulting",
-      "title": "Vice President, Management Consulting",
-      "company": "CorroHealth",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/corrohealth",
-      "tags": "Management-Consultant Healthcare-Consultant Revenue-Cycle-Consultant Health-System-Transformation-Consultant Vice-President-of-Management-Consulting Executive Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About Us: Our purpose is to help clients exceed their financial health goals.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:staffing-for-doctors:Bilingual Lien Negotiator - Chiropractic",
-      "title": "Bilingual Lien Negotiator - Chiropractic",
-      "company": "Staffing for Doctors",
-      "location": "Nicaragua",
-      "url": "https://himalayas.app/jobs/staffing-for-doctors",
-      "tags": "Lien-Negotiator Medical-Billing-Specialist Claims-Negotiator Liens-Specialist Mid-level Contractor",
-      "source": "Himalayas",
-      "salary": "$6 – $6",
-      "employment_type": "Contractor",
-      "excerpt": "We are seeking a bilingual (English/Spanish) Lien Negotiator to support our client's Chiropractic practice.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:atento:45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To",
-      "title": "45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To",
-      "company": "Atento",
-      "location": "Peru",
-      "url": "https://himalayas.app/jobs/atento",
-      "tags": "Sales-Advisor Telesales-Representative Sales Customer-Service Senior Temporary",
-      "source": "Himalayas",
-      "salary": "PEN 1k – PEN 2k",
-      "employment_type": "Temporary",
-      "excerpt": "En Atento, creemos que un trabajo es más que un lugar, es un compañero de camino, por eso, creamos oportunidades basadas en las personas, para empoderarlas y guiarlas al éxito profesional.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:nuvant-consulting-group:Client Account Representative",
-      "title": "Client Account Representative",
-      "company": "Nuvant Consulting Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/nuvant-consulting-group",
-      "tags": "Client-Account-Representative Account-Representative Sales Account-Manager Entry-level Full Time",
-      "source": "Himalayas",
-      "salary": "$67k – $87k",
-      "employment_type": "Full Time",
-      "excerpt": "Overview Most business owners know what they sell down to the penny, and almost none know what it costs them to get paid.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "himalayas:nvidia:Enterprise Sales Account Manager, Manufacturing and Robotics",
-      "title": "Enterprise Sales Account Manager, Manufacturing and Robotics",
-      "company": "NVIDIA",
-      "location": "Germany",
-      "url": "https://himalayas.app/jobs/nvidia",
-      "tags": "Enterprise-Sales-Account-Manager Account-Manager Sales-Manager Partner-Sales-Manager Enterprise-Account-Executive Senior Full Time",
-      "source": "Himalayas",
-      "salary": "EUR 148k – EUR 299k",
-      "employment_type": "Full Time",
-      "excerpt": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:nvidia:AI Natives Senior Account Manager - Germany",
-      "title": "AI Natives Senior Account Manager - Germany",
-      "company": "NVIDIA",
-      "location": "Germany",
-      "url": "https://himalayas.app/jobs/nvidia",
-      "tags": "Account-Manager Technical-Account-Manager Partner-Account-Manager Senior Full Time",
-      "source": "Himalayas",
-      "salary": "EUR 148k – EUR 299k",
-      "employment_type": "Full Time",
-      "excerpt": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years.",
-      "posted_date": "",
-      "first_seen": "2026-12-29T00:53:07.112102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4505,7 +5980,7 @@ window.JOB_DATA = {
       "excerpt": "About Wolt At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we're building the delivery of (almost)…",
       "posted_date": 1798469193,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -4523,7 +5998,7 @@ window.JOB_DATA = {
       "excerpt": "Junior Digital Marketing Manager (m/w/d) – München Du hast erste Berufserfahrung im Online Marketing gesammelt und möchtest dich im Digital Marketing weiterentwickeln? Dann bist du bei uns richtig. Cyrus Digital ist…",
       "posted_date": 1798468252,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Junior"
       ]
@@ -4541,7 +6016,7 @@ window.JOB_DATA = {
       "excerpt": "Performance Marketing Manager ( m/w/d) Du möchtest beruflich durchstarten und dich im Performance Marketing weiterentwickeln? Dann bist du bei uns richtig. Cyrus Digital ist eine der führenden Boutique Agenturen für…",
       "posted_date": 1798468251,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4559,7 +6034,7 @@ window.JOB_DATA = {
       "excerpt": "Junior Growth Marketing Manager (m/w/d) Du möchtest beruflich neu durchstarten und dich im Growth Marketing weiterentwickeln? Dann bist du bei uns richtig. Cyrus Digital ist eine der führenden Boutique Agenturen für…",
       "posted_date": 1798468251,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Junior"
       ]
@@ -4577,7 +6052,7 @@ window.JOB_DATA = {
       "excerpt": "Vollzeit • Berlin • Solutions Engineering • Mid to Senior Level • ab sofort Caya an, Papierkram aus. Unsere Mission ist es, Unternehmen wertvolle Zeit zu sparen, indem wir dokumentenbasierte Prozesse vollständig…",
       "posted_date": 1798468251,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4595,7 +6070,7 @@ window.JOB_DATA = {
       "excerpt": "Über uns Wir sind Curatec, ein IT-Systemhaus aus Landau in der Pfalz. Unser Anspruch: IT, die man nicht bemerkt, weil sie einfach trägt. Dafür betreuen wir kleine und mittelständische Unternehmen rund um Server,…",
       "posted_date": 1798468251,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4613,7 +6088,7 @@ window.JOB_DATA = {
       "excerpt": "Die Nordseebad Spiekeroog GmbH (NSB) ist der führende Tourismusdienstleister der Insel Spiekeroog. Seit 1924 betreiben und entwickeln wir die touristische Infrastruktur und die wichtigsten touristischen Einrichtungen…",
       "posted_date": 1798497142,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4631,7 +6106,7 @@ window.JOB_DATA = {
       "excerpt": "Deine Rolle Du hast bereits Erfahrung im Influencer Marketing, weißt, wie man Kampagnen steuert, und liebst es, Marken mit den richtigen Creators zu vernetzen? Dann ist das deine Chance, noch mehr Impact zu schaffen! In…",
       "posted_date": 1798464682,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4649,7 +6124,7 @@ window.JOB_DATA = {
       "excerpt": "Deine Rolle Du möchtest die finanzielle Steuerung eines wachsenden Unternehmens aktiv mitgestalten und dabei eng mit Accounting und Management zusammenarbeiten? Als Senior Financial Controller (m/w/d) übernimmst du eine…",
       "posted_date": 1798464682,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4667,7 +6142,7 @@ window.JOB_DATA = {
       "excerpt": "Deine Rolle Du weißt, was erfolgreiche Creator-Kampagnen ausmacht, erkennst Trends bevor sie viral gehen und hast ein Gespür für starke Markenstrategien? Dann bist du hier genau richtig! In dieser Rolle bringst du dein…",
       "posted_date": 1798464682,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4685,7 +6160,7 @@ window.JOB_DATA = {
       "excerpt": "Deine Rolle Du weißt, was erfolgreiche Creator-Kampagnen ausmacht, erkennst Trends bevor sie viral gehen und hast ein Gespür für starke Markenstrategien? Dann bist du hier genau richtig! In dieser Rolle bringst du dein…",
       "posted_date": 1798464682,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4703,7 +6178,7 @@ window.JOB_DATA = {
       "excerpt": "Mit einer Bilanzsumme von rund 12 Mrd. €, ca. 1.300 Mitarbeitenden und einer über 214-jährigen Unternehmensgeschichte sind wir eines der größten und das älteste selbstständige Finanzdienstleistungsinstitut unserer…",
       "posted_date": 1798464682,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4721,7 +6196,7 @@ window.JOB_DATA = {
       "excerpt": "Location: Lisbon, Portugal (remote worldwide possible) · Type: Full-time · Reports to: Co-founder About Klink Labs Klink is a rewards and performance marketing platform connecting advertisers, users and publishers…",
       "posted_date": 1798464681,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4739,7 +6214,7 @@ window.JOB_DATA = {
       "excerpt": "Über Glimmer Schwangerschaft, Geburt und die erste Zeit mit Kind bringen zahlreiche Veränderungen und Fragen mit sich. Glimmer unterstützt Familien dabei, in dieser prägenden Phase den Überblick zu behalten, indem wir…",
       "posted_date": 1798462842,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4757,7 +6232,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;summary&quot;&gt; &lt;div&gt; &lt;div class=&quot;markdown-document&quot;&gt; &lt;p&gt;&lt;strong&gt;&lt;span data-markdown-start-index=&quot;2&quot;&gt;The Senior Director, Sales — DACH &amp;amp;…",
       "posted_date": 1798462523,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4775,7 +6250,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Fireblocks is the company bringing global finance onchain. Backed by over $1 billion in capital, we are the premier digital asset infrastructure provider trusted by…",
       "posted_date": 1798462518,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4793,7 +6268,7 @@ window.JOB_DATA = {
       "excerpt": "Wir suchen neue Mitarbeiter (m/w/d) im IT-Management, Digitalisierung &amp; Prozesse , die uns mit ihrer fachlichen Expertise unterstützen. Du möchtest in einer der führenden Steuerkanzleien in Düsseldorf tätig sein und…",
       "posted_date": 1798461117,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4811,7 +6286,7 @@ window.JOB_DATA = {
       "excerpt": "Werde Teil der Bellezza Familie - wir freuen uns auf Dich! Zur Verstärkung unserer Restaurants suchen wir ab sofort engagierte Servicekräfte (m/w/d) in Teilzeit und Werkstudent:in! Du liebst es, Gäste mit hervorragendem…",
       "posted_date": 1798461112,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4829,7 +6304,7 @@ window.JOB_DATA = {
       "excerpt": "Jobbeschreibung Über Erektionsprobleme und vorzeitigen Samenerguss spricht kaum ein Mann offen, deshalb suchen viele lange allein nach einer Lösung. Lovebetter hat mit seinen Online-Coachings schon tausende Kunden…",
       "posted_date": 1798461055,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4845,9 +6320,9 @@ window.JOB_DATA = {
       "salary": "",
       "employment_type": "Unbefristeter arbeitsvertrag, teamleitung",
       "excerpt": "Über uns Wir bei der Impian GmbH sind ein profitables, vollständig remote arbeitendes Medien- und Verlagsunternehmen im DACH-Raum mit rund 2 Mio. € Jahresumsatz, einem eingespielten Kernteam und einem festen Netzwerk…",
-      "posted_date": 1798461055,
+      "posted_date": 1798522342,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4865,7 +6340,7 @@ window.JOB_DATA = {
       "excerpt": "Begeistern Sie sich für Energieversorgung durch regenerative Energieträger? Haben Sie Spaß daran, im Tagesgeschäft mit anzupacken und klare Strukturen zu schaffen? Dann bringen Sie Ihr Wissen, Ihre Kompetenz und Ihre…",
       "posted_date": 1798461055,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4883,7 +6358,7 @@ window.JOB_DATA = {
       "excerpt": "This role is for one of our clients Location: France, Germany, Japan, South Korea, Spain Work Type: Independent Contractor Work Arrangement: Fully Remote Compensation: $120–$150 per hour Engagement: Short-term paid…",
       "posted_date": 1798460417,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4901,7 +6376,7 @@ window.JOB_DATA = {
       "excerpt": "Senior System Engineer Active Directory (m/w/d) Bundesweit (Raum Bonn, Frankfurt, München oder Wilhelmshaven) · Vollzeit · 80 % mobiles Arbeiten · Festanstellung bei advanced engineering GmbH Über die Position Für einen…",
       "posted_date": 1798459253,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4919,7 +6394,7 @@ window.JOB_DATA = {
       "excerpt": "Ihr Einstieg in die Informationssicherheit Die SICODA GmbH berät seit mehr als 15 Jahren mittelständische Unternehmen und Konzerne in den Schwerpunkten Datenschutz und IT-Sicherheit. Um bei steigenden…",
       "posted_date": 1798459252,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Junior"
       ]
@@ -4937,7 +6412,7 @@ window.JOB_DATA = {
       "excerpt": "Ein Job bei NAYOKI ist alles andere als Mainstream. Markenunternehmen, die man kennt, Herausforderungen und Aufgaben, die inspirieren und tagtäglich nach neuen, frischen Lösungsansätzen rufen. Ein Netzwerk, das seinem…",
       "posted_date": 1798457459,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4955,7 +6430,7 @@ window.JOB_DATA = {
       "excerpt": "Werde Teil der Zukunft der Getränkeindustrie. Pure Beverage entwickelt, produziert und begleitet innovative Getränkemarken – von der ersten Idee bis zur erfolgreichen Markteinführung. Mit Pure Beverage Grow bauen wir…",
       "posted_date": 1798457459,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4973,7 +6448,7 @@ window.JOB_DATA = {
       "excerpt": "Role Summary At Keystone, we are shaping the future of photonics wafer-level testing. As a pioneer in optical probes, we serve a strong customer base and deliver innovative solutions to leading companies in the…",
       "posted_date": 1798457459,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -4991,7 +6466,7 @@ window.JOB_DATA = {
       "excerpt": "Du willst schon während deines Studiums Praxiserfahrung im Recruiting sammeln und dabei echte Verantwortung übernehmen? Dann komm zu den hey contact heroes und unterstütze unser HR-Team ab Januar oder Februar 2027 als…",
       "posted_date": 1798457459,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5009,7 +6484,7 @@ window.JOB_DATA = {
       "excerpt": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen…",
       "posted_date": 1798455655,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5027,7 +6502,7 @@ window.JOB_DATA = {
       "excerpt": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen…",
       "posted_date": 1798455654,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5045,7 +6520,7 @@ window.JOB_DATA = {
       "excerpt": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen…",
       "posted_date": 1798455654,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5063,7 +6538,7 @@ window.JOB_DATA = {
       "excerpt": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen…",
       "posted_date": 1798455654,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5081,583 +6556,7 @@ window.JOB_DATA = {
       "excerpt": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen…",
       "posted_date": 1798455654,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:filialleiter-gerne-quereinsteiger-mannheim-12895",
-      "title": "Filialleiter - gerne Quereinsteiger (m/w/d)",
-      "company": "Tipico",
-      "location": "Mannheim",
-      "url": "https://www.arbeitnow.com/jobs/companies/tipico/filialleiter-gerne-quereinsteiger-mannheim-12895",
-      "tags": "Management Team Leader Unbefristeter arbeitsvertrag teamleitung",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "excerpt": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen…",
-      "posted_date": 1798455654,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:filialleiter-gerne-quereinsteiger-berlin-401134",
-      "title": "Filialleiter - gerne Quereinsteiger (m/w/d)",
-      "company": "Tipico",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/tipico/filialleiter-gerne-quereinsteiger-berlin-401134",
-      "tags": "Management Team Leader Unbefristeter arbeitsvertrag teamleitung",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "excerpt": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen…",
-      "posted_date": 1798455654,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:stellvertretende-filialleitung-gerne-quereinsteiger-berlin-212488",
-      "title": "Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)",
-      "company": "Tipico",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-berlin-212488",
-      "tags": "Management Team Leader Unbefristeter arbeitsvertrag teamleitung",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "excerpt": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen…",
-      "posted_date": 1798455654,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:illustratorin-grafikdesignerin-bei-online-concept-store-berlin-225278",
-      "title": "Illustrator:in / Grafikdesigner:in (m/w/d) bei Online-Concept-Store",
-      "company": "OODMOO",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/oodmoo/illustratorin-grafikdesignerin-bei-online-concept-store-berlin-225278",
-      "tags": "Remote Graphic Arts and Communication Design Minijob (geringfügige beschäftigung) side berufseinstieg",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Minijob (geringfügige beschäftigung), side, berufseinstieg",
-      "excerpt": "OODMOO ist ein Online-Concept-Store für schöne Dinge. Jetzt sollen eigene Poster, Gravuren und Drucke dazukommen. Dafür suchen wir dich: im Minijob, zu 100 % von zu Hause, von überall in Deutschland. Mensch statt KI.…",
-      "posted_date": 1798455654,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:business-intelligence-crm-specialist-essen-89654",
-      "title": "Business Intelligence & CRM Specialist (m/w/d)",
-      "company": "buesken strategy & consulting",
-      "location": "Essen",
-      "url": "https://www.arbeitnow.com/jobs/companies/buesken-strategy-consulting/business-intelligence-crm-specialist-essen-89654",
-      "tags": "Business Intelligence Unbefristeter arbeitsvertrag berufserfahren",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "excerpt": "Im Auftrag eines Immobilienunternehmens mit Sitz in Essen besetze ich die Position als Business Intelligence & CRM Specialist (m/w/d). Die Stelle ist neu geschaffen und soll das Unternehmen im neuen Jahr gezielt nach…",
-      "posted_date": 1798455653,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:ausbildung-kauffrau-fur-ecommerce-herten-275584",
-      "title": "Ausbildung / Kauffrau (m/w/d) für eCommerce",
-      "company": "multimerx GmbH",
-      "location": "Herten",
-      "url": "https://www.arbeitnow.com/jobs/companies/multimerx-gmbh/ausbildung-kauffrau-fur-ecommerce-herten-275584",
-      "tags": "Online Marketing Duales studium dual studies hilfstätigkeit / student",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Duales studium, dual studies, hilfstätigkeit / student",
-      "excerpt": "Wir suchen zum 01. August 2027 eine/n Auszubildende/n zur/zum Kauffrau/Kaufmann für E-Commerce für unseren Standort in Herten. Über uns Wir sind ein innovatives und expandierendes Großhandelsunternehmen im Bereich…",
-      "posted_date": 1798455653,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:ai-engineer-berlin-389152",
-      "title": "AI Engineer (m/w/d)",
-      "company": "Presales Unleashed GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-389152",
-      "tags": "Remote Data Scientist Unbefristeter arbeitsvertrag berufserfahren",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "excerpt": "Remote in Deutschland · 3 bis 5 Tage pro Woche · Start: so bald wie möglich Montagmorgen. Eine Solution Engineerin bei einem großen Softwarehaus öffnet unsere Plattform und sieht auf einen Blick, wo sie steht, welche…",
-      "posted_date": 1798453839,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:software-engineer-python-mid-senior-berlin-hybrid-momox-fashionmid-or-senior-software-75544",
-      "title": "Software Engineer Python (Mid/Senior) (m/f/d) – Berlin, Hybrid | momox fashionMid or Senior Software",
-      "company": "momox",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/momox/software-engineer-python-mid-senior-berlin-hybrid-momox-fashionmid-or-senior-software-75544",
-      "tags": "Software Development Permanent employment (unbefristeter arbeitsvertrag) professional / experienced",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-      "excerpt": "Join Solaris Fashion in Berlin (hybrid) and build the technology behind momox fashion: the services that bring more than a million second-hand items to our shop and to marketplaces across Europe, giving used clothes a…",
-      "posted_date": 1798453839,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:sachbearbeiter-wertpapierbereich-munich-339952",
-      "title": "Sachbearbeiter Wertpapierbereich (m/w/d)",
-      "company": "OPUS ONE Recruitment GmbH",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/sachbearbeiter-wertpapierbereich-munich-339952",
-      "tags": "Finance Unbefristeter arbeitsvertrag berufseinstieg",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
-      "excerpt": "Das Unternehmen hat sich spezialisiert auf innovative Depot- und Kontolösungen. Das Besondere, als eine der ersten Direktbanken konnte sich die Bank fest am Markt etablieren und solides Wachstum verzeichnen. Das…",
-      "posted_date": 1798453839,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:relationship-manager-munich-139332",
-      "title": "Relationship Manager (m/w/d)",
-      "company": "OPUS ONE Recruitment GmbH",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/relationship-manager-munich-139332",
-      "tags": "Private Banking Unbefristeter arbeitsvertrag berufserfahren",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "excerpt": "Unser Kunde ist ein am Markt etabliertes Unternehmen aus der Finanzdienstleistungsbranche. Flache Hierarchien, kurze Entscheidungswege, bereichsübergreifende Projektteams geben Raum für ein konstruktives,…",
-      "posted_date": 1798453839,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:praktikum-im-growth-management-berlin-66486",
-      "title": "Praktikum im Growth Management (m/w/d)",
-      "company": "Werkia",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/werkia/praktikum-im-growth-management-berlin-66486",
-      "tags": "Business Development Praktikum internship hilfstätigkeit / student",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Praktikum, internship, hilfstätigkeit / student",
-      "excerpt": "Du möchtest echte Verantwortung übernehmen, neue Ideen einbringen und in einem dynamischen Startup den Aufbau eines Geschäftsbereichs aktiv mitgestalten? Dann bist Du bei Werkia genau richtig! Werkia ist die erste…",
-      "posted_date": 1798453839,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:werkstudent-in-im-bereich-regulatorisches-transaktionsmeldewesen-frankfurt-am-main-326093",
-      "title": "Werkstudent/in im Bereich regulatorisches Transaktionsmeldewesen (m/w/d)",
-      "company": "flatexDEGIRO SE",
-      "location": "Frankfurt am Main",
-      "url": "https://www.arbeitnow.com/jobs/companies/flatexdegiro-se/werkstudent-in-im-bereich-regulatorisches-transaktionsmeldewesen-frankfurt-am-main-326093",
-      "tags": "Compliance Security Werkstudent working student hilfstätigkeit / student",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Werkstudent, working student, hilfstätigkeit / student",
-      "excerpt": "Finanzen & MeldewesenFrankfurt am MainDEU Lerne flatexDEGIRO kennen Bei flatexDEGIRO gestalten wir die Zukunft des Online-Brokerage in Europa. Mit unseren Marken flatex und DEGIRO ermöglichen wir Millionen von Menschen,…",
-      "posted_date": 1798452063,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:mitarbeiter-support-center-nuremberg-329543",
-      "title": "Mitarbeiter Support Center (m/w/d)",
-      "company": "OPUS ONE Recruitment GmbH",
-      "location": "Nuremberg",
-      "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/mitarbeiter-support-center-nuremberg-329543",
-      "tags": "Finance Unbefristeter arbeitsvertrag berufseinstieg",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
-      "excerpt": "Sie verfügen über erste Erfahrung in der Banksachbearbeitung und möchten sich in diesem Bereich weiterentwickeln? Sie überzeugen durch ausgeprägte Kommunikations- und Teamfähigkeit und sind kurzfristig verfügbar? Dann…",
-      "posted_date": 1798452062,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:content-creator-live-shopping-host-tegernheim-388532",
-      "title": "Content Creator & Live-Shopping Host (m/w/d)",
-      "company": "Logbuch-Verlag GmbH",
-      "location": "Tegernheim",
-      "url": "https://www.arbeitnow.com/jobs/companies/logbuch-verlag-gmbh/content-creator-live-shopping-host-tegernheim-388532",
-      "tags": "Social Media Manager Freiberufler / selbstständiger freelance berufseinstieg",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Freiberufler / selbstständiger, freelance, berufseinstieg",
-      "excerpt": "Du stehst gern vor der Kamera, kannst Leute begeistern und hast Spaß an schönen Dingen? Dann lass uns zusammenarbeiten. Der Logbuch-Verlag aus Tegernheim bei Regensburg steht für festliche Deko und Geschenke. Über 5.000…",
-      "posted_date": 1798452062,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:recruiter-commercial-berlin-63627",
-      "title": "Recruiter, Commercial",
-      "company": "Andercore",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/andercore/recruiter-commercial-berlin-63627",
-      "tags": "Talent & HR Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About Andercore Andercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are…",
-      "posted_date": 1798450818,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:werkstudentin-bioinformatik-mikrobiom-munich-128904",
-      "title": "Werkstudent:in Bioinformatik - Mikrobiom",
-      "company": "Spira Labs GmbH",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/spira-labs-gmbh/werkstudentin-bioinformatik-mikrobiom-munich-128904",
-      "tags": "Data Scientist Befristeter arbeitsvertrag hilfstätigkeit / student",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Befristeter arbeitsvertrag, hilfstätigkeit / student",
-      "excerpt": "Über die Position Als Werkstudent:in entwickelst du die bioinformatische Auswertung für ein Mikrobiom-Unternehmen, das wir gerade aufbauen. Du arbeitest eng mit unserem wissenschaftlichen und technischen Team zusammen…",
-      "posted_date": 1798450249,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:werkstudentin-software-ki-munich-414809",
-      "title": "Werkstudent:in Software & KI",
-      "company": "Spira Labs GmbH",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/spira-labs-gmbh/werkstudentin-software-ki-munich-414809",
-      "tags": "Data Scientist Befristeter arbeitsvertrag hilfstätigkeit / student",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Befristeter arbeitsvertrag, hilfstätigkeit / student",
-      "excerpt": "Über die Position Als Werkstudent:in entwickelst du zentrale Softwarekomponenten für ein Unternehmen, das wir gerade aufbauen. Du arbeitest eng mit unserem wissenschaftlichen Team zusammen und übersetzt fachliche…",
-      "posted_date": 1798450248,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:marketing-lead-brand-community-growth-dusseldorf-498960",
-      "title": "Marketing Lead – Brand, Community & Growth (m/w/d)",
-      "company": "Blue World Studio",
-      "location": "Düsseldorf",
-      "url": "https://www.arbeitnow.com/jobs/companies/blue-world-studio/marketing-lead-brand-community-growth-dusseldorf-498960",
-      "tags": "Marketing Manager Unbefristeter arbeitsvertrag teamleitung",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "excerpt": "BLUE WORLD STUDIO · Düsseldorf · Vollzeit · Hybrid Hi, wir sind Blue World Studio. Ein unabhängiges B2B Growth Studio aus Düsseldorf. Wir glauben daran, dass zukunftsfähige Marken mehr bewegen: Sie verbinden klare…",
-      "posted_date": 1798450248,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-business-development-manager-frankfurt-am-main-420608",
-      "title": "Senior Business Development Manager (m/w/d)",
-      "company": "logistik-consultants.de | Baykolog GmbH",
-      "location": "Frankfurt am Main",
-      "url": "https://www.arbeitnow.com/jobs/companies/logistik-consultantsde-baykolog-gmbh/senior-business-development-manager-frankfurt-am-main-420608",
-      "tags": "Business Development Unbefristeter arbeitsvertrag teamleitung",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "excerpt": "Unser Kunde ist ein expandierendes Unternehmen in der Kontraktlogistik mit weltweiter Präsenz. Zur weiteren Verstärkung des sehr erfolgreich eingeschlagenen Wachstumspfades suchen wir den/die Senior Manager BD (m/w/d)…",
-      "posted_date": 1798448445,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-artist-manager-influencer-manager-berlin-230303",
-      "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-230303",
-      "tags": "Social Media Manager Unbefristeter arbeitsvertrag teamleitung",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "excerpt": "Was wir Dir bieten: Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software…",
-      "posted_date": 1798448445,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:artist-manager-influencer-manager-berlin-53291",
-      "title": "Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-53291",
-      "tags": "Social Media Manager Unbefristeter arbeitsvertrag berufseinstieg",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
-      "excerpt": "Was wir Dir bieten: Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software…",
-      "posted_date": 1798448444,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:junior-artist-manager-influencer-manager-berlin-167270",
-      "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-167270",
-      "tags": "Social Media Manager Unbefristeter arbeitsvertrag berufseinstieg",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
-      "excerpt": "Was wir Dir bieten: Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software…",
-      "posted_date": 1798448444,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "arbeitnow:artist-manager-influencer-manager-mulheim-188670",
-      "title": "Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Mülheim",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-188670",
-      "tags": "Social Media Manager Unbefristeter arbeitsvertrag berufserfahren",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "excerpt": "Was wir Dir bieten: Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software…",
-      "posted_date": 1798448444,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-artist-manager-influencer-manager-mulheim-26066",
-      "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Mülheim",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-26066",
-      "tags": "Social Media Manager Unbefristeter arbeitsvertrag teamleitung",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "excerpt": "Was wir Dir bieten: Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software…",
-      "posted_date": 1798448444,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:junior-artist-manager-influencer-manager-mulheim-17869",
-      "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Mülheim",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-17869",
-      "tags": "Social Media Manager Unbefristeter arbeitsvertrag berufseinstieg",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
-      "excerpt": "Was wir Dir bieten: Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software…",
-      "posted_date": 1798448444,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Junior"
-      ]
-    },
-    {
-      "id": "arbeitnow:technicien-support-informatique-h-f-lannion-169218",
-      "title": "Technicien Support Informatique H/F",
-      "company": "LUMIBIRD",
-      "location": "Lannion",
-      "url": "https://www.arbeitnow.fr/jobs/companies/lumibird/technicien-support-informatique-h-f-lannion-169218",
-      "tags": "Helpdesk débutant",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "débutant",
-      "excerpt": "Fort de ses 50 années d’expérience, le groupe Français Lumibird conçoit, fabrique et distribue, à partir de ses différents sites en France (Lannion, Rennes, Villejust…) et à l’étranger (USA, Canada, Italie, Suède, …)…",
-      "posted_date": 1798464683,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:it-business-process-engineer-aviation-bordeaux-359321",
-      "title": "IT Business Process Engineer - Aviation",
-      "company": "OnTarget Communications",
-      "location": "Bordeaux, Nouvelle-Aquitaine, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/it-business-process-engineer-aviation-bordeaux-359321",
-      "tags": "Experienced fulltime permanent",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Experienced, fulltime permanent",
-      "excerpt": "Aviation IT | ERP Systems | Business Process Optimisation Are you an AMOS specialist who understands the challenges of aircraft maintenance operations and enjoys finding smarter ways to connect technology with business…",
-      "posted_date": 1798461118,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:stage-communication-marketing-3-paris-267345",
-      "title": "Stage Communication & Marketing (3)",
-      "company": "Lease a Bike",
-      "location": "Paris, Île-de-France, Frankrijk",
-      "url": "https://www.arbeitnow.fr/jobs/companies/lease-a-bike/stage-communication-marketing-3-paris-267345",
-      "tags": "Marketing & Communicatie Entry internship",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Entry, internship",
-      "excerpt": "Tu es spécialisé·e en Marketing et/ou Communication et tu t’intéresses aux projets à impact positif ? Pour renforcer notre équipe Marketing &amp; Communication, nous recherchons un·e stagiaire motivé·e pour contribuer…",
-      "posted_date": 1798461113,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:remote-1279-technical-project-manager-technical-lead-france-214518",
-      "title": "1279 | Technical Project Manager / Technical Lead",
-      "company": "Intetics 2",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1279-technical-project-manager-technical-lead-france-214518",
-      "tags": "Information Technology and Services Remote",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital”…",
-      "posted_date": 1798456821,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:engineer-i-field-service-161579",
-      "title": "Engineer I, Field Service",
-      "company": "Asm",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/asm/engineer-i-field-service-161579",
-      "tags": "SU1.BU3.Sales & Services Europe",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Step into a career with ASM, where cutting edge technology meets collaborative culture. &lt;/strong&gt;​&lt;/p&gt;…",
-      "posted_date": 1798451726,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:head-of-alliances-manager-f-h-paris-80920",
-      "title": "Head of Alliances - Manager (F/H)",
-      "company": "Wundermanthompson",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/wundermanthompson/head-of-alliances-manager-f-h-paris-80920",
-      "tags": "Client & Business Leadership",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h3&gt;&lt;strong&gt;Who We Are&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;VML is a global creative company that combines brand experience, customer experience, and commerce to…",
-      "posted_date": 1798451724,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-product-manager-eur65-80k-package-bspce-paris-315015",
-      "title": "Senior Product Manager - €65-80K package + BSPCE",
-      "company": "Vocca",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vocca/senior-product-manager-eur65-80k-package-bspce-paris-315015",
-      "tags": "Product & Engineering Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Our team shared’s mission is deploy AI agents to transform how patients and doctors connect We believe healthcare shouldn’t be defined by missed calls, endless waiting lines, and overwhelmed staff. Patients and…",
-      "posted_date": 1798450814,
-      "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5675,7 +6574,7 @@ window.JOB_DATA = {
       "excerpt": "Der ideale Einstieg nach Ihrem Studium: Als Projektleiterin oder Projektleiter Marketing wirken Sie in einer vielseitigen Marketing- und Kommunikationsagentur aktiv mit und übernehmen früh Verantwortung für spannende…",
       "posted_date": 1798468252,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5693,7 +6592,7 @@ window.JOB_DATA = {
       "excerpt": "60–100 % · Gwatt bei Thun Elektrische Energiesysteme und Schutztechnik Wie schützen wir ein Inselnetz, wenn die Wechselrichter nur begrenzte Kurzschlussströme liefern? Wie müssen Netzform, Erdung und Schaltanlage…",
       "posted_date": 1798466443,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5711,7 +6610,7 @@ window.JOB_DATA = {
       "excerpt": "60–100 % · Gwatt bei Thun Industrielle Steuerungsplattform für Microgrids Wir entwickeln die lokale Steuerungs- und Leittechnik für hybride Energiesysteme. Unsere Software koordiniert Batteriespeicher, Wechselrichter,…",
       "posted_date": 1798466443,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5729,7 +6628,7 @@ window.JOB_DATA = {
       "excerpt": "Compliance Officer / MLRO - Switzerland &amp; Liechtenstein About Keyrock Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 180+ people across 40+ nationalities, with…",
       "posted_date": 1798461618,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5747,7 +6646,7 @@ window.JOB_DATA = {
       "excerpt": "We are looking for a Backup &amp; Recovery Engineer to support a financial services organisation in Basel. In this role, you will help maintain and improve critical data protection environments, with a focus on backup…",
       "posted_date": 1798461119,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5765,7 +6664,7 @@ window.JOB_DATA = {
       "excerpt": "Als Boutique-Beratung suchen wir für unser Büro in Zürich eine:n Consultant - Banking (80% - 100%). Kennst du das Bankgeschäft aus eigener Erfahrung und möchtest du Banken dabei unterstützen, digitaler, effizienter und…",
       "posted_date": 1798467448,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5783,7 +6682,7 @@ window.JOB_DATA = {
       "excerpt": "About the Role Account Management is where DataSnipper grows. Our EMEA Accounting AM team manages a book worth tens of millions in ARR across the region's leading audit and accounting firms, and we believe that book can…",
       "posted_date": 1798461617,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5801,7 +6700,7 @@ window.JOB_DATA = {
       "excerpt": "We are looking for a Staff Software Engineer in our Amsterdam office to build Alwin , our Agentic Automation Platform for audit and finance, and the systems around it. Alwin agents run multi-step audit procedures over…",
       "posted_date": 1798461617,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5819,7 +6718,7 @@ window.JOB_DATA = {
       "excerpt": "0,8- 1fte | Utrecht | Hybride | Finance | € 600,- | Hbo Jouw vooruitgang begint bij Berenschot Wil jij tijdens je stage niet alleen cijfers verwerken, maar écht bijdragen aan betere managementbesluiten? Ben je…",
       "posted_date": 1798461124,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5837,7 +6736,7 @@ window.JOB_DATA = {
       "excerpt": "Ben jij een specialist op het gebied van computernetwerken en protocollen en heb je affiniteit met het toepassen van simulatie- en trainingssystemen in een R&amp;D context? Wil jij werken in een innovatieve…",
       "posted_date": 1798461121,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5855,7 +6754,7 @@ window.JOB_DATA = {
       "excerpt": "Customs Support Group is Europa’s toonaangevende, onafhankelijke en digitaal gedreven douanepartner. Met een internationaal netwerk van douanespecialisten ondersteunen wij bedrijven bij het slimmer, sneller en…",
       "posted_date": 1798461120,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5873,97 +6772,25 @@ window.JOB_DATA = {
       "excerpt": "Build something monumental for Healthcare! At Tandem Health we’re reimagining healthcare by putting clinicians first. Our platform - designed by clinicians, for clinicians - is built on deep insight into real-world pain…",
       "posted_date": 1798440013,
       "first_seen": "2026-12-28T16:00:28.554281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
     },
     {
-      "id": "arbeitnow:senior-delivery-partner-manager-services-paris-396136",
-      "title": "Senior Delivery Partner Manager, Services",
-      "company": "databricks",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/senior-delivery-partner-manager-services-paris-396136",
-      "tags": "Professional Services Operations",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p&gt;At Databricks we work on some of the most complex distributed processing and machine learning problems in the world and our customers challenge us with interesting new big data and AI use cases. You will shape…",
-      "posted_date": 1798430123,
-      "first_seen": "2026-12-28T05:42:20.337004+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:manager-field-engineering-france-paris-202930",
-      "title": "Manager, Field Engineering France",
-      "company": "databricks",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/manager-field-engineering-france-paris-202930",
-      "tags": "Field Engineering - Other",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p&gt;FEQ227R207&lt;/p&gt; &lt;p&gt;As a Field Engineering Manager, you will lead a talented team of technical pre-sales Solutions Architects and Solutions Engineers based in France. You’ll play a key leadership role…",
-      "posted_date": 1798430123,
-      "first_seen": "2026-12-28T05:42:20.337004+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:pricing-engine-product-manager-paris-47129",
-      "title": "Pricing Engine Product Manager",
-      "company": "Akur8",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/akur8/pricing-engine-product-manager-paris-47129",
-      "tags": "Product Full Time",
-      "source": "Arbeitnow",
+      "id": "himalayas:moniepoint:Talent Acquisition Specialist",
+      "title": "Talent Acquisition Specialist",
+      "company": "Moniepoint",
+      "location": "Spain",
+      "url": "https://himalayas.app/jobs/moniepoint",
+      "tags": "Talent-Acquisition-Specialist Recruiter Technical-Recruiter In-House-Recruiter Senior Full Time",
+      "source": "Himalayas",
       "salary": "",
       "employment_type": "Full Time",
-      "excerpt": "Akur8 is one of the leading providers of insurance pricing and rating technology. Our mission is to modernize how insurers assess, price, and manage risk. Our SaaS platform combines transparent machine learning,…",
-      "posted_date": 1798418413,
-      "first_seen": "2026-12-28T05:42:20.337004+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:customer-success-manager-mid-market-paris-146120",
-      "title": "Customer Success Manager, Mid-Market",
-      "company": "Harvey",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/harvey/customer-success-manager-mid-market-paris-146120",
-      "tags": "Customer Success Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge…",
-      "posted_date": 1798418412,
-      "first_seen": "2026-12-28T05:42:20.337004+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:customer-success-manager-enterprise-paris-304752",
-      "title": "Customer Success Manager, Enterprise",
-      "company": "Harvey",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/harvey/customer-success-manager-enterprise-paris-304752",
-      "tags": "Customer Success Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge…",
-      "posted_date": 1798418412,
-      "first_seen": "2026-12-28T05:42:20.337004+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "excerpt": "Who we are Moniepoint is an all-in-one financial services platform for emerging markets and the second-fastest growing company in Africa.",
+      "posted_date": "",
+      "first_seen": "2026-12-28T16:00:28.554281+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5981,7 +6808,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About WPP Media&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data…",
       "posted_date": 1798419329,
       "first_seen": "2026-12-28T05:42:20.337004+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -5999,7 +6826,7 @@ window.JOB_DATA = {
       "excerpt": "About Us Tebi is creating the first Connected Restaurant Management System that makes hospitality flow. In one seamless platform, Tebi embeds sales, reservations, kitchen prep, payments, and all the data that powers it,…",
       "posted_date": 1798418413,
       "first_seen": "2026-12-28T05:42:20.337004+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6017,7 +6844,7 @@ window.JOB_DATA = {
       "excerpt": "Brand Design Lead Build with us Businesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in…",
       "posted_date": 1798418413,
       "first_seen": "2026-12-28T05:42:20.337004+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6035,169 +6862,7 @@ window.JOB_DATA = {
       "excerpt": "The Opportunity Mission Inbox gives companies their own dedicated email infrastructure, so their emails land in the inbox instead of spam. We check 50M+ emails every month, and our leadership team has plenty to say…",
       "posted_date": "2026-12-27T00:00:09+00:00",
       "first_seen": "2026-12-28T05:42:20.337004+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:legal-operations-intern-paris-104193",
-      "title": "Legal Operations Intern",
-      "company": "Hcompany",
-      "location": "Hybrid Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/legal-operations-intern-paris-104193",
-      "tags": "Operations Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About H: H exists to push the boundaries of superintelligence with agentic AI. By automating complex, multi-step tasks typically performed by humans, AI agents will help unlock full human potential. H is hiring the…",
-      "posted_date": 1798407620,
-      "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:cnc-turner-tourneur-cnc-bordeaux-55097",
-      "title": "CNC Turner / Tourneur CNC",
-      "company": "The Exploration Company",
-      "location": "Bordeaux",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/cnc-turner-tourneur-cnc-bordeaux-55097",
-      "tags": "MAIT Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Here at The Exploration Company, we are building spacecraft for humanity. [Version française plus bas] You will be responsible for setting up, programming, and operating CNC lathes to manufacture critical aerospace…",
-      "posted_date": 1798407620,
-      "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:welding-engineer-bordeaux-37449",
-      "title": "Welding Engineer",
-      "company": "The Exploration Company",
-      "location": "Bordeaux",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/welding-engineer-bordeaux-37449",
-      "tags": "MAIT Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing the technologies and capabilities needed to make space exploration more accessible. We are looking for a Welding Specialist…",
-      "posted_date": 1798407620,
-      "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:applied-ai-frontier-engineering-staff-paris-104381",
-      "title": "Applied AI, Frontier Engineering, Staff",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-ai-frontier-engineering-staff-paris-104381",
-      "tags": "Solutions Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like…",
-      "posted_date": 1798407618,
-      "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:applied-ai-frontier-data-engineering-staff-paris-287088",
-      "title": "Applied AI, Frontier Data Engineering, Staff",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-ai-frontier-data-engineering-staff-paris-287088",
-      "tags": "Solutions Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like…",
-      "posted_date": 1798407618,
-      "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:ai-scientist-internship-masters-or-phd-paris-454966",
-      "title": "AI Scientist - (Internship, Masters or Phd)",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-internship-masters-or-phd-paris-454966",
-      "tags": "Science Intern",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Intern",
-      "excerpt": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like…",
-      "posted_date": 1798407618,
-      "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:field-marketing-manager-emea-10017-26212",
-      "title": "Field Marketing Manager, EMEA | 10017",
-      "company": "Sitimecorporation",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/sitimecorporation/field-marketing-manager-emea-10017-26212",
-      "tags": "Marketing",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p&gt;&lt;strong&gt;Job Summary&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;As SiTime’s Field Marketing Manager for EMEA, you are the regional marketing lead responsible for translating global campaigns and product launches…",
-      "posted_date": 1798397743,
-      "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:ml-engineer-internship-paris-491049",
-      "title": "ML Engineer - Internship",
-      "company": "Alta Ares",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/ml-engineer-internship-paris-491049",
-      "tags": "Software Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About Alta Ares Alta Ares is an air defense Neoprime. We build AI-guided interceptors to counter drones and cruise missiles, along with the software platform that powers them. Our customers are NATO-aligned militaries…",
-      "posted_date": 1798396815,
-      "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:gnc-engineer-h-f-paris-208440",
-      "title": "GNC Engineer H/F",
-      "company": "Alta Ares",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/gnc-engineer-h-f-paris-208440",
-      "tags": "Software Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About Alta Ares Alta Ares is an air defense Neoprime. We build AI-guided interceptors to counter drones and cruise missiles, along with the software platform that powers them. Our customers are NATO-aligned militaries…",
-      "posted_date": 1798396815,
-      "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6215,7 +6880,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Garda Capital Partners (Garda) is a multi-billion dollar alternative investment firm with over 23 years of experience deploying relative value strategies across fixed…",
       "posted_date": 1798408537,
       "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6233,7 +6898,7 @@ window.JOB_DATA = {
       "excerpt": "Bei Oviva und Ovivamed Clinic verfolgen wir die Mission, nachhaltige, personalisierte und klinisch wirksame Versorgung für alle zugänglich zu machen, während wir Europas führende KI-gestützte Plattform für die…",
       "posted_date": 1798396814,
       "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6251,7 +6916,7 @@ window.JOB_DATA = {
       "excerpt": "Wil jij bijdragen aan een organisatie die in control is op het gebied van privacy en verantwoorde inzet van AI? En weet jij wet- en regelgeving te vertalen naar duidelijke processen en praktisch advies? Als Privacy…",
       "posted_date": 1798408298,
       "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6269,7 +6934,7 @@ window.JOB_DATA = {
       "excerpt": "Jij zorgt dat AI niet bij een financiële pilot blijft, maar helpt in het echte werk. Een slimme AI-demo maakt indruk. Maar pas als analisten en medewerkers er elke dag mee werken, wordt technologie waardevol. Zeker in…",
       "posted_date": 1798408297,
       "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6287,7 +6952,7 @@ window.JOB_DATA = {
       "excerpt": "Jij helpt retailers om AI echt onderdeel van hun dagelijkse operatie te maken. Duizenden producten, meerdere kanalen, wisselende vraag en klanten die snel antwoord verwachten. In retail en e-commerce liggen veel kansen…",
       "posted_date": 1798408297,
       "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6305,7 +6970,7 @@ window.JOB_DATA = {
       "excerpt": "Jij vertaalt complexe vraagstukken in energie en infrastructuur naar AI die echt wordt gebruikt. Van netcongestie en aansluitaanvragen tot inspecties en klantprocessen: utilities werken met complexe systemen, grote…",
       "posted_date": 1798408297,
       "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6323,7 +6988,7 @@ window.JOB_DATA = {
       "excerpt": "Wat ga je doen? Een goede eerste indruk maken én jezelf ontwikkelen in gastvrijheid en communicatie? Daar krijg je tijdens jouw meewerkstage bij de Frontoffice volop de kans voor. Je bent een van de eerste…",
       "posted_date": 1798408293,
       "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6341,7 +7006,7 @@ window.JOB_DATA = {
       "excerpt": "Techniek, verantwoordelijkheid en afwisseling. Als Projectleider Werktuigbouwkunde bij Property Care zorg jij dat gebouwgebonden installaties optimaal functioneren en technische projecten succesvol worden uitgevoerd.…",
       "posted_date": 1798408291,
       "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6359,7 +7024,7 @@ window.JOB_DATA = {
       "excerpt": "Als ervaren inspecteur hoeven we jou niet uit te leggen wat NEN 1010, NEN 3140 of SCIOS Scope 8 en 10 betekenen. Wat we je wél kunnen vertellen, is waarom Visser Elektrotechniek interessant kan zijn voor jouw volgende…",
       "posted_date": 1798408291,
       "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6377,7 +7042,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;p&gt;&lt;strong&gt;Job Summary&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;As a &lt;strong&gt;Director of MEMS Engineering&lt;/strong&gt;, you will own and drive development of cutting-edge MEMS for next generation of SiTime…",
       "posted_date": 1798397743,
       "first_seen": "2026-12-27T23:36:43.676011+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6395,187 +7060,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States About the Role The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place…",
       "posted_date": "Sun, 27 Dec 2026 17:00:22 +0000",
       "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:responsable-de-depot-location-de-vans-camping-cars-h-f-toulouse-haute-garonne-271519",
-      "title": "Responsable de Dépôt – Location de Vans & Camping-Cars (H/F)",
-      "company": "Indiecampers",
-      "location": "Toulouse, Haute-Garonne",
-      "url": "https://www.arbeitnow.fr/jobs/companies/indiecampers/responsable-de-depot-location-de-vans-camping-cars-h-f-toulouse-haute-garonne-271519",
-      "tags": "Field Operations",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p data-pm-slice=&quot;1 1 []&quot;&gt;&lt;strong&gt;À PROPOS DE NOUS&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Indie Campers est le leader mondial du voyage en road trip et exploite l’une des…",
-      "posted_date": 1798386938,
-      "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:responsable-dagence-paris-orly-paris-paris-398745",
-      "title": "Responsable d’Agence (Paris Orly)",
-      "company": "Indiecampers",
-      "location": "Paris, Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/indiecampers/responsable-dagence-paris-orly-paris-paris-398745",
-      "tags": "Field Operations",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p data-start=&quot;80&quot; data-end=&quot;102&quot;&gt;&lt;strong data-start=&quot;80&quot; data-end=&quot;100&quot;&gt;À propos de nous&lt;/strong&gt;&lt;/p&gt; &lt;p…",
-      "posted_date": 1798386938,
-      "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:responsable-dagence-bastia-haute-corse-113867",
-      "title": "Responsable d’Agence",
-      "company": "Indiecampers",
-      "location": "Bastia, Haute-Corse",
-      "url": "https://www.arbeitnow.fr/jobs/companies/indiecampers/responsable-dagence-bastia-haute-corse-113867",
-      "tags": "Field Operations",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p data-start=&quot;80&quot; data-end=&quot;102&quot;&gt;&lt;strong data-start=&quot;80&quot; data-end=&quot;100&quot;&gt;À propos de nous&lt;/strong&gt;&lt;/p&gt; &lt;p data-start=&quot;104&quot;…",
-      "posted_date": 1798386938,
-      "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-lille-136583",
-      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services (Télétravail depuis Lille)",
-      "company": "Pennylane SAS",
-      "location": "Lille",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-lille-136583",
-      "tags": "Customer Success Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Vous cherchez un environnement professionnel stimulant basé sur l'autonomie et la confiance ? Pennylane vous offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, votre expertise contribuera…",
-      "posted_date": 1798386013,
-      "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-nantes-224946",
-      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services (Télétravail depuis Nantes)",
-      "company": "Pennylane SAS",
-      "location": "Nantes",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-nantes-224946",
-      "tags": "Customer Success Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Vous cherchez un environnement professionnel stimulant basé sur l'autonomie et la confiance ? Pennylane vous offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, votre expertise contribuera…",
-      "posted_date": 1798386013,
-      "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-bordeaux-397815",
-      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services (Télétravail depuis Bordeaux)",
-      "company": "Pennylane SAS",
-      "location": "Bordeaux",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-bordeaux-397815",
-      "tags": "Customer Success Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Vous cherchez un environnement professionnel stimulant basé sur l'autonomie et la confiance ? Pennylane vous offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, votre expertise contribuera…",
-      "posted_date": 1798386013,
-      "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-marseille-206517",
-      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services (Télétravail depuis Marseille)",
-      "company": "Pennylane SAS",
-      "location": "Marseille",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-marseille-206517",
-      "tags": "Customer Success Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Vous cherchez un environnement professionnel stimulant basé sur l'autonomie et la confiance ? Pennylane vous offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, votre expertise contribuera…",
-      "posted_date": 1798386013,
-      "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-lyon-7216",
-      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services (Télétravail depuis Lyon)",
-      "company": "Pennylane SAS",
-      "location": "Lyon",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-lyon-7216",
-      "tags": "Customer Success Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Vous cherchez un environnement professionnel stimulant basé sur l'autonomie et la confiance ? Pennylane vous offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, votre expertise contribuera…",
-      "posted_date": 1798386013,
-      "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-paris-256983",
-      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services",
-      "company": "Pennylane SAS",
-      "location": "Paris offices",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-paris-256983",
-      "tags": "Customer Success Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Vous cherchez un environnement professionnel stimulant basé sur l'autonomie et la confiance ? Pennylane vous offre l'opportunité de grandir au sein d'une entreprise en pleine croissance. Ici, votre expertise contribuera…",
-      "posted_date": 1798386013,
-      "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-application-security-engineer-paris-269591",
-      "title": "Senior Application Security Engineer",
-      "company": "Pennylane SAS",
-      "location": "All France (remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-application-security-engineer-paris-269591",
-      "tags": "G&A Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Then Pennylane is…",
-      "posted_date": 1798386013,
-      "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6593,7 +7078,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif;&quot;&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;span…",
       "posted_date": 1798386939,
       "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6611,7 +7096,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Daylight combines an AI-native security platform with human security expertise to detect, investigate, and respond to cyber threats. Its agents and security engineers…",
       "posted_date": 1798386938,
       "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6629,7 +7114,7 @@ window.JOB_DATA = {
       "excerpt": "Über die Genferberg Gruppe Die Genferberg Gruppe ist eine Schweizer Investment Boutique mit Sitz in Zug und Projektbüro in Winterthur. Unsere Schwerpunkte liegen in den Bereichen Private Equity, Energie und…",
       "posted_date": 1798385444,
       "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6647,61 +7132,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a…",
       "posted_date": 1798386930,
       "first_seen": "2026-12-27T19:30:53.487102+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:ingenieur-reseaux-securite-support-l2-l3-palo-alto-boulogne-billancourt-230781",
-      "title": "Ingénieur Réseaux Sécurité support L2/L3 Palo Alto",
-      "company": "Nomios",
-      "location": "Boulogne Billancourt, Île-de-France, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/nomios/ingenieur-reseaux-securite-support-l2-l3-palo-alto-boulogne-billancourt-230781",
-      "tags": "Support Experienced fulltime permanent",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Experienced, fulltime permanent",
-      "excerpt": "Nomios, acteur incontournable dans l’intégration des infrastructures de sécurité et réseaux, propose à ses clients des offres sur mesure concernant : l’audit et le conseil, l’intégration, le support, les services…",
-      "posted_date": 1798375888,
-      "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:machine-learning-engineer-paris-352114",
-      "title": "Machine Learning Engineer",
-      "company": "Linkup",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/linkup/machine-learning-engineer-paris-352114",
-      "tags": "Tech Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About the role Linkup is the web search engine built for AI. Our infrastructure crawls, indexes and serves the live web to AI agents, and it’s scaling fast. We’re looking for a top‑tier Machine Learning Engineer to join…",
-      "posted_date": 1798375218,
-      "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:forward-deployed-engineer-paris-378396",
-      "title": "Forward Deployed Engineer",
-      "company": "Linkup",
-      "location": "Paris Office",
-      "url": "https://www.arbeitnow.fr/jobs/companies/linkup/forward-deployed-engineer-paris-378396",
-      "tags": "GTM Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About the Role We’re looking for a top-tier Forward Deployed Engineer to join Linkup and work hand-in-hand with our founders, customers, and partners. You'll be part of the founding FDE team at Linkup Your mission: help…",
-      "posted_date": 1798375218,
-      "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6719,7 +7150,7 @@ window.JOB_DATA = {
       "excerpt": "Wir suchen einen erfahrenen Senior .NET Developer für ein etabliertes Schweizer IT-Dienstleistungsunternehmen im Raum Bern. Du arbeitest in einem motivierten SCRUM-Team an anspruchsvollen Kundenprojekten und übernimmst…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6737,7 +7168,7 @@ window.JOB_DATA = {
       "excerpt": "We are looking for a senior Java engineer with a strong performance engineering background to join a global financial technology platform team in Zurich. What you will be doing You will work within a cross-functional…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6755,7 +7186,7 @@ window.JOB_DATA = {
       "excerpt": "Take ownership of the development of IoT systems, with a focus on embedded software, system architecture, and hardware and firmware integration Design and develop robust, efficient, and scalable embedded software for…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6773,7 +7204,7 @@ window.JOB_DATA = {
       "excerpt": "Your Responsibilities: Providing holistic consulting and support for challenging IT client projects Analyzing, optimizing, and digitalizing business processes Creating well-founded business concepts, detailed…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6791,7 +7222,7 @@ window.JOB_DATA = {
       "excerpt": "Our client is an international IT consulting company with a strong focus on Microsoft technologies. As a Microsoft implementation partner, the company delivers CRM projects based on Microsoft Dynamics 365 for well known…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6809,7 +7240,7 @@ window.JOB_DATA = {
       "excerpt": "Are you an IT architect who is equally comfortable designing a cloud architecture and getting hands-on to implement it? This might be for you. We are looking for an IT System Architect on behalf of our client, a leading…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6827,7 +7258,7 @@ window.JOB_DATA = {
       "excerpt": "We are looking for an experienced SAP Logistics Solution Architect (all genders) to translate complex business requirements into future-oriented SAP solutions and support customers in the transformation and development…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6845,7 +7276,7 @@ window.JOB_DATA = {
       "excerpt": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6863,7 +7294,7 @@ window.JOB_DATA = {
       "excerpt": "Our client is an established, family-owned industrial technology company headquartered near Zurich. Its systems run at customer sites in more than 60 countries. To keep them reachable and secure, it needs someone who…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6881,7 +7312,7 @@ window.JOB_DATA = {
       "excerpt": "For a renowned Swiss bank in Zurich, we are looking for an experienced Java/Angular engineer. In a newly built DevOps team you help develop the new platform for digital onboarding and product opening and run its…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6899,7 +7330,7 @@ window.JOB_DATA = {
       "excerpt": "For a renowned Swiss bank in Zurich, we are looking for an experienced business analyst. You analyse processes, data flows and systems in customer and contract management or in real estate management, and derive target…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6917,7 +7348,7 @@ window.JOB_DATA = {
       "excerpt": "For a renowned Swiss bank in Zurich, we are looking for an experienced solution architect for new platforms in digital onboarding, sales and core banking. You ensure scalability, security and performance, and advise the…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6935,7 +7366,7 @@ window.JOB_DATA = {
       "excerpt": "For a renowned Swiss bank in Zurich, we are looking for an experienced cloud and platform engineer. You will provision and run platform services as code, depending on the team, with a focus on Entra ID automation, a…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6953,7 +7384,7 @@ window.JOB_DATA = {
       "excerpt": "Wir suchen einen erfahrenen Senior System Engineer, der die Gestaltung, den Betrieb und die kontinuierliche Weiterentwicklung moderner Datacenter-Umgebungen aktiv mitgestaltet. In dieser Position verbindest du…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6971,7 +7402,7 @@ window.JOB_DATA = {
       "excerpt": "Wir suchen derzeit einen erfahrenen Senior Network Engineer , der unser Team bei einem etablierten Schweizer IT-Infrastrukturdienstleister verstärkt und die Verantwortung für das Design, die Implementierung und die…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -6989,7 +7420,7 @@ window.JOB_DATA = {
       "excerpt": "Für einen Kunden suchen wir einen erfahrenen Business Analysten / Requirements Engineer, der zwischen Fachbereich und IT vermittelt und Digitalisierungsprojekte vom Prozess bis zur Schnittstelle begleitet. Du…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7007,7 +7438,7 @@ window.JOB_DATA = {
       "excerpt": "Du verbindest fundiertes Infrastrukturwissen mit Erfahrung im Microsoft-Umfeld und entwickelst passende ICT-Architekturen für unterschiedliche Kunden. Für eine IT-Dienstleisterin in der Deutschschweiz suchen wir eine…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7025,7 +7456,7 @@ window.JOB_DATA = {
       "excerpt": "For a consulting company serving the Swiss financial sector, we are looking for a Business Analyst with experience in private banking and client onboarding. This position suits someone who understands complex client and…",
       "posted_date": 1798363890,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7043,7 +7474,7 @@ window.JOB_DATA = {
       "excerpt": "coni + partner, established 1993, is a consultancy company with headquarters in Zurich and subsidiaries in Düsseldorf and Shanghai. We are specialised in custom-fit staffing in tune with the corporate culture by…",
       "posted_date": 1798351251,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7061,7 +7492,7 @@ window.JOB_DATA = {
       "excerpt": "coni + partner ist ein seit 1993 bestehendes Beratungshaus mit Sitz in Zürich und Niederlassungen in Düsseldorf und Shanghai. Unsere Stärke ist die passgenaue Besetzung von Positionen entsprechend der…",
       "posted_date": 1798351251,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7079,7 +7510,7 @@ window.JOB_DATA = {
       "excerpt": "coni + partner, established 1993, is a consultancy company with headquarter in Zurich and subsidiaries in Düsseldorf and Shanghai. We are specialised in custom-fit staffing in tune with the corporate culture by ensuring…",
       "posted_date": 1798351251,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7097,7 +7528,7 @@ window.JOB_DATA = {
       "excerpt": "coni + partner, established 1993, is a consultancy company with headquarters in Zurich and subsidiaries in Düsseldorf and Shanghai. We are specialised in custom-fit staffing in tune with the corporate culture by…",
       "posted_date": 1798351251,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7115,7 +7546,7 @@ window.JOB_DATA = {
       "excerpt": "coni + partner, established 1993, is a consultancy company with headquarter in Zurich and subsidiaries in Düsseldorf and Shanghai. We are specialised in custom-fit staffing in tune with the corporate culture by ensuring…",
       "posted_date": 1798351251,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7133,7 +7564,7 @@ window.JOB_DATA = {
       "excerpt": "coni + partner, established 1993, is a consultancy company with headquarters in Zurich and subsidiaries in Düsseldorf and Shanghai. We are specialised in custom-fit staffing in tune with the corporate culture by…",
       "posted_date": 1798351251,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7151,7 +7582,7 @@ window.JOB_DATA = {
       "excerpt": "Wil jij tijdens jouw stage écht bijdragen aan de groei en ontwikkeling van medewerkers binnen een snelgroeiende organisatie? Ben jij proactief, creatief, organisatorisch sterk en volg jij een hbo-opleiding richting HR,…",
       "posted_date": 1798375892,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7169,7 +7600,7 @@ window.JOB_DATA = {
       "excerpt": "Bouw aan de software van morgen. Ontwikkel de engineers die het mogelijk maken. Van medische apparatuur en industriële automatisering tot semicon-oplossingen: achter ieder succesvol high-tech product schuilt sterke…",
       "posted_date": 1798375891,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7187,7 +7618,7 @@ window.JOB_DATA = {
       "excerpt": "About the role As SkyNRG grows, we are looking for a Process Safety Lead to build and embed our corporate Process Safety Management framework. In this role, you will set the standards for how process safety is managed…",
       "posted_date": 1798364425,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7205,7 +7636,7 @@ window.JOB_DATA = {
       "excerpt": "About myTomorrows myTomorrows is a global health tech company dedicated to breaking down barriers for patients seeking treatment options. We strive to enable earlier and better treatment access by bridging the gap…",
       "posted_date": 1798353621,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7223,7 +7654,7 @@ window.JOB_DATA = {
       "excerpt": "At Duna, we see the company as the second product we're building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work. Our mission is to…",
       "posted_date": 1798353621,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7241,7 +7672,7 @@ window.JOB_DATA = {
       "excerpt": "Jij bent klaar met koffie halen en wil écht iets leren tijdens je stage! Je hebt een vlotte pen, oog voor detail én krijgt energie van sterke content die mensen in beweging zet. Of het nu gaat om inspirerende…",
       "posted_date": 1798353099,
       "first_seen": "2026-12-27T14:23:05.338129+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7259,7 +7690,7 @@ window.JOB_DATA = {
       "excerpt": "coni + partner ist ein seit 1993 bestehendes Beratungshaus mit Sitz in Zürich und Niederlassungen in Düsseldorf und Shanghai. Unsere Stärke ist die passgenaue Besetzung von Positionen entsprechend der…",
       "posted_date": 1798349434,
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7277,7 +7708,7 @@ window.JOB_DATA = {
       "excerpt": "About Neural Concept Neural Concept provides the intelligence layer for engineering, enabling companies to design and develop complex, high-performance products faster and more efficiently. Its AI-native platform embeds…",
       "posted_date": 1798342815,
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7295,7 +7726,7 @@ window.JOB_DATA = {
       "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AML Customer Excellence Lead, EU based in Switzerland. The AML Customer Excellence Lead…",
       "posted_date": 1798342055,
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7313,7 +7744,7 @@ window.JOB_DATA = {
       "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Manager - EMEA based in Switzerland. As an Account Manager, you will play a key…",
       "posted_date": 1798342055,
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7331,7 +7762,7 @@ window.JOB_DATA = {
       "excerpt": "You take a signed customer and turn them into a flagship reference, owning the journey from first go-live to a full rollout across their plants. Ethon was built to eliminate the trillion-dollar waste problem in…",
       "posted_date": 1798332018,
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7349,7 +7780,7 @@ window.JOB_DATA = {
       "excerpt": "Your mission At CCS, you'll help shape how AI changes our company and the insurance software we deliver. You'll join the AmplifAI team, as an R&amp;D team working alongside our AI Lead on the company-wide AI…",
       "posted_date": 1798342309,
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7367,7 +7798,7 @@ window.JOB_DATA = {
       "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Benelux Account Executive, Enterprise | AI AppSec based in the Netherlands. In this role,…",
       "posted_date": 1798342055,
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7385,7 +7816,7 @@ window.JOB_DATA = {
       "excerpt": "Krijg jij energie van het leiden van grote en complexe projecten waarin techniek, samenwerking en commercie samenkomen? Weet jij multidisciplinaire teams mee te nemen en houd je tegelijkertijd grip op kwaliteit,…",
       "posted_date": 1798332705,
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7403,7 +7834,7 @@ window.JOB_DATA = {
       "excerpt": "At Vio , we believe booking accommodation should feel fair and effortless, never overwhelming or unclear. As one of the world's fastest-growing travel tech platforms, we help millions of travelers find and book the…",
       "posted_date": 1798332014,
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7421,7 +7852,7 @@ window.JOB_DATA = {
       "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve…",
       "posted_date": "2026-12-26T01:40:21+00:00",
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7439,7 +7870,7 @@ window.JOB_DATA = {
       "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve…",
       "posted_date": "2026-12-26T01:20:21+00:00",
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7457,7 +7888,7 @@ window.JOB_DATA = {
       "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve…",
       "posted_date": "2026-12-26T01:00:22+00:00",
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7475,7 +7906,7 @@ window.JOB_DATA = {
       "excerpt": "About Ping Identity:Â At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our…",
       "posted_date": "2026-12-26T00:40:20+00:00",
       "first_seen": "2026-12-27T06:56:52.746308+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7493,7 +7924,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;758&quot; data-local-id=&quot;349f5d1d97ae&quot;&gt;We are seeking a Staff Applied AI Researcher to join a fast-growing team building an agent-native…",
       "posted_date": 1798322117,
       "first_seen": "2026-12-27T00:27:57.920073+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7511,7 +7942,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;758&quot; data-local-id=&quot;349f5d1d97ae&quot;&gt;We are seeking a Staff Applied AI Researcher to join a fast-growing team building an agent-native…",
       "posted_date": 1798322117,
       "first_seen": "2026-12-27T00:27:57.920073+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7529,7 +7960,7 @@ window.JOB_DATA = {
       "excerpt": "Fastned is on a mission to accelerate the transition to electric mobility. Since 2012, we have been building and operating a rapidly growing network of iconic fast-charging stations across Europe powered entirely by…",
       "posted_date": 1798320712,
       "first_seen": "2026-12-27T00:27:57.920073+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7547,7 +7978,7 @@ window.JOB_DATA = {
       "excerpt": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers…",
       "posted_date": "2026-12-26T00:00:21+00:00",
       "first_seen": "2026-12-27T00:27:57.920073+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7565,7 +7996,7 @@ window.JOB_DATA = {
       "excerpt": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain…",
       "posted_date": "2026-12-26T00:00:04+00:00",
       "first_seen": "2026-12-27T00:27:57.920073+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Frontend",
         "Backend",
@@ -7585,7 +8016,7 @@ window.JOB_DATA = {
       "excerpt": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over…",
       "posted_date": 1798310412,
       "first_seen": "2026-12-26T20:42:07.632787+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7603,7 +8034,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;p&gt;&lt;strong&gt;Mid-Market Account Executive&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;As an Account Executive on our Mid-Market Sales team, you will assist in Datadog’s overall business growth by strategically engaging…",
       "posted_date": 1798311320,
       "first_seen": "2026-12-26T20:42:07.632787+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7621,7 +8052,7 @@ window.JOB_DATA = {
       "excerpt": "Wij zijn op zoek naar een Stagiair Styling ter versterking van ons creatieve Styling team. Ben jij creatief, zelfstandig en barst je van de ideeën? Dan is dit jouw kans om praktijkervaring op te doen in een omgeving…",
       "posted_date": 1798309902,
       "first_seen": "2026-12-26T20:42:07.632787+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7639,7 +8070,7 @@ window.JOB_DATA = {
       "excerpt": "Deze stageperiode loopt van februari 2027 t/m juli 2027. Hoe komt een order bij de juiste collega’s terecht? En wat is er achter de schermen nodig om het commerciële proces soepel te laten verlopen? Tijdens deze stage…",
       "posted_date": 1798309900,
       "first_seen": "2026-12-26T20:42:07.632787+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7657,7 +8088,7 @@ window.JOB_DATA = {
       "excerpt": "Adaptfy is growing! We are looking for a Project Manager with 5+ years of experience, to join our Data and Analytics team in Amsterdam. Who we are Adaptfy is a turnkey data &amp; analytics solution for the SHV family of…",
       "posted_date": 1798309899,
       "first_seen": "2026-12-26T20:42:07.632787+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7675,7 +8106,7 @@ window.JOB_DATA = {
       "excerpt": "Job Summary The Engineering Manager, Mammography leads the engineering team behind Mammo Dx, DeepHealth's FDA- and CE-cleared breast cancer detection AI for 2D mammography and 3D tomosynthesis, within the Clinical AI…",
       "posted_date": 1798299088,
       "first_seen": "2026-12-26T20:42:07.632787+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7693,7 +8124,7 @@ window.JOB_DATA = {
       "excerpt": "Amsterdam (hybrid) | Part-time (freelance) 8 hours a week | €2,000 to €2,500 per month Foleon is a leading content creation platform providing business teams with a fast and scalable way to produce highly-engaging…",
       "posted_date": 1798288295,
       "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7711,7 +8142,7 @@ window.JOB_DATA = {
       "excerpt": "About the Role We're building the sales engine for Tellent HR in the Benelux market, and we're looking for an Account Executive to help us do it. Think of it as joining a startup inside a scale-up. First and foremost,…",
       "posted_date": 1798288290,
       "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7729,7 +8160,7 @@ window.JOB_DATA = {
       "excerpt": "Note: The listed salary range is based on the salary range for the Netherlands. Salary ranges may vary by location. About the Role We're building the sales engine for Tellent HR in the French market, and we're looking…",
       "posted_date": 1798288290,
       "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7747,7 +8178,7 @@ window.JOB_DATA = {
       "excerpt": "About Shiftbase At Shiftbase, we build workforce software that helps people get work done. Thousands of teams across Europe rely on our platform every day to plan work, track time, and manage leave, freeing them from…",
       "posted_date": 1798277499,
       "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -7765,7 +8196,7 @@ window.JOB_DATA = {
       "excerpt": "Wil jij bouwen aan de datafundering van de Customer Services-organisatie van morgen? Als Manager Customer Data Engineering ontwikkel je een ervaren engineeringteam door naar een strategisch Data Product Team. Je brengt…",
       "posted_date": 1798277493,
       "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7783,7 +8214,7 @@ window.JOB_DATA = {
       "excerpt": "Wil jij niet alleen bouwen aan frontendoplossingen, maar ook richting geven aan hoe we onze websites en digitale platformen de komende jaren ontwikkelen? Wat je over ons moet weten? Wij zijn Athora Netherlands, een…",
       "posted_date": 1798277493,
       "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Frontend"
       ]
@@ -7801,7 +8232,7 @@ window.JOB_DATA = {
       "excerpt": "Job Description: The Program Manager, Customer Data &amp; AI Enablement will focus on marketing technology, marketing automation and marketing operations strategy, planning, development and support to enhance customer…",
       "posted_date": "2026-12-25T15:00:22+00:00",
       "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7819,7 +8250,7 @@ window.JOB_DATA = {
       "excerpt": "CDA II Syneos HealthÂ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization…",
       "posted_date": "2026-12-25T14:40:21+00:00",
       "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7837,61 +8268,7 @@ window.JOB_DATA = {
       "excerpt": "Location: Remote – Germany, Austria or in the Netherlands | Travel: 30–50% This is a remote position, candidates can be based anywhere in Germany, in Austria or in the Netherlands.",
       "posted_date": "",
       "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:exotec:Lead Account Manager - Warehouse Automation - BENELUX",
-      "title": "Lead Account Manager - Warehouse Automation - BENELUX",
-      "company": "Exotec",
-      "location": "Netherlands",
-      "url": "https://himalayas.app/jobs/exotec",
-      "tags": "Account-Manager Services-Account-Manager Customer-Success-Manager B2B-Account-Manager-Netherlands Account-Manager-EMEA Technical-Account-Manager-Lead Senior Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "At Exotec, we are at the forefront of technological excellence in order to redefine the relationship between humans and robots.",
-      "posted_date": "",
-      "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:exotec:HR Operations Manager",
-      "title": "HR Operations Manager",
-      "company": "Exotec",
-      "location": "Netherlands",
-      "url": "https://himalayas.app/jobs/exotec",
-      "tags": "HR-Operations-Manager People-Operations-Manager HR-Shared-Services-Manager HR-Manager Senior Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About Exotec At Exotec, we design cutting-edge robotic solutions that are reliable, scalable, and easy to deploy to automate warehouses.",
-      "posted_date": "",
-      "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:exotec:Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX",
-      "title": "Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX",
-      "company": "Exotec",
-      "location": "Netherlands",
-      "url": "https://himalayas.app/jobs/exotec",
-      "tags": "Account-Manager Services-Account-Manager Customer-Success-Manager Operations-Manager Senior Full Time",
-      "source": "Himalayas",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "At Exotec, we design elegant, plug-and-play, and reliable end-to-end warehouse robotics solutions.",
-      "posted_date": "",
-      "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7909,7 +8286,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-26T16:07:36.542698+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -7927,79 +8304,7 @@ window.JOB_DATA = {
       "excerpt": "&lt;p&gt;&lt;strong&gt;&lt;em&gt;OUR MISSION&lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;&lt;em&gt;&lt;br&gt;&lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;At Redwood, we empower our customers with lights-out automation for their…",
       "posted_date": 1798268122,
       "first_seen": "2026-12-26T09:37:12.442194+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:principal-software-engineer-110780",
-      "title": "Principal Software Engineer",
-      "company": "Redwoodsoftware",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/redwoodsoftware/principal-software-engineer-110780",
-      "tags": "Engineering",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "&lt;p&gt;&lt;strong&gt;&lt;em&gt;OUR MISSION&lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;&lt;em&gt;&lt;br&gt;&lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;At Redwood, we empower our customers with lights-out automation for their…",
-      "posted_date": 1798268122,
-      "first_seen": "2026-12-26T09:37:12.442194+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:senior-ge-executive-the-hague-118628",
-      "title": "Senior G&E Executive",
-      "company": "Leonardo Hotels",
-      "location": "The Hague, Zuid-Holland, Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/leonardo-hotels/senior-ge-executive-the-hague-118628",
-      "tags": "Meeting & Events Mid fulltime fixed term",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Mid, fulltime fixed term",
-      "excerpt": "SENIOR G&amp;E EXECUTIVE Is organizing truly your passion, and do you know how to turn a client request into a successful and memorable event? We are looking for a Senior G&amp;E Executive to strengthen our team at the…",
-      "posted_date": 1798267924,
-      "first_seen": "2026-12-26T09:37:12.442194+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:model-risk-officer-amsterdam-110764",
-      "title": "Model Risk Officer",
-      "company": "Mollie",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764",
-      "tags": "Risk Management and Control Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "Build with us Since 2004, we've had one clear goal: to make payments and money management effortless for every business in Europe. Today, more than 250,000 companies use Mollie to get paid, manage money and grow, with…",
-      "posted_date": 1798267214,
-      "first_seen": "2026-12-26T09:37:12.442194+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "arbeitnow:customer-success-manager-netherlands-the-hague-423763",
-      "title": "Customer Success Manager Netherlands (m/f/x)",
-      "company": "Eye Security",
-      "location": "The Hague - Hybrid",
-      "url": "https://www.arbeitnow.nl/jobs/companies/eye-security/customer-success-manager-netherlands-the-hague-423763",
-      "tags": "Business Full Time",
-      "source": "Arbeitnow",
-      "salary": "",
-      "employment_type": "Full Time",
-      "excerpt": "About this role As a Customer Success Manager at Eye Security, you’ll take full ownership of a diverse and strategic customer portfolio. This is a role for someone who thrives on autonomy, loves building strong client…",
-      "posted_date": 1798256417,
-      "first_seen": "2026-12-26T09:37:12.442194+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8017,7 +8322,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Sitka, Alaska, United States URL: https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift Mindrift connects specialists with project-based AI opportunities for leading tech companies,…",
       "posted_date": "Sat, 26 Dec 2026 00:40:20 +0000",
       "first_seen": "2026-12-26T02:49:46.053546+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8035,7 +8340,7 @@ window.JOB_DATA = {
       "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve…",
       "posted_date": "2026-12-25T02:40:23+00:00",
       "first_seen": "2026-12-26T02:49:46.053546+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8053,7 +8358,7 @@ window.JOB_DATA = {
       "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve…",
       "posted_date": "2026-12-25T02:00:23+00:00",
       "first_seen": "2026-12-26T02:49:46.053546+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8071,7 +8376,7 @@ window.JOB_DATA = {
       "excerpt": "ABOUT THE ROLE Current is looking for a Senior Product Strategist to develop digital product strategies that connect client business objectives, audience needs, and technology capabilities. Working closely with product…",
       "posted_date": "2026-12-25T01:20:21+00:00",
       "first_seen": "2026-12-26T02:49:46.053546+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8089,7 +8394,7 @@ window.JOB_DATA = {
       "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…",
       "posted_date": "2026-12-25T01:00:21+00:00",
       "first_seen": "2026-12-26T02:49:46.053546+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8107,7 +8412,7 @@ window.JOB_DATA = {
       "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…",
       "posted_date": "2026-12-25T00:40:20+00:00",
       "first_seen": "2026-12-26T02:49:46.053546+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8125,7 +8430,7 @@ window.JOB_DATA = {
       "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…",
       "posted_date": "2026-12-25T00:20:20+00:00",
       "first_seen": "2026-12-26T02:49:46.053546+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8143,7 +8448,7 @@ window.JOB_DATA = {
       "excerpt": "About Mastercard Mastercard is a trusted partner for the worldâs economies. Across payments, we build, power and secure solutions that move valueâfrom money and data to insights and digital assets, at scale. Â…",
       "posted_date": "2026-12-24T16:00:22+00:00",
       "first_seen": "2026-12-25T17:32:27.804303+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8161,7 +8466,7 @@ window.JOB_DATA = {
       "excerpt": "Principal Biostatistician - Biomarker - Anywhere in Europe Syneos HealthÂ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every…",
       "posted_date": "2026-12-24T14:40:21+00:00",
       "first_seen": "2026-12-25T17:32:27.804303+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8179,7 +8484,7 @@ window.JOB_DATA = {
       "excerpt": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team with a passion for…",
       "posted_date": "2026-12-24T13:20:21+00:00",
       "first_seen": "2026-12-25T17:32:27.804303+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8197,7 +8502,7 @@ window.JOB_DATA = {
       "excerpt": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team with a passion for…",
       "posted_date": "2026-12-24T13:00:21+00:00",
       "first_seen": "2026-12-25T17:32:27.804303+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8215,7 +8520,7 @@ window.JOB_DATA = {
       "excerpt": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team with a passion for…",
       "posted_date": "2026-12-24T12:40:20+00:00",
       "first_seen": "2026-12-25T17:32:27.804303+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8233,7 +8538,7 @@ window.JOB_DATA = {
       "excerpt": "Weâre hiring a Program Manager to own delivery planning and cross-team coordination across Shop Builder and every team that depends on it. Shop Builder is Xsollaâs platform for building web shops and pages, and…",
       "posted_date": "2026-12-24T10:40:20+00:00",
       "first_seen": "2026-12-25T17:32:27.804303+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8251,7 +8556,7 @@ window.JOB_DATA = {
       "excerpt": "AI/ML Engineer Company: Solvative Experience: 2â3 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2â3 years of experience in developing…",
       "posted_date": "2026-12-24T08:20:20+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8269,7 +8574,7 @@ window.JOB_DATA = {
       "excerpt": "Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIAâs CUDA Toolkit, libraries, and developer tools available across operating systems,…",
       "posted_date": "2026-12-24T06:20:22+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8287,7 +8592,7 @@ window.JOB_DATA = {
       "excerpt": "NVIDIA's Vulnerability Operations (VulnOps) team is searching for a passionate and innovative Principal Technical Program Manager to advance our product incident response program. In this role, you will manage security…",
       "posted_date": "2026-12-24T06:00:22+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8305,7 +8610,7 @@ window.JOB_DATA = {
       "excerpt": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre…",
       "posted_date": "2026-12-24T05:40:21+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8323,7 +8628,7 @@ window.JOB_DATA = {
       "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve…",
       "posted_date": "2026-12-24T05:20:21+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8341,7 +8646,7 @@ window.JOB_DATA = {
       "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve…",
       "posted_date": "2026-12-24T04:40:22+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8359,7 +8664,7 @@ window.JOB_DATA = {
       "excerpt": "About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. Weâre the Operations Partner…",
       "posted_date": "2026-12-24T04:20:21+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8377,7 +8682,7 @@ window.JOB_DATA = {
       "excerpt": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
       "posted_date": "2026-12-24T04:00:21+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8395,7 +8700,7 @@ window.JOB_DATA = {
       "excerpt": "About AllTrailsÂ AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the worldâs largest outdoor community, with…",
       "posted_date": "2026-12-24T03:40:21+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8413,7 +8718,7 @@ window.JOB_DATA = {
       "excerpt": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
       "posted_date": "2026-12-24T03:20:21+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8431,7 +8736,7 @@ window.JOB_DATA = {
       "excerpt": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
       "posted_date": "2026-12-24T03:00:21+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8449,7 +8754,7 @@ window.JOB_DATA = {
       "excerpt": "About Mixpanel Mixpanel gives product teams verified evidence on what customers do, why, and what to do next. Teams at more than 29,000 companies use it to decide what to build, ship big bets as experiments and measure…",
       "posted_date": "2026-12-24T02:20:21+00:00",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8467,7 +8772,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-25T10:04:13.641382+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8485,7 +8790,7 @@ window.JOB_DATA = {
       "excerpt": "About Mixpanel Mixpanel gives product teams verified evidence on what customers do, why, and what to do next. Teams at more than 29,000 companies use it to decide what to build, ship big bets as experiments and measure…",
       "posted_date": "2026-12-24T02:00:21+00:00",
       "first_seen": "2026-12-25T02:17:01.991905+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8503,7 +8808,7 @@ window.JOB_DATA = {
       "excerpt": "This is Marketing at Lattice We're looking for a Head of Product Marketing to accelerate Lattice's upmarket growth and establish Pace, our new AI-native business performance platform. You're an exceptional storyteller,…",
       "posted_date": "2026-12-24T01:20:20+00:00",
       "first_seen": "2026-12-25T02:17:01.991905+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8521,7 +8826,7 @@ window.JOB_DATA = {
       "excerpt": "This is Marketing at Lattice We're looking for a Creative Director to shape Lattice's creative vision and expression as we redefine business performance for a world of people and AI. You'll bring our strategy to life…",
       "posted_date": "2026-12-24T01:00:21+00:00",
       "first_seen": "2026-12-25T02:17:01.991905+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8539,7 +8844,7 @@ window.JOB_DATA = {
       "excerpt": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â…",
       "posted_date": "2026-12-24T00:20:20+00:00",
       "first_seen": "2026-12-25T02:17:01.991905+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8557,7 +8862,7 @@ window.JOB_DATA = {
       "excerpt": "Stardog, the leading Enterprise Knowledge Graph platform, turns data into knowledge to power more effective digital transformations. Industry leaders including Bosch, NASA, and Raytheon use Stardog to create a flexible…",
       "posted_date": "2026-12-24T00:00:28+00:00",
       "first_seen": "2026-12-25T02:17:01.991905+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8575,7 +8880,7 @@ window.JOB_DATA = {
       "excerpt": "The Oder Management Specialist utilizes experience, applied to knowledge of standard practices and procedures, to balance a range of operational and vendor obligations that support and complement cloud subscription…",
       "posted_date": "2026-12-23T22:20:21+00:00",
       "first_seen": "2026-12-25T02:17:01.991905+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8593,7 +8898,7 @@ window.JOB_DATA = {
       "excerpt": "At eBay, we're more than a global ecommerce leader â weâre changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. Weâre…",
       "posted_date": "2026-12-23T21:20:21+00:00",
       "first_seen": "2026-12-25T02:17:01.991905+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8611,7 +8916,7 @@ window.JOB_DATA = {
       "excerpt": "Summary The Global People Relations team at Guidewire is seeking a senior Employee Relations practitioner to support our business and colleagues across AMER with critical employee lifecycle interventions. The key aim of…",
       "posted_date": "2026-12-23T21:00:21+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8629,7 +8934,7 @@ window.JOB_DATA = {
       "excerpt": "What success looks like in this role: Position Overview We are seeking an experienced Associate Principal Engineer, Systems Administration to provide senior-level technical leadership and hands-on support for enterprise…",
       "posted_date": "2026-12-23T20:40:21+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8647,7 +8952,7 @@ window.JOB_DATA = {
       "excerpt": "What success looks like in this role: Systems Administration Familiarity : Gain familiarity with systems administration concepts, practices, and methodologies. Standard Duties : Perform standard systems administration…",
       "posted_date": "2026-12-23T20:20:21+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8665,7 +8970,7 @@ window.JOB_DATA = {
       "excerpt": "What You Can Expect As Head of Product &amp; Technology Finance, you will shape how Zoom invests more than $1B each year across product, engineering, security, DevOps and infrastructure. Day to day, you will partner…",
       "posted_date": "2026-12-23T20:00:21+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8683,7 +8988,7 @@ window.JOB_DATA = {
       "excerpt": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality…",
       "posted_date": "2026-12-23T19:40:21+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8701,7 +9006,7 @@ window.JOB_DATA = {
       "excerpt": "Company Description Location: US-Remote, must be based in US at time of application. Â About this jobÂ Innovation matters. With best-in-class research and predictive analytical tools, BASES is at the core of our…",
       "posted_date": "2026-12-23T19:00:47+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8719,7 +9024,7 @@ window.JOB_DATA = {
       "excerpt": "Job Summary Â A Principal Field Solution Engineer is responsible for designing, implementing, and maintaining cloud-based contact center solutions using Amazon Connect, AWS's omnichannel contact center service. This…",
       "posted_date": "2026-12-23T18:40:21+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8737,7 +9042,7 @@ window.JOB_DATA = {
       "excerpt": "Build What Matters at Model N Â At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who…",
       "posted_date": "2026-12-23T18:20:20+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8755,7 +9060,7 @@ window.JOB_DATA = {
       "excerpt": "The Senior Payroll Analyst will play a critical role in managing end-to-end payroll operations across the United States, Canada, and Mexico. This position requires deep expertise in Workday HCM, strong analytical…",
       "posted_date": "2026-12-23T18:00:21+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8773,7 +9078,7 @@ window.JOB_DATA = {
       "excerpt": "Senior Sales Commission Analyst SailPoint is seeking a highly motivated Senior Sales Commission Analyst to take a lead role in managing our sales commission plans, calculation cycles, and global audit accuracy.…",
       "posted_date": "2026-12-23T17:40:21+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8791,7 +9096,7 @@ window.JOB_DATA = {
       "excerpt": "Company Description About Capgemini Intelligent Business Operations (IBO) Transforming Business Operations. Powered by AI. Driven by Innovation. Capgemini's Intelligent Business Operations (IBO) is a newly established…",
       "posted_date": "2026-12-23T17:20:23+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8809,27 +9114,27 @@ window.JOB_DATA = {
       "excerpt": "What You Can Expect As the Senior Product Marketing Manager for Zoom Revenue Accelerator, you will own the ICPs, narrative, and messaging frameworks that guide how Zoom's AI-powered revenue intelligence portfolio goes…",
       "posted_date": "2026-12-23T17:00:33+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
     },
     {
       "id": "remoteok:1139468",
-      "title": "Work from Home CSR Needed Urgently $6k Monthly",
+      "title": "$6K Monthly Customer Service Agent",
       "company": "LaBottega USA",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
-      "tags": "sales customer support virtual assistant admin",
+      "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
+      "tags": "customer support sales virtual assistant admin marketing finance exec full time accounting front end",
       "source": "RemoteOK",
       "salary": "$200k – $240k",
       "employment_type": "",
       "excerpt": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. La Bottega USA is looking for a customer-oriented service…",
       "posted_date": "2026-12-23T16:19:41+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
-        "Other"
+        "Frontend"
       ]
     },
     {
@@ -8845,7 +9150,7 @@ window.JOB_DATA = {
       "excerpt": "At Hugging Face, we're on a journey to democratize good AI. We are building the fastest growing platform for AI builders with over 20 million users who collectively shared over 3 million models, 1 million datasets &amp;…",
       "posted_date": "2026-12-23T16:00:32+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8863,7 +9168,7 @@ window.JOB_DATA = {
       "excerpt": "About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time…",
       "posted_date": "2026-12-23T16:00:22+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8881,7 +9186,7 @@ window.JOB_DATA = {
       "excerpt": "At PetVet Care Centers, our mission is to improve the lives of animals and people â providing exceptional and compassionate care at every stage â for all the moments that matter. Because life is better with pets. We…",
       "posted_date": "2026-12-23T16:00:15+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8899,7 +9204,7 @@ window.JOB_DATA = {
       "excerpt": "About the job:Â The Red Hat Sales team is looking for a Sales Account Manager to join us in the GA/FL area. In this role, you will be assigned specific accounts and customers within a territory and work to gain a better…",
       "posted_date": "2026-12-23T15:40:21+00:00",
       "first_seen": "2026-12-24T21:10:49.083422+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8917,7 +9222,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco Bay Area, United States What You’ll Do • &nbsp; &nbsp;Collaborate with Product and Design teams to build new features. • &nbsp; &nbsp;Find creative and elegant solutions to complex problems.…",
       "posted_date": "Thu, 24 Dec 2026 15:20:20 +0000",
       "first_seen": "2026-12-24T15:33:43.694714+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8935,7 +9240,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Philippines URL: https://www.spscommerce.com Description: SPS Commerce is a leading provider of cloud-based supply chain management solutions, serving a global network of retail trading partners. We foster…",
       "posted_date": "Thu, 24 Dec 2026 08:40:22 +0000",
       "first_seen": "2026-12-24T15:33:43.694714+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8953,7 +9258,7 @@ window.JOB_DATA = {
       "excerpt": "What you can expect As Head of CX Sales, APAC, you will shape regional growth for Zoomâs customer experience portfolio by building a focused sales strategy and turning it into measurable market impact. You will hire,…",
       "posted_date": "2026-12-23T15:00:22+00:00",
       "first_seen": "2026-12-24T15:33:43.694714+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8971,7 +9276,7 @@ window.JOB_DATA = {
       "excerpt": "Pr Statistical Programmer(SDTM, ADAM, TLF) Syneos HealthÂ® is a leading fully integrated biopharmaceutical solutions organization built to accelerate customer success. We translate unique clinical, medical affairs and…",
       "posted_date": "2026-12-23T14:40:21+00:00",
       "first_seen": "2026-12-24T15:33:43.694714+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -8989,7 +9294,7 @@ window.JOB_DATA = {
       "excerpt": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team with a passion for…",
       "posted_date": "2026-12-23T12:40:21+00:00",
       "first_seen": "2026-12-24T15:33:43.694714+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9007,7 +9312,7 @@ window.JOB_DATA = {
       "excerpt": "NVIDIAâs impact on computer graphics, personal computer gaming, and high-performance computing has been evolving for over 25 years. Itâs a distinctive heritage of innovation thatâs motivated by great…",
       "posted_date": "2026-12-23T06:00:22+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9025,7 +9330,7 @@ window.JOB_DATA = {
       "excerpt": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre…",
       "posted_date": "2026-12-23T05:20:22+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9043,7 +9348,7 @@ window.JOB_DATA = {
       "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve…",
       "posted_date": "2026-12-23T05:00:22+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9061,7 +9366,7 @@ window.JOB_DATA = {
       "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve…",
       "posted_date": "2026-12-23T04:40:22+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9079,7 +9384,7 @@ window.JOB_DATA = {
       "excerpt": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
       "posted_date": "2026-12-23T04:00:21+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9097,7 +9402,7 @@ window.JOB_DATA = {
       "excerpt": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
       "posted_date": "2026-12-23T03:40:21+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9115,7 +9420,7 @@ window.JOB_DATA = {
       "excerpt": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and…",
       "posted_date": "2026-12-23T03:20:20+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9133,7 +9438,7 @@ window.JOB_DATA = {
       "excerpt": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers…",
       "posted_date": "2026-12-23T02:40:22+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9151,7 +9456,7 @@ window.JOB_DATA = {
       "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…",
       "posted_date": "2026-12-23T01:20:21+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9169,7 +9474,7 @@ window.JOB_DATA = {
       "excerpt": "About Glean: Â Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industryâs most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent…",
       "posted_date": "2026-12-23T01:00:20+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9187,7 +9492,7 @@ window.JOB_DATA = {
       "excerpt": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using…",
       "posted_date": "2026-12-23T00:40:20+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -9205,7 +9510,7 @@ window.JOB_DATA = {
       "excerpt": "About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and…",
       "posted_date": "2026-12-23T00:20:20+00:00",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9223,7 +9528,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-24T07:12:53.258268+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9241,7 +9546,7 @@ window.JOB_DATA = {
       "excerpt": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In &gt; Create Account) 2. If you already have a Candidate Account, please Sign-In before…",
       "posted_date": "2026-12-22T23:20:21+00:00",
       "first_seen": "2026-12-24T00:05:09.339139+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9259,7 +9564,7 @@ window.JOB_DATA = {
       "excerpt": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic…",
       "posted_date": "2026-12-22T22:51:47+00:00",
       "first_seen": "2026-12-24T00:05:09.339139+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9277,7 +9582,7 @@ window.JOB_DATA = {
       "excerpt": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform…",
       "posted_date": "2026-12-22T22:20:21+00:00",
       "first_seen": "2026-12-24T00:05:09.339139+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9295,7 +9600,7 @@ window.JOB_DATA = {
       "excerpt": "Super Dispatch is looking for a Senior Product Marketing Manager to be the connective tissue between Product, Sales, and Marketing and will be a pivotal part of driving awareness around new product and feature launches.…",
       "posted_date": "2026-12-22T22:00:21+00:00",
       "first_seen": "2026-12-24T00:05:09.339139+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9313,7 +9618,7 @@ window.JOB_DATA = {
       "excerpt": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform…",
       "posted_date": "2026-12-22T21:40:21+00:00",
       "first_seen": "2026-12-24T00:05:09.339139+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9331,7 +9636,7 @@ window.JOB_DATA = {
       "excerpt": "Audit/Accounting AI Solutions Specialist Job Description: We are building the next generation of AI-powered platforms for tax, audit, and accounting professionals, and we're looking tech-savvy auditors and accountants…",
       "posted_date": "2026-12-22T21:20:21+00:00",
       "first_seen": "2026-12-24T00:05:09.339139+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9349,7 +9654,7 @@ window.JOB_DATA = {
       "excerpt": "What success looks like in this role: Job Summary: We are seeking a motivated Monitoring Engineer with 3 years plus of experience, including 2 years plus administering Nagios XI, to join our team. The ideal candidate…",
       "posted_date": "2026-12-22T21:00:21+00:00",
       "first_seen": "2026-12-24T00:05:09.339139+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9367,7 +9672,7 @@ window.JOB_DATA = {
       "excerpt": "Job Description â GCP Cloud Administrator Role Overview: Responsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance,…",
       "posted_date": "2026-12-22T20:40:21+00:00",
       "first_seen": "2026-12-24T00:05:09.339139+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9385,7 +9690,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US, CA, Santa Clara We are looking for an excellent Senior Firmware Engineer to join the Firmware team. The NVIDIA Firmware team develops groundbreaking networking features for AI, cloud, HPC and storage.…",
       "posted_date": "Wed, 23 Dec 2026 18:20:22 +0000",
       "first_seen": "2026-12-23T19:51:11.918028+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9403,7 +9708,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, PA, United States of America What success looks like in this role: Role summary We are looking for an Observability &amp; Monitoring Engineer to help keep our clients’ infrastructure, applications…",
       "posted_date": "Wed, 23 Dec 2026 17:40:21 +0000",
       "first_seen": "2026-12-23T19:51:11.918028+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9421,7 +9726,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Mumbai Remote Who are we and what do we do? BrowserStack is the world’s leading cloud-based software testing platform, empowering over 50,000 customers—including Amazon, Microsoft, Meta, and Google—to…",
       "posted_date": "Wed, 23 Dec 2026 17:20:25 +0000",
       "first_seen": "2026-12-23T19:51:11.918028+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9439,7 +9744,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Austin, Texas, United States APPLICATION WINDOW: We encourage you to apply if interested. We will review applications on a rolling basis and keep candidates informed on next steps. Who We Are M-Files is…",
       "posted_date": "Wed, 23 Dec 2026 16:40:21 +0000",
       "first_seen": "2026-12-23T19:51:11.918028+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9457,7 +9762,7 @@ window.JOB_DATA = {
       "excerpt": "What success looks like in this role: â¢ Oversees Transition Management teams, leaders and processes. â¢ Provides direction and guidance to cross-functional teams that plan, direct, manage and evaluate transition…",
       "posted_date": "2026-12-22T19:40:20+00:00",
       "first_seen": "2026-12-23T19:51:11.918028+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9475,7 +9780,7 @@ window.JOB_DATA = {
       "excerpt": "Talent Acquisition Specialist (Fixed term contract 12 months) - Based in Germany Syneos HealthÂ® is a leading fully integrated biopharmaceutical solutions organization built to accelerate customer success. We translate…",
       "posted_date": "2026-12-22T18:40:21+00:00",
       "first_seen": "2026-12-23T19:51:11.918028+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9493,7 +9798,7 @@ window.JOB_DATA = {
       "excerpt": "Company Description EVERSANA INTOUCHÂ®â¯is a global, full-service marketing agency network serving the life sciences industry, and is the first â and only â agency network to be part of a fully integrated…",
       "posted_date": "2026-12-22T18:20:20+00:00",
       "first_seen": "2026-12-23T19:51:11.918028+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9511,7 +9816,7 @@ window.JOB_DATA = {
       "excerpt": "Job Description The Manager, AI Implementation (Firm Library &amp; Integrations) is the technical owner of how law firms connect their own documents to Noetica. This person leads Firm Library deployments on iManage…",
       "posted_date": "2026-12-22T18:00:21+00:00",
       "first_seen": "2026-12-23T19:51:11.918028+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9529,7 +9834,7 @@ window.JOB_DATA = {
       "excerpt": "At eBay, we're more than a global ecommerce leader â weâre changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. Weâre…",
       "posted_date": "2026-12-22T17:20:21+00:00",
       "first_seen": "2026-12-23T19:51:11.918028+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9547,7 +9852,7 @@ window.JOB_DATA = {
       "excerpt": "Company Description EVERSANA INTOUCHÂ®â¯is a global, full-service marketing agency network serving the life sciences industry, and is the first â and only â agency network to be part of a fully integrated…",
       "posted_date": "2026-12-22T16:40:20+00:00",
       "first_seen": "2026-12-23T19:51:11.918028+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9565,7 +9870,7 @@ window.JOB_DATA = {
       "excerpt": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering…",
       "posted_date": "2026-12-22T15:40:21+00:00",
       "first_seen": "2026-12-23T19:51:11.918028+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9583,7 +9888,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world.…",
       "posted_date": "Wed, 23 Dec 2026 11:20:21 +0000",
       "first_seen": "2026-12-23T13:27:42.291531+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9601,7 +9906,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking…",
       "posted_date": "Wed, 23 Dec 2026 09:00:22 +0000",
       "first_seen": "2026-12-23T13:27:42.291531+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9619,7 +9924,7 @@ window.JOB_DATA = {
       "excerpt": "About Lyzr Lyzr is a Series Aâbacked enterprise AI company building a full-stack agent infrastructure platform that helps organizations design, deploy, and govern AI agents. Our platform enables enterprises to move…",
       "posted_date": "2026-12-22T08:00:40+00:00",
       "first_seen": "2026-12-23T13:27:42.291531+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -9637,7 +9942,7 @@ window.JOB_DATA = {
       "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve…",
       "posted_date": "2026-12-22T04:20:08+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9655,7 +9960,7 @@ window.JOB_DATA = {
       "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve…",
       "posted_date": "2026-12-22T04:00:09+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9673,7 +9978,7 @@ window.JOB_DATA = {
       "excerpt": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre…",
       "posted_date": "2026-12-22T03:40:08+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9691,7 +9996,7 @@ window.JOB_DATA = {
       "excerpt": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on…",
       "posted_date": "2026-12-22T03:00:07+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9709,7 +10014,7 @@ window.JOB_DATA = {
       "excerpt": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on…",
       "posted_date": "2026-12-22T02:20:07+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9727,7 +10032,7 @@ window.JOB_DATA = {
       "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…",
       "posted_date": "2026-12-22T01:20:07+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9745,7 +10050,7 @@ window.JOB_DATA = {
       "excerpt": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using…",
       "posted_date": "2026-12-22T01:00:07+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9763,7 +10068,7 @@ window.JOB_DATA = {
       "excerpt": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B…",
       "posted_date": "2026-12-22T00:40:07+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9781,7 +10086,7 @@ window.JOB_DATA = {
       "excerpt": "About You: We are looking for an Incident and Security Operations Lead who is operationally driven, collaborative, analytical, and a strong communicator to join our Global Technical Operations (GTO) team. The best…",
       "posted_date": "2026-12-22T00:20:06+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9799,7 +10104,7 @@ window.JOB_DATA = {
       "excerpt": "Company Description Actabl delivers operational intelligence for hotel profitability, connecting finance, labor, service, and asset systems in one platform that closes the loop from data to decision to done. Serving…",
       "posted_date": "2026-12-22T00:00:53+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9817,7 +10122,7 @@ window.JOB_DATA = {
       "excerpt": "Blink is the user experience firm for the worldâs leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and…",
       "posted_date": "2026-12-22T00:00:25+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9835,7 +10140,7 @@ window.JOB_DATA = {
       "excerpt": "\"The Marketing team is poised for unprecedented growth and opportunity. We're in a very unique position where we've experienced tremendous success but are far from exhausting the whitespace around us. There is a unique…",
       "posted_date": "2026-12-22T00:00:14+00:00",
       "first_seen": "2026-12-23T05:34:54.071410+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9853,7 +10158,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world.…",
       "posted_date": "Tue, 22 Dec 2026 19:00:21 +0000",
       "first_seen": "2026-12-22T23:46:40.491131+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9871,7 +10176,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been…",
       "posted_date": "Tue, 22 Dec 2026 18:58:07 +0000",
       "first_seen": "2026-12-22T18:59:59.710716+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -9889,7 +10194,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: India - Remote About the Role Customer advocacy is at the heart of Hopper, and customer service is an important driver of core business metrics, in particular retention and lifetime customer value. As a…",
       "posted_date": "Tue, 22 Dec 2026 18:20:20 +0000",
       "first_seen": "2026-12-22T18:59:59.710716+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9907,7 +10212,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment…",
       "posted_date": "Tue, 22 Dec 2026 04:09:26 +0000",
       "first_seen": "2026-12-22T11:13:46.877205+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9925,7 +10230,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and…",
       "posted_date": "Mon, 21 Dec 2026 20:20:07 +0000",
       "first_seen": "2026-12-21T21:34:21.835446+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -9943,7 +10248,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States Reporting to : Vice President of Legal About HighLevel HighLevel is the AI-powered business operating system that has served about 1 million businesses worldwide. We started in 2018 with one…",
       "posted_date": "Mon, 21 Dec 2026 16:20:06 +0000",
       "first_seen": "2026-12-21T21:34:21.835446+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9961,7 +10266,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Mississauga, ON, Canada Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global…",
       "posted_date": "Mon, 21 Dec 2026 14:40:07 +0000",
       "first_seen": "2026-12-21T21:34:21.835446+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9979,7 +10284,7 @@ window.JOB_DATA = {
       "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired…",
       "posted_date": "2026-12-21T14:42:35-05:00",
       "first_seen": "2026-12-21T21:34:21.835446+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -9997,7 +10302,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States of America, Eagan, Minnesota Job Description This Director sets the technical architecture that lets Marketing and Communications use AI across the board. The strategy and priorities are set;…",
       "posted_date": "Mon, 21 Dec 2026 12:05:00 +0000",
       "first_seen": "2026-12-21T12:49:55.013995+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10015,7 +10320,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States of America, Eagan, Minnesota Job Description I n the role of Scaled Customer Success Analytics Manager, you will own the measurement and analytics framework for scaled customer-success…",
       "posted_date": "Mon, 21 Dec 2026 12:04:20 +0000",
       "first_seen": "2026-12-21T12:49:55.013995+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10033,7 +10338,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US, CA, Remote NVIDIA’s CUDA-Q Architecture and FTQC Development team is looking for a Senior Software Engineer to shape how we build and validate software for fault-tolerant quantum computing. We’re…",
       "posted_date": "Mon, 21 Dec 2026 12:01:44 +0000",
       "first_seen": "2026-12-21T12:49:55.013995+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10051,7 +10356,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Iowa City, Iowa, United States URL: https://act.org At ACT, Your Work Makes a Difference Education has power – a power that changes lives forever. It creates opportunities that lift up individuals, their…",
       "posted_date": "Mon, 21 Dec 2026 11:48:00 +0000",
       "first_seen": "2026-12-21T12:49:55.013995+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10069,7 +10374,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Chicago, IL, United States Company Description EVERSANA INTOUCH® is a global, full-service marketing agency network serving the life sciences industry, and is the first – and only – agency network to be…",
       "posted_date": "Sat, 19 Dec 2026 12:40:07 +0000",
       "first_seen": "2026-12-19T15:44:47.069561+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10087,7 +10392,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: The Netherlands Data Plane - Cloud QA Engineer About the team The Data Plane team builds and operates the platform behind ClickHouse Cloud, a managed database service running on AWS, GCP and Azure. Changes…",
       "posted_date": "Sat, 19 Dec 2026 11:00:32 +0000",
       "first_seen": "2026-12-19T15:44:47.069561+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10105,7 +10410,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote ClassDojo's goal is to give every child on Earth an education they love. We started by building a powerful network for communication. ClassDojo’s flagship app is the #1 communication app connecting…",
       "posted_date": "Sat, 19 Dec 2026 10:40:07 +0000",
       "first_seen": "2026-12-19T15:44:47.069561+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10123,7 +10428,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their…",
       "posted_date": "Sat, 19 Dec 2026 10:20:08 +0000",
       "first_seen": "2026-12-19T10:32:10.580936+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10141,7 +10446,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Sacramento, California, United States URL: https://cribl.io/ Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the…",
       "posted_date": "Sat, 19 Dec 2026 08:20:07 +0000",
       "first_seen": "2026-12-19T10:32:10.580936+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10159,7 +10464,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Fairfield, NJ, United States Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global…",
       "posted_date": "Fri, 18 Dec 2026 19:20:07 +0000",
       "first_seen": "2026-12-18T19:35:53.362257+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10177,7 +10482,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US-Work from Home Position Summary We are seeking an experienced, Epic-certified Operational Database Administrator to maintain the reliability, performance, and recoverability of Epic’s operational…",
       "posted_date": "Fri, 18 Dec 2026 19:00:07 +0000",
       "first_seen": "2026-12-18T19:35:53.362257+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10195,7 +10500,7 @@ window.JOB_DATA = {
       "excerpt": "About Us We’re YNAB (“why-nab”), a fintech company with a mission: to help people get good at money so they never worry about money again . For over 20 years, YNAB has been changing lives—and people can’t stop telling…",
       "posted_date": "2026-12-17T08:53:56",
       "first_seen": "2026-12-18T14:50:09.633753+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10213,7 +10518,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world.…",
       "posted_date": "Fri, 18 Dec 2026 10:40:06 +0000",
       "first_seen": "2026-12-18T14:50:09.633753+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10231,7 +10536,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to…",
       "posted_date": "Fri, 18 Dec 2026 10:20:07 +0000",
       "first_seen": "2026-12-18T14:50:09.633753+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10249,7 +10554,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-18T14:50:09.633753+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10267,7 +10572,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Spain - Remote About the Role As a Staff Machine Learning Engineer on Hopper's Pricing and Customization team, you'll build and improve the ML pricing and sort models behind travel products used by…",
       "posted_date": "Thu, 17 Dec 2026 20:20:07 +0000",
       "first_seen": "2026-12-17T21:00:17.515342+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10285,7 +10590,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: London, POST-LON, United Kingdom Job Description The Deployment Lead is responsible for leading complex client onboarding and deployment initiatives across NIQ products, with a strong emphasis on change…",
       "posted_date": "Thu, 17 Dec 2026 17:20:07 +0000",
       "first_seen": "2026-12-17T21:00:17.515342+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10303,7 +10608,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-17T21:00:17.515342+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10321,7 +10626,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-17T21:00:17.515342+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10339,7 +10644,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: The Netherlands About ClickPipes ClickPipes is ClickHouse's managed ingestion platform. It makes it seamless for customers to bring data from the systems they rely on directly into ClickHouse, whether…",
       "posted_date": "Thu, 17 Dec 2026 16:20:06 +0000",
       "first_seen": "2026-12-17T16:22:05.508362+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10357,7 +10662,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US, CA, Remote At NVIDIA, we are using accelerated computing and machine learning to create a new generation of AI-native scientific, engineering, and industrial simulation. We are seeking an applied…",
       "posted_date": "Thu, 17 Dec 2026 13:20:08 +0000",
       "first_seen": "2026-12-17T16:22:05.508362+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10375,7 +10680,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US, CA, Santa Clara Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that…",
       "posted_date": "Thu, 17 Dec 2026 12:20:08 +0000",
       "first_seen": "2026-12-17T16:22:05.508362+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10393,7 +10698,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Switzerland URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners About the Opportunity&nbsp; Volga Partners is seeking knowledgeable legal professionals with specialized…",
       "posted_date": "Thu, 17 Dec 2026 08:20:07 +0000",
       "first_seen": "2026-12-17T09:29:05.774060+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10411,7 +10716,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States URL: http://www.redwoodlogistics.com Vice President – Supply Chain Engineering Reports To: Vice President, Commercial Services Location: Remote (within the U.S.) Environment: Remote Status:…",
       "posted_date": "Thu, 17 Dec 2026 08:00:08 +0000",
       "first_seen": "2026-12-17T09:29:05.774060+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10429,7 +10734,7 @@ window.JOB_DATA = {
       "excerpt": "About Us We’re YNAB (“why-nab”), a fintech company with a mission: to help people get good at money so they never worry about money again . For over 20 years, YNAB has been changing lives—and people can’t stop telling…",
       "posted_date": "2026-12-17T04:16:56-05:00",
       "first_seen": "2026-12-17T09:29:05.774060+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10447,7 +10752,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Creve Coeur, MO, United States Company Description About M3: &nbsp;A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare…",
       "posted_date": "Wed, 16 Dec 2026 17:20:07 +0000",
       "first_seen": "2026-12-16T21:35:30.758263+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10465,7 +10770,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around…",
       "posted_date": "Wed, 16 Dec 2026 18:35:56 +0000",
       "first_seen": "2026-12-16T21:35:30.758263+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10483,7 +10788,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-16T21:35:30.758263+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10501,7 +10806,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d9cf2d59-980c-434c-821b-ab1dfe1b6f67 About Us We are an established Independent Sales Organization with…",
       "posted_date": "Wed, 16 Dec 2026 08:40:21 +0000",
       "first_seen": "2026-12-16T12:13:51.108269+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10519,7 +10824,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Summary openRxiv is hiring Scientific Screening Specialists to review manuscripts submitted to bioRxiv and medRxiv, the leading preprint servers for the biological and health sciences. We're looking for…",
       "posted_date": "Wed, 16 Dec 2026 08:20:09 +0000",
       "first_seen": "2026-12-16T12:13:51.108269+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10537,7 +10842,7 @@ window.JOB_DATA = {
       "excerpt": "Transform Lives. Earn Unlimited. Work Remote. As a Protocol Review Specialist, you'll conduct 20-minute consultative appointments with customers who've purchased our skin care and wellness products. Your mission? Guide…",
       "posted_date": "2026-12-16T02:51:56-05:00",
       "first_seen": "2026-12-16T12:13:51.108269+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10555,7 +10860,7 @@ window.JOB_DATA = {
       "excerpt": "Join the Frontline of Health Innovation at Sun Coast Sciences At Sun Coast Sciences , we’re on a mission to help people feel, think, and live better — through science. As an Appointment Setting Representative , you’ll…",
       "posted_date": "2026-12-16T02:51:33-05:00",
       "first_seen": "2026-12-16T12:13:51.108269+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10573,7 +10878,7 @@ window.JOB_DATA = {
       "excerpt": "Phone Sales Recovery Agent: We are seeking a motivated and dedicated Phone Sales Recovery Agent to join our team. In this role, you will be responsible for reaching out to customers whose order did not get processed…",
       "posted_date": "2026-12-16T02:50:47-05:00",
       "first_seen": "2026-12-16T12:13:51.108269+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10591,7 +10896,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-16T12:13:51.108269+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10609,7 +10914,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote India Retention Specialist, Renewals Region - North America Shift Timing - 6PM - 3AM Adobe The Opportunity Join Adobe's Renewals team and help our most valued customers continue to get value from…",
       "posted_date": "Tue, 15 Dec 2026 13:40:08 +0000",
       "first_seen": "2026-12-16T00:58:07.289608+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10627,7 +10932,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States of America, New York, New York Job Description The AI Implementation Manager owns the end-to-end implementation and adoption of Thomson Reuters’ legal AI solutions across assigned law firm…",
       "posted_date": "Tue, 15 Dec 2026 12:20:23 +0000",
       "first_seen": "2026-12-16T00:58:07.289608+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10645,7 +10950,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US, CA, Santa Clara We are seeking a Sr System Software Engineer to help us build out our scientific computing platform workflows on Cloud. This Cloud based scientific computing cloud platform enables…",
       "posted_date": "Tue, 15 Dec 2026 11:20:21 +0000",
       "first_seen": "2026-12-16T00:58:07.289608+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10663,7 +10968,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US, CA, Santa Clara We are building innovative server systems for GPU accelerated applications, such as Deep Learning. Data Center SW team architects and develops the end to end software and firmware stack…",
       "posted_date": "Tue, 15 Dec 2026 09:40:23 +0000",
       "first_seen": "2026-12-16T00:58:07.289608+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10681,7 +10986,7 @@ window.JOB_DATA = {
       "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired…",
       "posted_date": "2026-12-15T13:38:12-05:00",
       "first_seen": "2026-12-16T00:58:07.289608+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10699,7 +11004,7 @@ window.JOB_DATA = {
       "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired…",
       "posted_date": "2026-12-15T04:40:35-05:00",
       "first_seen": "2026-12-16T00:58:07.289608+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -10717,7 +11022,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world.…",
       "posted_date": "Mon, 14 Dec 2026 16:20:21 +0000",
       "first_seen": "2026-12-15T04:46:48.803321+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10735,7 +11040,7 @@ window.JOB_DATA = {
       "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired…",
       "posted_date": "2026-12-14T14:00:37-05:00",
       "first_seen": "2026-12-15T04:46:48.803321+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10753,7 +11058,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Australia URL: http://www.dragos.com About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends…",
       "posted_date": "Mon, 14 Dec 2026 00:20:08 +0000",
       "first_seen": "2026-12-14T07:33:24.763998+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10771,7 +11076,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp; Frequently cited statistics show that people who identify with historically marginalized…",
       "posted_date": "Sun, 13 Dec 2026 18:34:16 +0000",
       "first_seen": "2026-12-14T07:33:24.763998+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10789,7 +11094,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp; Frequently cited statistics show that people who identify with historically…",
       "posted_date": "Sun, 13 Dec 2026 18:34:12 +0000",
       "first_seen": "2026-12-14T07:33:24.763998+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10807,7 +11112,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - UK Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of…",
       "posted_date": "Sun, 13 Dec 2026 18:32:33 +0000",
       "first_seen": "2026-12-14T07:33:24.763998+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10825,7 +11130,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - US Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and…",
       "posted_date": "Sun, 13 Dec 2026 18:31:14 +0000",
       "first_seen": "2026-12-14T07:33:24.763998+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10843,7 +11148,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Sun, 13 Dec 2026 18:31:14 +0000",
       "first_seen": "2026-12-14T07:33:24.763998+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10861,7 +11166,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - India P-1620 As a Senior Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will…",
       "posted_date": "Sun, 13 Dec 2026 18:30:48 +0000",
       "first_seen": "2026-12-14T07:33:24.763998+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10879,7 +11184,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and…",
       "posted_date": "Sun, 13 Dec 2026 18:30:48 +0000",
       "first_seen": "2026-12-14T07:33:24.763998+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -10897,7 +11202,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and…",
       "posted_date": "Sun, 13 Dec 2026 18:30:48 +0000",
       "first_seen": "2026-12-14T07:33:24.763998+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -10915,7 +11220,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-14T07:33:24.763998+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10933,7 +11238,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Palo Alto, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a…",
       "posted_date": "Sat, 12 Dec 2026 18:33:54 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10951,7 +11256,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Palo Alto, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a…",
       "posted_date": "Sat, 12 Dec 2026 18:33:54 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10969,7 +11274,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - US Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and…",
       "posted_date": "Sat, 12 Dec 2026 18:33:01 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -10987,7 +11292,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - US Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and…",
       "posted_date": "Sat, 12 Dec 2026 18:32:58 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11005,7 +11310,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1999, NASA lost contact with its Mars Climate Orbiter after a 9-month journey from Earth. It began its planned…",
       "posted_date": "Sat, 12 Dec 2026 18:32:55 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11023,7 +11328,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Ontario, Canada Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day,…",
       "posted_date": "Sat, 12 Dec 2026 18:32:21 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11041,7 +11346,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Ireland Role Description As an intern on the Dropbox Finance Team, you will support the Accounts Receivable teams end-to-end collections processes for Dropbox Business and Enterprise customers.…",
       "posted_date": "Sat, 12 Dec 2026 18:32:14 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11059,7 +11364,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, United States Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into…",
       "posted_date": "Sat, 12 Dec 2026 18:31:41 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11077,7 +11382,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more…",
       "posted_date": "Sat, 12 Dec 2026 18:31:33 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11095,7 +11400,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the…",
       "posted_date": "Sat, 12 Dec 2026 18:31:22 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -11113,7 +11418,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Team…",
       "posted_date": "Sat, 12 Dec 2026 18:31:15 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -11131,7 +11436,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - UK Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives…",
       "posted_date": "Sat, 12 Dec 2026 18:30:59 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11149,7 +11454,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Maryland Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to…",
       "posted_date": "Sat, 12 Dec 2026 18:33:18 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11167,7 +11472,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, Canada; Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce…",
       "posted_date": "Sat, 12 Dec 2026 18:32:08 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -11185,7 +11490,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Washington D.C. While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. Databricks is seeking a Lakebase Associate Director to…",
       "posted_date": "Sat, 12 Dec 2026 18:31:09 +0000",
       "first_seen": "2026-12-13T02:38:35.217552+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11203,7 +11508,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Farmingdale, New York, United States URL: http://corporate.onekeymls.com &nbsp; Position Type: Full-time, exempt, fully remote Hours: 35 hours per week Salary Range: $105,000–$135,000 annually Reports to:…",
       "posted_date": "Sat, 12 Dec 2026 08:20:11 +0000",
       "first_seen": "2026-12-12T10:54:32.136320+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11221,7 +11526,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States URL: http://vso-inc.com Description Are you looking to take the next steps in your career as a Power Platform Developer? Let's chat and see if we are a good match! Virtual Service Operations…",
       "posted_date": "Sat, 12 Dec 2026 00:40:09 +0000",
       "first_seen": "2026-12-12T10:54:32.136320+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11239,7 +11544,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States Mind Computing is seeking a fulltime, 100% remote Proposal Coordinator to support federal proposal development efforts. This role is ideal for a proposal professional with hands-on experience…",
       "posted_date": "Fri, 11 Dec 2026 23:00:08 +0000",
       "first_seen": "2026-12-12T10:54:32.136320+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11257,7 +11562,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Atlanta, GA, United States Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean…",
       "posted_date": "Fri, 11 Dec 2026 22:40:08 +0000",
       "first_seen": "2026-12-12T10:54:32.136320+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11275,7 +11580,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Toronto, Ontario, Canada We are seeking a Senior MLOps Engineer based in Canada to join our data and machine learning team. This role will co-own MLOps practices at Fluent Media and establish standards for…",
       "posted_date": "Fri, 11 Dec 2026 21:20:24 +0000",
       "first_seen": "2026-12-12T10:54:32.136320+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11293,7 +11598,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, Australia GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and…",
       "posted_date": "Fri, 11 Dec 2026 18:34:43 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11311,7 +11616,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and…",
       "posted_date": "Fri, 11 Dec 2026 18:34:43 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -11329,7 +11634,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each…",
       "posted_date": "Fri, 11 Dec 2026 18:34:43 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11347,7 +11652,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: PHL - Remote From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses,…",
       "posted_date": "Fri, 11 Dec 2026 18:34:07 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11365,7 +11670,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp; Frequently cited statistics show that people who identify with historically marginalized…",
       "posted_date": "Fri, 11 Dec 2026 18:33:39 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11383,7 +11688,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp; Frequently cited statistics show that people who identify with historically…",
       "posted_date": "Fri, 11 Dec 2026 18:33:31 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11401,7 +11706,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more…",
       "posted_date": "Fri, 11 Dec 2026 18:33:30 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11419,7 +11724,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - US Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and…",
       "posted_date": "Fri, 11 Dec 2026 18:33:00 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11437,7 +11742,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Seattle, WA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime.…",
       "posted_date": "Fri, 11 Dec 2026 18:31:42 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11455,7 +11760,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: North America Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to…",
       "posted_date": "Fri, 11 Dec 2026 17:00:09 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11473,7 +11778,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to…",
       "posted_date": "Fri, 11 Dec 2026 16:40:08 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11491,7 +11796,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Europe - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and…",
       "posted_date": "Fri, 11 Dec 2026 18:34:12 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11509,7 +11814,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives…",
       "posted_date": "Fri, 11 Dec 2026 18:34:25 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11527,7 +11832,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Canada Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to…",
       "posted_date": "Fri, 11 Dec 2026 18:33:31 +0000",
       "first_seen": "2026-12-11T20:36:55.975536+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11545,7 +11850,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Thu, 10 Dec 2026 18:34:02 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11563,7 +11868,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.&nbsp; We envision a future where companies, teams and people reach their full potential.…",
       "posted_date": "Thu, 10 Dec 2026 18:33:53 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11581,7 +11886,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.&nbsp; We envision a future where companies, teams and people reach their full potential.…",
       "posted_date": "Thu, 10 Dec 2026 18:33:40 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11599,7 +11904,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity,…",
       "posted_date": "Thu, 10 Dec 2026 18:32:28 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11617,7 +11922,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives…",
       "posted_date": "Thu, 10 Dec 2026 18:32:02 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11635,7 +11940,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, US (Remote) About Mixpanel Mixpanel is the leading product intelligence and analytics platform, trusted by more than 29,000 companies to help understand how people use the products they build. By…",
       "posted_date": "Thu, 10 Dec 2026 18:31:40 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11653,7 +11958,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a…",
       "posted_date": "Thu, 10 Dec 2026 18:31:24 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11671,7 +11976,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Anywhere in Europe &nbsp; Who Are Massive Rocket? Massive Rocket is a rapidly scaling Braze and Snowflake agency on a mission to transform how digital marketing, product, and engineering teams connect. In…",
       "posted_date": "Thu, 10 Dec 2026 13:20:19 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11689,7 +11994,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Ahmedabad, IN Junior Boomi Developer Location: Remote (India) Development Center: Ahmedabad, Gujarat, India Headquarters: Dallas, USA Employment Type: Full-Time Department: Engineering / Development…",
       "posted_date": "Thu, 10 Dec 2026 09:20:19 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Junior"
       ]
@@ -11707,7 +12012,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Europe - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and…",
       "posted_date": "Thu, 10 Dec 2026 18:33:42 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11725,7 +12030,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Northeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. &nbsp; OKX is a leading crypto exchange, and the…",
       "posted_date": "Thu, 10 Dec 2026 18:31:24 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11743,7 +12048,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing…",
       "posted_date": "Thu, 10 Dec 2026 18:32:28 +0000",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -11761,7 +12066,7 @@ window.JOB_DATA = {
       "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired…",
       "posted_date": "2026-12-10T08:12:10-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -11779,7 +12084,7 @@ window.JOB_DATA = {
       "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired…",
       "posted_date": "2026-12-10T07:59:28-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11797,7 +12102,7 @@ window.JOB_DATA = {
       "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired…",
       "posted_date": "2026-12-10T07:58:34-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11815,7 +12120,7 @@ window.JOB_DATA = {
       "excerpt": "Every search represents someone seeking reliable information. They depend on search results being accurate, trustworthy, and relevant to their local context. But search engines only learn to return trustworthy…",
       "posted_date": "2026-12-10T05:20:52-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11833,7 +12138,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your independent…",
       "posted_date": "2026-12-10T04:47:08-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11851,7 +12156,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with the opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your…",
       "posted_date": "2026-12-10T04:46:00-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -11869,7 +12174,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your independent…",
       "posted_date": "2026-12-10T04:45:25-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11887,7 +12192,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with the opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your…",
       "posted_date": "2026-12-10T04:45:02-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11905,7 +12210,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with the opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your…",
       "posted_date": "2026-12-10T04:43:49-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11923,7 +12228,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your independent…",
       "posted_date": "2026-12-10T04:43:00-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11941,7 +12246,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with the opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your…",
       "posted_date": "2026-12-10T04:42:26-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11959,7 +12264,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with the opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your…",
       "posted_date": "2026-12-10T04:41:54-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11977,7 +12282,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your independent…",
       "posted_date": "2026-12-10T04:41:26-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -11995,7 +12300,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your independent…",
       "posted_date": "2026-12-10T04:40:46-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12013,7 +12318,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with the opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your…",
       "posted_date": "2026-12-10T04:40:19-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12031,7 +12336,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with the opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your…",
       "posted_date": "2026-12-10T04:39:00-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12049,7 +12354,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your independent…",
       "posted_date": "2026-12-10T04:38:33-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12067,7 +12372,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your independent…",
       "posted_date": "2026-12-10T04:38:12-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12085,7 +12390,7 @@ window.JOB_DATA = {
       "excerpt": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your independent…",
       "posted_date": "2026-12-10T04:37:25-05:00",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -12103,7 +12408,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-11T03:09:16.639049+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12121,7 +12426,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Dallas, Texas, United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=68671d2f-0e18-4907-ba05-6cfd596ea74a&amp;ccId=19000101_000003 Certerra is a growing…",
       "posted_date": "Thu, 10 Dec 2026 08:00:22 +0000",
       "first_seen": "2026-12-10T09:17:28.797359+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12139,7 +12444,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Singapore We are looking for a Director of APJ Field Operations to own regional strategy and execution for the APJ. You will lead regional planning for the APJ, run the operating cadence with sales and…",
       "posted_date": "Thu, 10 Dec 2026 02:20:21 +0000",
       "first_seen": "2026-12-10T09:17:28.797359+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12157,7 +12462,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Brazil Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over…",
       "posted_date": "Thu, 10 Dec 2026 01:40:17 +0000",
       "first_seen": "2026-12-10T09:17:28.797359+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -12175,7 +12480,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300…",
       "posted_date": "Wed, 09 Dec 2026 18:34:46 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12193,7 +12498,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating…",
       "posted_date": "Wed, 09 Dec 2026 18:32:26 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12211,7 +12516,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to…",
       "posted_date": "Wed, 09 Dec 2026 18:32:22 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12229,7 +12534,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp; Frequently cited statistics show that people who identify with historically…",
       "posted_date": "Wed, 09 Dec 2026 18:31:26 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12247,7 +12552,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp; Frequently cited statistics show that people who identify with historically marginalized…",
       "posted_date": "Wed, 09 Dec 2026 18:31:17 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12265,7 +12570,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people…",
       "posted_date": "Wed, 09 Dec 2026 06:03:33 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12283,7 +12588,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a…",
       "posted_date": "Wed, 09 Dec 2026 06:03:02 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12301,7 +12606,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking…",
       "posted_date": "Wed, 09 Dec 2026 06:01:33 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12319,7 +12624,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, US (Remote) About Mixpanel Mixpanel is the leading product intelligence and analytics platform, trusted by more than 29,000 companies to help understand how people use the products they build. By…",
       "posted_date": "Wed, 09 Dec 2026 06:01:33 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12337,7 +12642,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp; Frequently cited statistics show that people who identify with historically marginalized…",
       "posted_date": "Wed, 09 Dec 2026 06:01:20 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12355,7 +12660,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and…",
       "posted_date": "Wed, 09 Dec 2026 18:32:18 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12373,7 +12678,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Berlin, Germany; Limassol, Cyprus; Madrid, Spain; Munich, Germany; Paphos, Cyprus; Prague, Czech Republic; Remote, Germany; Warsaw, Poland; Yerevan, Armenia About JetBrains We create intelligent software…",
       "posted_date": "Wed, 09 Dec 2026 18:33:43 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12391,7 +12696,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity,…",
       "posted_date": "Wed, 09 Dec 2026 06:03:54 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12409,7 +12714,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster,…",
       "posted_date": "Wed, 09 Dec 2026 06:03:54 +0000",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -12427,7 +12732,7 @@ window.JOB_DATA = {
       "excerpt": "For thousands of years, maps have provided humans with the knowledge they need to make decisions. As a Maps Evaluator, you will have the opportunity to provide ground truth for your town, city or country. At Peroptyx ,…",
       "posted_date": "2026-12-09T13:15:52-05:00",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12445,7 +12750,7 @@ window.JOB_DATA = {
       "excerpt": "For thousands of years, maps have provided humans with the knowledge they need to make decisions. As a Maps Evaluator, you will have the opportunity to provide ground truth for your town, city or country. At Peroptyx ,…",
       "posted_date": "2026-12-09T13:13:19-05:00",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12463,7 +12768,7 @@ window.JOB_DATA = {
       "excerpt": "Polly English is an online English teaching company based in Singapore. We specialize in teaching English to students aged 3 to 18 across Asia, using interactive courseware inspired by Oxford Thinkers and delivered…",
       "posted_date": "2026-12-09T04:00:51-05:00",
       "first_seen": "2026-12-09T20:22:27.976906+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12481,7 +12786,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US-DC-Remote At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how…",
       "posted_date": "Tue, 08 Dec 2026 22:20:17 +0000",
       "first_seen": "2026-12-09T05:23:43.902004+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12499,7 +12804,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Canada - Remote Sonatype is the company helping enterprises build with confidence in the AI era. Trusted by thousands of enterprises and millions of developers, Sonatype gives organizations the…",
       "posted_date": "Tue, 08 Dec 2026 19:40:18 +0000",
       "first_seen": "2026-12-08T20:09:04.519232+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12517,7 +12822,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives…",
       "posted_date": "Tue, 08 Dec 2026 18:33:03 +0000",
       "first_seen": "2026-12-08T20:09:04.519232+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12535,7 +12840,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In Renaissance Florence, wealthy merchants faced a dilemma: where could they safely store their gold without it…",
       "posted_date": "Tue, 08 Dec 2026 18:32:16 +0000",
       "first_seen": "2026-12-08T20:09:04.519232+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12553,7 +12858,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Chicago, Illinois, United States About ECP&nbsp; ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities.…",
       "posted_date": "Tue, 08 Dec 2026 09:40:09 +0000",
       "first_seen": "2026-12-08T20:09:04.519232+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12571,7 +12876,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Netherlands (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer…",
       "posted_date": "Tue, 08 Dec 2026 18:31:28 +0000",
       "first_seen": "2026-12-08T20:09:04.519232+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12589,7 +12894,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Canada (Remote) Upgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access over $42 billion in…",
       "posted_date": "Tue, 08 Dec 2026 18:33:48 +0000",
       "first_seen": "2026-12-08T20:09:04.519232+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -12607,7 +12912,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Canada (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and…",
       "posted_date": "Tue, 08 Dec 2026 18:32:26 +0000",
       "first_seen": "2026-12-08T20:09:04.519232+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -12625,7 +12930,7 @@ window.JOB_DATA = {
       "excerpt": "For thousands of years, maps have provided humans with the knowledge they need to make decisions. As a Maps Evaluator, you will have the opportunity to provide ground truth for your town, city or country. At Peroptyx,…",
       "posted_date": "2026-12-08T13:28:45-05:00",
       "first_seen": "2026-12-08T20:09:04.519232+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12643,7 +12948,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-08T20:09:04.519232+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12661,7 +12966,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - US Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and…",
       "posted_date": "Tue, 08 Dec 2026 06:03:51 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12679,7 +12984,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Tue, 08 Dec 2026 06:03:23 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12697,7 +13002,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Tue, 08 Dec 2026 06:03:22 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12715,7 +13020,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote US Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to…",
       "posted_date": "Tue, 08 Dec 2026 06:02:57 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12733,7 +13038,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States When the Tarr Steps, a footbridge assembled of heavy stones in Exmoor National Park in England, washed away in a…",
       "posted_date": "Tue, 08 Dec 2026 06:02:57 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12751,7 +13056,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States During the Renaissance in Florence, affluent merchants sought a way to protect their gold while ensuring it remained…",
       "posted_date": "Tue, 08 Dec 2026 06:02:57 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12769,7 +13074,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Mexico, Remote As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align…",
       "posted_date": "Tue, 08 Dec 2026 06:01:18 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12787,7 +13092,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States URL: https://www.datavant.com Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we…",
       "posted_date": "Tue, 08 Dec 2026 01:40:15 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12805,7 +13110,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Antonio, Texas, United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b5c3b72a-0075-4173-a14d-5e44badc4c59 HR Systems &amp; Benefits Analyst…",
       "posted_date": "Tue, 08 Dec 2026 01:20:10 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12823,7 +13128,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=933e9bf8-7451-4e68-ab70-c2e8647fcda5 Cattle Drive Analyst Supporting the NAVAIR Digital Department Salary range:…",
       "posted_date": "Tue, 08 Dec 2026 00:40:08 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12841,7 +13146,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote We are seeking a Senior Backend Engineer to join the Places team. Places is a separate consumer product within Raya, and our server team builds and operates the systems behind it in TypeScript and…",
       "posted_date": "Mon, 07 Dec 2026 22:40:08 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -12859,7 +13164,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States Dispel builds network isolation and access infrastructure for critical industries, where a breach is an operational failure with real-world consequences. Our customers include critical…",
       "posted_date": "Mon, 07 Dec 2026 22:00:32 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12877,7 +13182,25 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States What You Will Do As a Staff or Principal Software Engineer at Seeq, you will improve the performance and reliability of our software platform, both through individual contributions and…",
       "posted_date": "Mon, 07 Dec 2026 21:40:26 +0000",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:asaas:Especialista de Governança e Qualidade de Informações Regulatórias",
+      "title": "Especialista de Governança e Qualidade de Informações Regulatórias",
+      "company": "Asaas",
+      "location": "Brazil",
+      "url": "https://himalayas.app/jobs/asaas",
+      "tags": "Regulatory-Reporting-Specialist Data-Governance-Specialist Data-Quality-Specialist Regulatory-Compliance-Specialist Mid-level Full Time",
+      "source": "Himalayas",
+      "salary": "",
+      "employment_type": "Full Time",
+      "excerpt": "Se você tem paixão por inovação e busca trabalhar em um ambiente ágil, colaborativo e desafiador, esta pode ser a sua oportunidade!",
+      "posted_date": "",
+      "first_seen": "2026-12-08T07:29:00.224544+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12895,25 +13218,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-08T07:29:00.224544+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst",
-      "title": "Tines: Senior GRC Analyst",
-      "company": "Tines",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: United States (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their…",
-      "posted_date": "Mon, 07 Dec 2026 18:33:32 +0000",
-      "first_seen": "2026-12-07T21:36:38.340537+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12931,7 +13236,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Ontario, Canada Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day,…",
       "posted_date": "Mon, 07 Dec 2026 18:33:11 +0000",
       "first_seen": "2026-12-07T21:36:38.340537+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12949,7 +13254,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on…",
       "posted_date": "Mon, 07 Dec 2026 18:32:12 +0000",
       "first_seen": "2026-12-07T21:36:38.340537+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12967,7 +13272,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a…",
       "posted_date": "Mon, 07 Dec 2026 18:31:03 +0000",
       "first_seen": "2026-12-07T21:36:38.340537+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -12985,7 +13290,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives…",
       "posted_date": "Mon, 07 Dec 2026 18:31:03 +0000",
       "first_seen": "2026-12-07T21:36:38.340537+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13003,7 +13308,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Northeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
       "posted_date": "Mon, 07 Dec 2026 18:34:31 +0000",
       "first_seen": "2026-12-07T21:36:38.340537+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13021,7 +13326,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote Roles - APAC Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of…",
       "posted_date": "Mon, 07 Dec 2026 18:34:26 +0000",
       "first_seen": "2026-12-07T21:36:38.340537+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13039,7 +13344,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-07T21:36:38.340537+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13057,7 +13362,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Mercury is building a complete finance stack for startups. We work hard to create the easiest and safest banking*…",
       "posted_date": "Mon, 07 Dec 2026 06:04:26 +0000",
       "first_seen": "2026-12-07T07:25:22.908107+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13075,7 +13380,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Mon, 07 Dec 2026 06:03:41 +0000",
       "first_seen": "2026-12-07T07:25:22.908107+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Frontend"
       ]
@@ -13093,7 +13398,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-06T23:08:03.937480+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13111,7 +13416,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States About the Role Intermedia is looking for a Forward Deployed Engineer (FDE) to join our AI FDE team and help accelerate the adoption and business impact of AI across the organization. In this…",
       "posted_date": "Sun, 06 Dec 2026 13:40:04 +0000",
       "first_seen": "2026-12-06T16:14:23.568205+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13129,7 +13434,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Texas - Remote You were going to look at it for five minutes. Now you have a test environment, a packet capture, and an unreasonable amount of interest in why it works on one laptop but not the…",
       "posted_date": "Sun, 06 Dec 2026 12:40:07 +0000",
       "first_seen": "2026-12-06T16:14:23.568205+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13147,7 +13452,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies from the world’s largest…",
       "posted_date": "Sun, 06 Dec 2026 06:02:48 +0000",
       "first_seen": "2026-12-06T06:52:52.083277+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13165,7 +13470,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Maryland, USA; Remote - New Jersey, USA; Remote - North Carolina, USA; Remote - Pennsylvania, USA; Remote - South Carolina, USA; Remote - Virginia, USA; Remote - West Virginia, USA Zscaler…",
       "posted_date": "Sun, 06 Dec 2026 06:02:36 +0000",
       "first_seen": "2026-12-06T06:52:52.083277+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13183,7 +13488,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Sun, 06 Dec 2026 06:01:51 +0000",
       "first_seen": "2026-12-06T06:52:52.083277+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13201,7 +13506,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, Canada; Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce…",
       "posted_date": "Sat, 05 Dec 2026 18:33:21 +0000",
       "first_seen": "2026-12-05T23:00:11.514156+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13219,25 +13524,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a…",
       "posted_date": "Sat, 05 Dec 2026 18:33:21 +0000",
       "first_seen": "2026-12-05T23:00:11.514156+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads",
-      "title": "Reddit: Senior Data Scientist, Ads",
-      "company": "Reddit",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
-      "posted_date": "Sat, 05 Dec 2026 18:32:32 +0000",
-      "first_seen": "2026-12-05T23:00:11.514156+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13255,7 +13542,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - India Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp;…",
       "posted_date": "Sat, 05 Dec 2026 18:32:15 +0000",
       "first_seen": "2026-12-05T23:00:11.514156+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13273,7 +13560,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Mexico, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD)&nbsp; About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the…",
       "posted_date": "Sat, 05 Dec 2026 18:31:39 +0000",
       "first_seen": "2026-12-05T23:00:11.514156+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13291,7 +13578,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Chile, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD)&nbsp; About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the…",
       "posted_date": "Sat, 05 Dec 2026 18:31:32 +0000",
       "first_seen": "2026-12-05T23:00:11.514156+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13309,7 +13596,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: New York, NY, United States Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation.…",
       "posted_date": "Sat, 05 Dec 2026 14:00:05 +0000",
       "first_seen": "2026-12-05T16:56:14.533310+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -13327,7 +13614,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Sacramento, CA, United States Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean…",
       "posted_date": "Sat, 05 Dec 2026 13:40:07 +0000",
       "first_seen": "2026-12-05T16:56:14.533310+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13345,7 +13632,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States URL: http://www.zbeta.com Description WHO WE ARE ZBeta is a world-class physical security design, consulting, and managed services firm that partners with some of the most dynamic,…",
       "posted_date": "Sat, 05 Dec 2026 08:40:15 +0000",
       "first_seen": "2026-12-05T16:56:14.533310+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13363,7 +13650,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost…",
       "posted_date": "Sat, 05 Dec 2026 06:04:21 +0000",
       "first_seen": "2026-12-05T07:02:50.334266+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13381,7 +13668,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the…",
       "posted_date": "Sat, 05 Dec 2026 06:04:21 +0000",
       "first_seen": "2026-12-05T07:02:50.334266+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13399,7 +13686,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Canada - Remote (ON, AB, BC, or NS Only) We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they…",
       "posted_date": "Sat, 05 Dec 2026 06:02:56 +0000",
       "first_seen": "2026-12-05T07:02:50.334266+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13417,7 +13704,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Palo Alto, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a…",
       "posted_date": "Sat, 05 Dec 2026 06:02:34 +0000",
       "first_seen": "2026-12-05T07:02:50.334266+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13435,7 +13722,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - US Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things…",
       "posted_date": "Sat, 05 Dec 2026 06:01:22 +0000",
       "first_seen": "2026-12-05T07:02:50.334266+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13453,7 +13740,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote Canada BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility,…",
       "posted_date": "Fri, 04 Dec 2026 18:32:57 +0000",
       "first_seen": "2026-12-04T23:42:37.153895+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13471,7 +13758,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Hybrid @ Bellevue or Remote @ Florida About the role OfferUp is building with AI at every layer: engineers ship with AI coding agents, AI writes and reviews code, and AI powers features our buyers and…",
       "posted_date": "Fri, 04 Dec 2026 18:32:43 +0000",
       "first_seen": "2026-12-04T23:42:37.153895+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13489,7 +13776,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, United States As a Consultant you will place the customer at the center of everything we do, making their journey simple, valuable, and delightful. This is an individual contributor role that is…",
       "posted_date": "Fri, 04 Dec 2026 18:32:20 +0000",
       "first_seen": "2026-12-04T23:42:37.153895+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13507,7 +13794,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, US, Washington DC Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a…",
       "posted_date": "Fri, 04 Dec 2026 18:32:06 +0000",
       "first_seen": "2026-12-04T23:42:37.153895+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13525,7 +13812,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Fri, 04 Dec 2026 18:31:55 +0000",
       "first_seen": "2026-12-04T23:42:37.153895+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Frontend"
       ]
@@ -13543,7 +13830,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Brazil; Sao Paulo, Brazil CSQ128R152 About the Team The Forward Deployed Engineering (FDE) team is a highly specialized, customer-facing software engineering team at Databricks. We work with…",
       "posted_date": "Fri, 04 Dec 2026 18:31:32 +0000",
       "first_seen": "2026-12-04T23:42:37.153895+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13561,7 +13848,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and…",
       "posted_date": "Fri, 04 Dec 2026 18:34:01 +0000",
       "first_seen": "2026-12-04T23:42:37.153895+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13579,7 +13866,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and…",
       "posted_date": "Fri, 04 Dec 2026 18:33:30 +0000",
       "first_seen": "2026-12-04T23:42:37.153895+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -13597,7 +13884,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and…",
       "posted_date": "Fri, 04 Dec 2026 18:33:26 +0000",
       "first_seen": "2026-12-04T23:42:37.153895+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -13615,7 +13902,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since…",
       "posted_date": "Fri, 04 Dec 2026 12:49:47 +0000",
       "first_seen": "2026-12-04T16:46:08.601190+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13633,7 +13920,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States Data Platform Engineer Remote | United States About Climavision At Climavision, we’re rebuilding climate technology from the ground up and changing the way we see weather. We merge the power…",
       "posted_date": "Fri, 04 Dec 2026 16:20:08 +0000",
       "first_seen": "2026-12-04T16:46:08.601190+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13651,7 +13938,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Germany Why Design at Langfuse Your work will shape how engineers build with AI. Langfuse is often the primary interface engineers use to debug, evaluate, and improve their LLM applications. The designs…",
       "posted_date": "Fri, 04 Dec 2026 10:20:23 +0000",
       "first_seen": "2026-12-04T16:46:08.601190+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13669,7 +13956,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: New York About the team The Connectors team is the bridge between ClickHouse and the broader data ecosystem. We build and maintain the integrations that make ClickHouse accessible to millions of…",
       "posted_date": "Fri, 04 Dec 2026 10:00:05 +0000",
       "first_seen": "2026-12-04T16:46:08.601190+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13687,7 +13974,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place…",
       "posted_date": "Fri, 04 Dec 2026 09:40:04 +0000",
       "first_seen": "2026-12-04T16:46:08.601190+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13705,7 +13992,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Cincinnati, Ohio, United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b6ae5f81-e403-49c5-8081-34d3dad5e298 Reflect Health is the evolution of S&amp;S Health,…",
       "posted_date": "Fri, 04 Dec 2026 09:00:08 +0000",
       "first_seen": "2026-12-04T16:46:08.601190+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13723,7 +14010,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Chantilly, Virginia, United States URL: https://www.MANTECH.com Description &amp; Requirements Unlock the secrets of intelligence with MANTECH! Join a dynamic team at the forefront of national security,…",
       "posted_date": "Fri, 04 Dec 2026 08:40:06 +0000",
       "first_seen": "2026-12-04T16:46:08.601190+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13741,7 +14028,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=933e9bf8-7451-4e68-ab70-c2e8647fcda5 Enterprise Tier 2 Service Operations &amp; Data Analyst –&nbsp; Multiple…",
       "posted_date": "Fri, 04 Dec 2026 08:20:08 +0000",
       "first_seen": "2026-12-04T16:46:08.601190+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13759,7 +14046,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost…",
       "posted_date": "Fri, 04 Dec 2026 06:02:53 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13777,7 +14064,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single…",
       "posted_date": "Fri, 04 Dec 2026 06:02:31 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13795,7 +14082,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1989, Tim Berners-Lee wrote a proposal for CERN. CERN lost knowledge when people left because its information was…",
       "posted_date": "Fri, 04 Dec 2026 06:02:22 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13813,7 +14100,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1954, Eero Saarinen designed a bank with glass walls, no offices, and a completely open floor plan in Columbus,…",
       "posted_date": "Fri, 04 Dec 2026 06:02:07 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13831,7 +14118,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our…",
       "posted_date": "Thu, 03 Dec 2026 18:32:18 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13849,7 +14136,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Imagine being a pioneer, venturing through the uncharted territories of the cloud. You're not just navigating; you're…",
       "posted_date": "Thu, 03 Dec 2026 18:32:18 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13867,7 +14154,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating…",
       "posted_date": "Thu, 03 Dec 2026 18:32:06 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -13885,7 +14172,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and…",
       "posted_date": "Thu, 03 Dec 2026 18:31:18 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13903,7 +14190,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Japan Location: Osaka, Japan Req ID: FEQ427R278 Reporting to: Manager, Field Engineering Language requirements: Fluent level Japanese required; low business-level English preferred The Role As a…",
       "posted_date": "Thu, 03 Dec 2026 18:30:51 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13921,7 +14208,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote Kit is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors, podcasters,…",
       "posted_date": "Thu, 03 Dec 2026 16:20:33 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13939,7 +14226,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to…",
       "posted_date": "Thu, 03 Dec 2026 15:20:05 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13957,7 +14244,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations…",
       "posted_date": "Thu, 03 Dec 2026 15:00:44 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13975,7 +14262,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud…",
       "posted_date": "Thu, 03 Dec 2026 14:00:27 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -13993,7 +14280,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States (Remote) Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since…",
       "posted_date": "Thu, 03 Dec 2026 13:40:44 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14011,7 +14298,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250…",
       "posted_date": "Thu, 03 Dec 2026 13:00:26 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14029,7 +14316,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: AR-Argentina-Remote At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to…",
       "posted_date": "Thu, 03 Dec 2026 12:40:25 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14047,7 +14334,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Fri, 04 Dec 2026 06:01:32 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14065,7 +14352,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Thu, 03 Dec 2026 18:33:22 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -14083,7 +14370,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Thu, 03 Dec 2026 18:33:07 +0000",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Android"
       ]
@@ -14101,7 +14388,7 @@ window.JOB_DATA = {
       "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired…",
       "posted_date": "2026-12-03T07:15:02-05:00",
       "first_seen": "2026-12-04T07:39:57.618461+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14119,7 +14406,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Frisco, TX Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design,…",
       "posted_date": "Thu, 03 Dec 2026 10:20:08 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14137,25 +14424,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&amp;ccId=9200659465994_2 Overview The VP of Engineering is the first…",
       "posted_date": "Thu, 03 Dec 2026 09:00:11 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret",
-      "title": "HYERTEK INC: Engineering Lead – Cloud & Software (Active Secret)",
-      "company": "HYERTEK INC",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: United States URL: https://www.hyertek.com Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization…",
-      "posted_date": "Thu, 03 Dec 2026 08:40:08 +0000",
-      "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14173,7 +14442,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Thu, 03 Dec 2026 06:03:55 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -14191,7 +14460,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Chicago, US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe…",
       "posted_date": "Thu, 03 Dec 2026 06:03:06 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14209,7 +14478,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Argentina, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD)&nbsp; About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the…",
       "posted_date": "Thu, 03 Dec 2026 06:02:48 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14227,7 +14496,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA or Remote (U.S.) Location : This role is remote in the United States, Canada, or some countries in South America. Visa sponsorship is not available for this role.&nbsp; At Doximity, we’re…",
       "posted_date": "Thu, 03 Dec 2026 06:02:28 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14245,7 +14514,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Payday is the one day every employee notices whether a system works. When it goes right, nobody thinks about it. When…",
       "posted_date": "Thu, 03 Dec 2026 06:01:24 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14263,7 +14532,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise…",
       "posted_date": "Wed, 02 Dec 2026 20:00:31 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14281,7 +14550,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise…",
       "posted_date": "Wed, 02 Dec 2026 19:40:48 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14299,7 +14568,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United Kingdom Revinate is the hotel data activation platform for hotels, groups, resorts, and enterprise brands. Every hotel has that guest: years of stays, the same room, never skips the spa. But their…",
       "posted_date": "Wed, 02 Dec 2026 19:00:23 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14317,7 +14586,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States Mobile Performance (App-Install) Full-time Remote VDO.AI is expanding its mobile performance advertising division to help mobile app marketers acquire, engage, and retain high-value users at…",
       "posted_date": "Wed, 02 Dec 2026 18:40:24 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14335,7 +14604,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Our forebears found wisdom in the rhythm of tides and the migration patterns of birds, reading nature's encyclopedia…",
       "posted_date": "Wed, 02 Dec 2026 18:33:15 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14353,7 +14622,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States A business should feel like it’s having one conversation with Mercury, even when that conversation moves from a…",
       "posted_date": "Wed, 02 Dec 2026 18:33:15 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14371,7 +14640,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each…",
       "posted_date": "Wed, 02 Dec 2026 18:32:55 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14389,7 +14658,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity,…",
       "posted_date": "Wed, 02 Dec 2026 18:32:55 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14407,7 +14676,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design,…",
       "posted_date": "Wed, 02 Dec 2026 18:20:21 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Frontend"
       ]
@@ -14425,7 +14694,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Atlanta, GA Revinate is the hotel data activation platform for hotels, groups, resorts, and enterprise brands. Every hotel has that guest: years of stays, the same room, never skips the spa. But their…",
       "posted_date": "Wed, 02 Dec 2026 18:00:34 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14443,7 +14712,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States URL: https://accorafederal.com Description Senior DevSecOps Engineer At Accora, we foster and embrace a distinct set of values that we live by and instill in all aspects of our organization:…",
       "posted_date": "Wed, 02 Dec 2026 13:43:44 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14461,7 +14730,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Bengaluru, IN Project Manager - Software Development (Fintech) About Us Zact is a Fintech innovator dedicated to a singular idea : Organizations need simpler expense and payment management systems that…",
       "posted_date": "Wed, 02 Dec 2026 09:40:40 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14479,7 +14748,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Saratoga, CA Zact is a leading fintech innovator specializing in cutting-edge payments apps. We are currently expanding our team and looking to hire a Cloud DevOps &amp; SRE Engineer to drive our…",
       "posted_date": "Wed, 02 Dec 2026 09:00:51 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14497,7 +14766,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: India Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we…",
       "posted_date": "Wed, 02 Dec 2026 08:40:40 +0000",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14515,7 +14784,7 @@ window.JOB_DATA = {
       "excerpt": "About the Role: Click Here to Apply: Personalized Internet Assessor - Spanish (ES) Every search represents someone seeking reliable information. They depend on search results being accurate, trustworthy, and relevant to…",
       "posted_date": "2026-12-10T05:25:59-05:00",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14533,7 +14802,7 @@ window.JOB_DATA = {
       "excerpt": "About the Role: Click Here to Apply: Personalized Internet Assessor - German (DE) Every search represents someone seeking reliable information. They depend on search results being accurate, trustworthy, and relevant to…",
       "posted_date": "2026-12-02T04:29:27-05:00",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14551,7 +14820,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14569,7 +14838,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-12-03T11:07:23.305657+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14587,7 +14856,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Antonio, TX We are currently looking for a Senior Backend Engineer for a 100% remote position on a large federal government healthcare technology project. This role will support the design,…",
       "posted_date": "Wed, 02 Dec 2026 08:20:34 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -14605,7 +14874,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Malaysia Engagement Specialist (SEA) – Compliance &amp; Software Anti-Piracy Initiatives Location: Remote – Must be based in Southeast Asia (SEA) Trial Period: 3 months Compensation: * Fixed Monthly…",
       "posted_date": "Wed, 02 Dec 2026 08:01:24 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14623,7 +14892,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300…",
       "posted_date": "Wed, 02 Dec 2026 06:04:05 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14641,7 +14910,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - US Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and…",
       "posted_date": "Wed, 02 Dec 2026 06:02:00 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14659,7 +14928,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote US; San Francisco, California, United States At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no…",
       "posted_date": "Wed, 02 Dec 2026 06:01:37 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -14677,7 +14946,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives…",
       "posted_date": "Wed, 02 Dec 2026 06:01:14 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14695,7 +14964,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Pune, IN About The Opportunity This position supports both traditional Citrix-based VDI environments and the organization's transition toward cloud-based VDI and Desktop-as-a-Service (DaaS) platforms,…",
       "posted_date": "Wed, 02 Dec 2026 05:01:11 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14713,7 +14982,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: URL: http://www.thethinkacademy.com Job Title: &nbsp;PreK / K Math Teacher Job type:&nbsp; Full-Time - 40 hours/week (W-2) Location:&nbsp; Remote Intended Start Date:&nbsp; Training and Lesson Preparation…",
       "posted_date": "Wed, 02 Dec 2026 00:40:31 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14731,7 +15000,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: US-CA-Remote At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how…",
       "posted_date": "Tue, 01 Dec 2026 23:40:29 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14749,7 +15018,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Ontario At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn…",
       "posted_date": "Tue, 01 Dec 2026 22:40:26 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14767,7 +15036,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: New Jersey - Princeton Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS…",
       "posted_date": "Tue, 01 Dec 2026 22:20:26 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Frontend"
       ]
@@ -14785,7 +15054,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design,…",
       "posted_date": "Tue, 01 Dec 2026 18:40:35 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -14803,7 +15072,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Tue, 01 Dec 2026 18:33:26 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14821,7 +15090,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - California; San Francisco, California The Role As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and…",
       "posted_date": "Tue, 01 Dec 2026 18:33:09 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14839,7 +15108,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Connecticut; Remote - Massachusetts; Remote - New York; Remote - Pennsylvania As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving…",
       "posted_date": "Tue, 01 Dec 2026 18:32:54 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14857,7 +15126,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States - Central (Remote); United States - East (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all…",
       "posted_date": "Tue, 01 Dec 2026 18:32:48 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14875,7 +15144,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives…",
       "posted_date": "Tue, 01 Dec 2026 18:31:53 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14893,7 +15162,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In the 1840s, Charles Babbage and Ada Lovelace worked on an early version of the computer known as the “Analytics…",
       "posted_date": "Tue, 01 Dec 2026 18:31:33 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14911,7 +15180,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all…",
       "posted_date": "Tue, 01 Dec 2026 18:31:09 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14929,7 +15198,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&amp;D organization operates with high autonomy, fast delivery…",
       "posted_date": "Wed, 02 Dec 2026 06:03:51 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14947,7 +15216,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By…",
       "posted_date": "Wed, 02 Dec 2026 06:02:44 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14965,7 +15234,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: South Korea - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries…",
       "posted_date": "Wed, 02 Dec 2026 06:02:09 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -14983,7 +15252,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: South Africa (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer…",
       "posted_date": "Tue, 01 Dec 2026 18:32:26 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15001,7 +15270,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: New York, New York, United States; San Francisco, CA; Remote, US; Seattle, Washington, United States Maven Clinic is the world's largest virtual clinic for women and families on a mission to make…",
       "posted_date": "Tue, 01 Dec 2026 18:33:49 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15019,7 +15288,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and…",
       "posted_date": "Tue, 01 Dec 2026 18:32:52 +0000",
       "first_seen": "2026-12-02T08:36:41.895140+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -15037,7 +15306,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - California; San Francisco, California Solutions Architect (L5) FEQ128R74 The Role As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture…",
       "posted_date": "Tue, 01 Dec 2026 06:03:26 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15055,7 +15324,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Connecticut; Delaware; Florida; Maryland; New Jersey; Northeast - United States; Remote - Georgia; Remote - New York; Remote - North Carolina; Remote - Pennsylvania; Remote - Virginia; Remote - Washington…",
       "posted_date": "Tue, 01 Dec 2026 06:03:21 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15073,7 +15342,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, US, Ohio Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living…",
       "posted_date": "Tue, 01 Dec 2026 06:03:09 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15091,7 +15360,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States About a week before Hurricane Sandy made landfall, the two leading forecast models flatly disagreed: the American one…",
       "posted_date": "Tue, 01 Dec 2026 06:02:20 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15109,7 +15378,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States, Remote About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless,…",
       "posted_date": "Tue, 01 Dec 2026 06:02:20 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15127,7 +15396,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - UK Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives…",
       "posted_date": "Tue, 01 Dec 2026 06:02:12 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15145,7 +15414,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company…",
       "posted_date": "Tue, 01 Dec 2026 06:02:12 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15163,7 +15432,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we…",
       "posted_date": "Tue, 01 Dec 2026 06:01:22 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15181,7 +15450,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Abu Dhabi, UAE; APAC - Remote; Kuala Lumpur, Malaysia About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million…",
       "posted_date": "Tue, 01 Dec 2026 06:03:05 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15199,7 +15468,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Southeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. &nbsp; OKX is a leading crypto exchange, and the…",
       "posted_date": "Tue, 01 Dec 2026 06:01:53 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15217,7 +15486,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Canada At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&amp;D organization operates with high autonomy, fast delivery…",
       "posted_date": "Tue, 01 Dec 2026 06:01:15 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15235,7 +15504,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company…",
       "posted_date": "Tue, 01 Dec 2026 06:02:12 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Backend"
       ]
@@ -15253,79 +15522,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit…",
       "posted_date": "Tue, 01 Dec 2026 06:02:12 +0000",
       "first_seen": "2026-12-01T10:31:59.020595+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content",
-      "title": "LiveKit: Staff Developer Advocate – Content",
-      "company": "LiveKit",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: United States (Remote) About LiveKit LiveKit makes the infrastructure developers use to build voice AI agents. Our platform covers building, testing, deploying, scaling, and monitoring agents in…",
-      "posted_date": "Mon, 30 Nov 2026 20:40:42 +0000",
-      "first_seen": "2026-11-30T21:01:38.499703+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint",
-      "title": "BeyondTrust: Staff Software Development Engineer - Windows Endpoint",
-      "company": "BeyondTrust",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Remote Canada | Remote United States Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people…",
-      "posted_date": "Mon, 30 Nov 2026 18:34:12 +0000",
-      "first_seen": "2026-11-30T21:01:38.499703+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada",
-      "title": "Clover Health: Senior Software Developer - Canada",
-      "company": "Clover Health",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Remote - Canada This posting is for an existing vacancy. At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By…",
-      "posted_date": "Mon, 30 Nov 2026 18:34:01 +0000",
-      "first_seen": "2026-11-30T21:01:38.499703+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada",
-      "title": "Clover Health: Senior Software Developer, Agentic AI - Canada",
-      "company": "Clover Health",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all…",
-      "posted_date": "Mon, 30 Nov 2026 18:33:54 +0000",
-      "first_seen": "2026-11-30T21:01:38.499703+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15343,7 +15540,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company…",
       "posted_date": "Mon, 30 Nov 2026 18:33:31 +0000",
       "first_seen": "2026-11-30T21:01:38.499703+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15361,7 +15558,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Atlanta; United States (Remote) Upgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access over $42…",
       "posted_date": "Mon, 30 Nov 2026 18:31:37 +0000",
       "first_seen": "2026-11-30T21:01:38.499703+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15379,7 +15576,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives…",
       "posted_date": "Mon, 30 Nov 2026 18:30:59 +0000",
       "first_seen": "2026-11-30T21:01:38.499703+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15397,7 +15594,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, Remote, Canada Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work…",
       "posted_date": "Mon, 30 Nov 2026 18:20:40 +0000",
       "first_seen": "2026-11-30T21:01:38.499703+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15415,135 +15612,99 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, OR, United States Company Description At EVERSANA, we are proud to be a Great Place to Work across the globe. We’re fueled by our vision to create a healthier world. How? Our global team of more…",
       "posted_date": "Mon, 30 Nov 2026 18:01:27 +0000",
       "first_seen": "2026-11-30T21:01:38.499703+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
     },
     {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer",
-      "title": "Bybit: Principal Security Operation Engineer",
-      "company": "Bybit",
+      "id": "wwr:https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content",
+      "title": "LiveKit: Staff Developer Advocate – Content",
+      "company": "LiveKit",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "tags": "",
       "source": "WeWorkRemotely",
       "salary": "",
       "employment_type": "",
-      "excerpt": "Headquarters: APAC - Remote; Kuala Lumpur, Malaysia About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more…",
-      "posted_date": "Mon, 30 Nov 2026 06:02:17 +0000",
-      "first_seen": "2026-11-30T07:30:30.498258+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "excerpt": "Headquarters: United States (Remote) About LiveKit LiveKit makes the infrastructure developers use to build voice AI agents. Our platform covers building, testing, deploying, scaling, and monitoring agents in…",
+      "posted_date": "Mon, 30 Nov 2026 20:40:42 +0000",
+      "first_seen": "2026-11-30T21:01:38.499703+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
     },
     {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/bybit-payment-bd-lead",
-      "title": "Bybit: Payment BD Lead",
-      "company": "Bybit",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/bybit-payment-bd-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: APAC - Remote; LATAM - Remote; Middle East - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users…",
-      "posted_date": "Mon, 30 Nov 2026 06:02:17 +0000",
-      "first_seen": "2026-11-30T07:30:30.498258+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/galileo-manager-licensing-and-credentialing",
-      "title": "Galileo: Manager, Licensing and Credentialing",
-      "company": "Galileo",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/galileo-manager-licensing-and-credentialing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Remote, United States About Us Galileo is a team-based medical practice working to improve the quality and affordability of health care for all. Operating across 50 states, Galileo offers high-touch,…",
-      "posted_date": "Mon, 30 Nov 2026 06:02:17 +0000",
-      "first_seen": "2026-11-30T07:30:30.498258+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering",
-      "title": "Maven Clinic: Senior Software Engineer, Backend Engineering",
-      "company": "Maven Clinic",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company…",
-      "posted_date": "Mon, 30 Nov 2026 06:02:17 +0000",
-      "first_seen": "2026-11-30T07:30:30.498258+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/coinbase-inbound-specialist-ii-premium-wealth",
-      "title": "Coinbase: Inbound Specialist II, Premium & Wealth",
-      "company": "Coinbase",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-inbound-specialist-ii-premium-wealth?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Remote - Singapore Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities,…",
-      "posted_date": "Mon, 30 Nov 2026 06:01:32 +0000",
-      "first_seen": "2026-11-30T07:30:30.498258+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/beyondtrust-staff-site-reliability-engineer",
-      "title": "BeyondTrust: Staff Site Reliability Engineer",
+      "id": "wwr:https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint",
+      "title": "BeyondTrust: Staff Software Development Engineer - Windows Endpoint",
       "company": "BeyondTrust",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "tags": "",
       "source": "WeWorkRemotely",
       "salary": "",
       "employment_type": "",
-      "excerpt": "Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our…",
-      "posted_date": "Mon, 30 Nov 2026 06:01:32 +0000",
-      "first_seen": "2026-11-30T07:30:30.498258+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "excerpt": "Headquarters: Remote Canada | Remote United States Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people…",
+      "posted_date": "Mon, 30 Nov 2026 18:34:12 +0000",
+      "first_seen": "2026-11-30T21:01:38.499703+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
     },
     {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans",
-      "title": "Upstart: Senior Backend Software Engineer, Personal Loans",
-      "company": "Upstart",
+      "id": "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada",
+      "title": "Clover Health: Senior Software Developer - Canada",
+      "company": "Clover Health",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "tags": "",
       "source": "WeWorkRemotely",
       "salary": "",
       "employment_type": "",
-      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity,…",
-      "posted_date": "Mon, 30 Nov 2026 06:00:56 +0000",
-      "first_seen": "2026-11-30T07:30:30.498258+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "excerpt": "Headquarters: Remote - Canada This posting is for an existing vacancy. At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By…",
+      "posted_date": "Mon, 30 Nov 2026 18:34:01 +0000",
+      "first_seen": "2026-11-30T21:01:38.499703+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
-        "Backend"
+        "Other"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada",
+      "title": "Clover Health: Senior Software Developer, Agentic AI - Canada",
+      "company": "Clover Health",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "tags": "",
+      "source": "WeWorkRemotely",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all…",
+      "posted_date": "Mon, 30 Nov 2026 18:33:54 +0000",
+      "first_seen": "2026-11-30T21:01:38.499703+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "himalayas:simplyright-gmbh:Debt Collection Agent – Forderungsmanagement (m/w/d) | 100 % Remote | 1.200,00 €",
+      "title": "Debt Collection Agent – Forderungsmanagement (m/w/d) | 100 % Remote | 1.200,00 €",
+      "company": "Simplyright GmbH",
+      "location": "Turkey",
+      "url": "https://himalayas.app/jobs/simplyright-gmbh",
+      "tags": "Debt-Collection-Agent Credit-Collections-Specialist Accounts-Receivable-Specialist Collections-Specialist Mid-level Contractor",
+      "source": "Himalayas",
+      "salary": "EUR 1k – EUR 1k",
+      "employment_type": "Contractor",
+      "excerpt": "Wichtig: Diese Position richtet sich ausschließlich an Bewerber:innen mit Wohnsitz in der Türkei.",
+      "posted_date": "",
+      "first_seen": "2026-11-30T21:01:38.499703+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
       ]
     },
     {
@@ -15559,7 +15720,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - Virginia; Remote - Washington D.C.; United States RDQ427R604 While candidates in the listed location(s) are encouraged for this role, candidates in other (US) locations will be considered. As a…",
       "posted_date": "Mon, 30 Nov 2026 06:03:01 +0000",
       "first_seen": "2026-11-30T07:30:30.498258+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15577,7 +15738,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more…",
       "posted_date": "Mon, 30 Nov 2026 06:02:47 +0000",
       "first_seen": "2026-11-30T07:30:30.498258+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15595,9 +15756,135 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States About a week before Hurricane Sandy made landfall, the two leading forecast models flatly disagreed: the American one…",
       "posted_date": "Mon, 30 Nov 2026 06:02:17 +0000",
       "first_seen": "2026-11-30T07:30:30.498258+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer",
+      "title": "Bybit: Principal Security Operation Engineer",
+      "company": "Bybit",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "tags": "",
+      "source": "WeWorkRemotely",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "Headquarters: APAC - Remote; Kuala Lumpur, Malaysia About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more…",
+      "posted_date": "Mon, 30 Nov 2026 06:02:17 +0000",
+      "first_seen": "2026-11-30T07:30:30.498258+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/bybit-payment-bd-lead",
+      "title": "Bybit: Payment BD Lead",
+      "company": "Bybit",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/bybit-payment-bd-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "tags": "",
+      "source": "WeWorkRemotely",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "Headquarters: APAC - Remote; LATAM - Remote; Middle East - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users…",
+      "posted_date": "Mon, 30 Nov 2026 06:02:17 +0000",
+      "first_seen": "2026-11-30T07:30:30.498258+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/galileo-manager-licensing-and-credentialing",
+      "title": "Galileo: Manager, Licensing and Credentialing",
+      "company": "Galileo",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/galileo-manager-licensing-and-credentialing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "tags": "",
+      "source": "WeWorkRemotely",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "Headquarters: Remote, United States About Us Galileo is a team-based medical practice working to improve the quality and affordability of health care for all. Operating across 50 states, Galileo offers high-touch,…",
+      "posted_date": "Mon, 30 Nov 2026 06:02:17 +0000",
+      "first_seen": "2026-11-30T07:30:30.498258+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering",
+      "title": "Maven Clinic: Senior Software Engineer, Backend Engineering",
+      "company": "Maven Clinic",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "tags": "",
+      "source": "WeWorkRemotely",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company…",
+      "posted_date": "Mon, 30 Nov 2026 06:02:17 +0000",
+      "first_seen": "2026-11-30T07:30:30.498258+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/coinbase-inbound-specialist-ii-premium-wealth",
+      "title": "Coinbase: Inbound Specialist II, Premium & Wealth",
+      "company": "Coinbase",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-inbound-specialist-ii-premium-wealth?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "tags": "",
+      "source": "WeWorkRemotely",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "Headquarters: Remote - Singapore Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities,…",
+      "posted_date": "Mon, 30 Nov 2026 06:01:32 +0000",
+      "first_seen": "2026-11-30T07:30:30.498258+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/beyondtrust-staff-site-reliability-engineer",
+      "title": "BeyondTrust: Staff Site Reliability Engineer",
+      "company": "BeyondTrust",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "tags": "",
+      "source": "WeWorkRemotely",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our…",
+      "posted_date": "Mon, 30 Nov 2026 06:01:32 +0000",
+      "first_seen": "2026-11-30T07:30:30.498258+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans",
+      "title": "Upstart: Senior Backend Software Engineer, Personal Loans",
+      "company": "Upstart",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "tags": "",
+      "source": "WeWorkRemotely",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity,…",
+      "posted_date": "Mon, 30 Nov 2026 06:00:56 +0000",
+      "first_seen": "2026-11-30T07:30:30.498258+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend"
       ]
     },
     {
@@ -15613,7 +15900,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and…",
       "posted_date": "Sun, 29 Nov 2026 18:32:54 +0000",
       "first_seen": "2026-11-29T23:52:24.131828+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15631,7 +15918,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote Roles - EMEA Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. &nbsp; OKX is a leading crypto exchange, and the…",
       "posted_date": "Sun, 29 Nov 2026 18:31:55 +0000",
       "first_seen": "2026-11-29T23:52:24.131828+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15649,7 +15936,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Argentina (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of…",
       "posted_date": "Sun, 29 Nov 2026 18:31:47 +0000",
       "first_seen": "2026-11-29T23:52:24.131828+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15667,7 +15954,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote Canada | Remote Unites States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our…",
       "posted_date": "Sun, 29 Nov 2026 18:31:47 +0000",
       "first_seen": "2026-11-29T23:52:24.131828+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15685,7 +15972,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to…",
       "posted_date": "Sun, 29 Nov 2026 18:31:25 +0000",
       "first_seen": "2026-11-29T23:52:24.131828+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15703,7 +15990,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity,…",
       "posted_date": "Sun, 29 Nov 2026 18:30:56 +0000",
       "first_seen": "2026-11-29T23:52:24.131828+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15721,7 +16008,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our…",
       "posted_date": "Sun, 29 Nov 2026 12:20:48 +0000",
       "first_seen": "2026-11-29T17:33:30.888320+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15739,7 +16026,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our…",
       "posted_date": "Sun, 29 Nov 2026 12:00:48 +0000",
       "first_seen": "2026-11-29T17:33:30.888320+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15757,7 +16044,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our…",
       "posted_date": "Sun, 29 Nov 2026 11:40:48 +0000",
       "first_seen": "2026-11-29T17:33:30.888320+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15775,133 +16062,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: United States URL: https://www.playlab.ai About Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an…",
       "posted_date": "Sun, 29 Nov 2026 09:00:54 +0000",
       "first_seen": "2026-11-29T17:33:30.888320+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/glean-platform-security-engineer",
-      "title": "Glean: Platform Security Engineer",
-      "company": "Glean",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Remote - US About Glean: &nbsp; Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI…",
-      "posted_date": "Sun, 29 Nov 2026 06:03:03 +0000",
-      "first_seen": "2026-11-29T08:30:04.960301+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
-      "title": "Airbnb: Staff Software Engineer, Cloud Infrastructure",
-      "company": "Airbnb",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Remote, USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost…",
-      "posted_date": "Sun, 29 Nov 2026 06:03:03 +0000",
-      "first_seen": "2026-11-29T08:30:04.960301+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos",
-      "title": "Airbnb: Staff Data Scientist - Martech Platform (ML/Algos)",
-      "company": "Airbnb",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost…",
-      "posted_date": "Sun, 29 Nov 2026 06:02:58 +0000",
-      "first_seen": "2026-11-29T08:30:04.960301+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-banking-and-capital-markets-fins",
-      "title": "Databricks: Solutions Architect - Banking and Capital Markets (FINS)",
-      "company": "Databricks",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-banking-and-capital-markets-fins?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: New Jersey; New York City, New York; Remote - New York Solutions Architect (L5) FEQ128R41 The Role As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture…",
-      "posted_date": "Sun, 29 Nov 2026 06:02:32 +0000",
-      "first_seen": "2026-11-29T08:30:04.960301+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3",
-      "title": "Twilio: Machine Learning Engineer (L3)",
-      "company": "Twilio",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Remote - India Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp;…",
-      "posted_date": "Sun, 29 Nov 2026 06:02:32 +0000",
-      "first_seen": "2026-11-29T08:30:04.960301+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services",
-      "title": "Rubrik Job Board: Services Engineering Leader, Professional Services",
-      "company": "Rubrik Job Board",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: USA , Remote About the Role Rubrik is seeking an innovative and strategic Services Engineering Leader to lead the lifecycle development of new Professional Services offerings. In this key leadership role,…",
-      "posted_date": "Sun, 29 Nov 2026 06:02:32 +0000",
-      "first_seen": "2026-11-29T08:30:04.960301+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads",
-      "title": "OKX: Senior AI Creative Innovator (Paid Ads)",
-      "company": "OKX",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Remote Roles - APAC &nbsp; Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the…",
-      "posted_date": "Sun, 29 Nov 2026 06:01:44 +0000",
-      "first_seen": "2026-11-29T08:30:04.960301+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15919,7 +16080,7 @@ window.JOB_DATA = {
       "excerpt": "I&#x27;m hiring a Head of Software Engineering! In the last year we have: &gt;Scaled from $100k - $30M+ run rate &gt;Scaled from 0 to 75 people &gt;Sold to over 600 manufacturers &gt;Scaled from 4,000 to 75,000 sqft…",
       "posted_date": "",
       "first_seen": "2026-11-26T14:52:38.984626+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15937,7 +16098,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-11-25T12:24:58.385662+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -15955,169 +16116,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-11-24T17:20:57.339433+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:FCM - Dedicated Corporate Travel Consultant (CAP Team) - Remote, USA",
-      "title": "FCM - Dedicated Corporate Travel Consultant (CAP Team) - Remote, USA",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Corporate-Travel-Consultant Corporate-Travel-Agent Travel-Consultant Travel-and-Expense-Management-Specialist Travel-Booking-Specialist Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$28 – $28",
-      "employment_type": "Full Time",
-      "excerpt": "Dedicated Corporate Travel Consultant (CAP Team) FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
-      "posted_date": "",
-      "first_seen": "2026-11-23T21:03:13.471952+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:FCM - Assistant Team Leader (ECC Team) - Remote, USA",
-      "title": "FCM - Assistant Team Leader (ECC Team) - Remote, USA",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Assistant-Team-Leader Corporate-Travel-Supervisor Corporate-Travel-Specialist Team-Lead-Travel-Industry Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$31 – $31",
-      "employment_type": "Full Time",
-      "excerpt": "Assistant Team Leader (ECC Team) FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
-      "posted_date": "",
-      "first_seen": "2026-11-23T21:03:13.471952+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:FCM - Corporate Travel Consultant (Philadelphia Team) - USA",
-      "title": "FCM - Corporate Travel Consultant (Philadelphia Team) - USA",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Corporate-Travel-Consultant Travel-Consultant Travel-Coordinator Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$60k – $67k",
-      "employment_type": "Full Time",
-      "excerpt": "Corporate Travel Consultant (Philadelphia Team) FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
-      "posted_date": "",
-      "first_seen": "2026-11-23T21:03:13.471952+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:FCM - Corporate Travel Consultant (Truist Team) - Remote, USA",
-      "title": "FCM - Corporate Travel Consultant (Truist Team) - Remote, USA",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Travel-Consultant Corporate-Travel-Consultant Corporate-Travel-Agent Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$28 – $28",
-      "employment_type": "Full Time",
-      "excerpt": "Corporate Travel Consultant (Truist Team) FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
-      "posted_date": "",
-      "first_seen": "2026-11-23T21:03:13.471952+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:FCM - Corporate Travel Consultant (T.Rowe Price Team) - Remote, USA",
-      "title": "FCM - Corporate Travel Consultant (T.Rowe Price Team) - Remote, USA",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Travel-Consultant Corporate-Travel-Consultant Corporate-Travel-Agent Corporate-Travel-Manager Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$60k – $67k",
-      "employment_type": "Full Time",
-      "excerpt": "Corporate Travel Consultant (T. Rowe Price Team) FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
-      "posted_date": "",
-      "first_seen": "2026-11-23T21:03:13.471952+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:FCM - Corporate Travel Consultant (Parexel Team) - Remote, USA",
-      "title": "FCM - Corporate Travel Consultant (Parexel Team) - Remote, USA",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Corporate-Travel-Consultant Corporate-Travel-Agent Travel-Consultant Travel-Specialist Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$60k – $67k",
-      "employment_type": "Full Time",
-      "excerpt": "Corporate Travel Consultant (Parexel Team) FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
-      "posted_date": "",
-      "first_seen": "2026-11-23T21:03:13.471952+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:FCM - Corporate Travel Consultant (SFO Team) - USA",
-      "title": "FCM - Corporate Travel Consultant (SFO Team) - USA",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Corporate-Travel-Consultant Travel-Consultant Corporate-Travel-Agent Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$60k – $67k",
-      "employment_type": "Full Time",
-      "excerpt": "Corporate Travel Consultant - SFO Team FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
-      "posted_date": "",
-      "first_seen": "2026-11-23T21:03:13.471952+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:FCM - Corporate Travel Consultant (Chicago Team) - USA",
-      "title": "FCM - Corporate Travel Consultant (Chicago Team) - USA",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Travel-Consultant Corporate-Travel-Consultant Corporate-Travel-Agent Business-Travel-Consultant Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$60k – $67k",
-      "employment_type": "Full Time",
-      "excerpt": "Corporate Travel Consultant - Chicago Team FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
-      "posted_date": "",
-      "first_seen": "2026-11-23T21:03:13.471952+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:FCM - Corporate Travel Consultant (Marlboro Team) - USA",
-      "title": "FCM - Corporate Travel Consultant (Marlboro Team) - USA",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Corporate-Travel-Consultant Corporate-Travel-Agent Travel-Consultant Business-Travel-Consultant Travel-Reservation-Agent Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$60k – $67k",
-      "employment_type": "Full Time",
-      "excerpt": "Corporate Travel Consultant - Marlboro Team FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
-      "posted_date": "",
-      "first_seen": "2026-11-23T21:03:13.471952+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16135,7 +16134,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-11-23T21:03:13.471952+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16153,7 +16152,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-11-23T08:47:06.054769+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16171,7 +16170,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-11-21T22:56:53.695179+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16189,7 +16188,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-11-18T12:51:15.841281+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16207,7 +16206,7 @@ window.JOB_DATA = {
       "excerpt": "We ran an intern expo last summer to help students get jobs for 2027 (and help our companies hire!) and we nerded out with software. We built lookbooks, AI-powered matching, 15-minute speed interviews and a ton more --…",
       "posted_date": "",
       "first_seen": "2026-11-17T21:40:23.843617+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16225,7 +16224,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: New York City URL: https://sanctuary.computer We are hiring a Head of Technology for the garden3d creative collective, to lead engineering at Sanctuary Computer and garden3d in the era of agentic computer…",
       "posted_date": "Mon, 16 Nov 2026 15:09:29 +0000",
       "first_seen": "2026-11-16T20:09:55.627254+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16243,7 +16242,7 @@ window.JOB_DATA = {
       "excerpt": "",
       "posted_date": "",
       "first_seen": "2026-11-13T21:51:33.646994+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16261,7 +16260,7 @@ window.JOB_DATA = {
       "excerpt": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff! Tired of traditional jobs that expect you to build your life around a fixed schedule? At ShyftOff, we believe work should fit into your life, not…",
       "posted_date": "2026-12-11T00:45:48",
       "first_seen": "2026-11-12T17:28:28.087686+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16279,7 +16278,7 @@ window.JOB_DATA = {
       "excerpt": "Job Title: Patient Care Advocate Job Location: Remote About Us: We are a dedicated team focused on improving access to affordable prescription medications for patients. By partnering with insurance companies, healthcare…",
       "posted_date": "2026-12-05T15:00:35",
       "first_seen": "2026-11-07T13:52:39.447414+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16297,7 +16296,7 @@ window.JOB_DATA = {
       "excerpt": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health.…",
       "posted_date": "2026-11-29T18:56:57",
       "first_seen": "2026-10-31T09:27:38.145428+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Frontend",
         "Backend",
@@ -16305,93 +16304,40 @@ window.JOB_DATA = {
       ]
     },
     {
-      "id": "himalayas:samsara:Sales Director, Mid-Market",
-      "title": "Sales Director, Mid-Market",
-      "company": "Samsara",
-      "location": "Canada",
-      "url": "https://himalayas.app/jobs/samsara",
-      "tags": "Sales-Director Mid-Market-Sales-Director SaaS-Sales-Director Director Full Time",
-      "source": "Himalayas",
-      "salary": "CAD 341k – CAD 409k",
-      "employment_type": "Full Time",
-      "excerpt": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop…",
-      "posted_date": "",
-      "first_seen": "2026-10-01T05:16:11.973154+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:FCM - Corporate Travel Consultant (Sandia) - Remote, USA",
-      "title": "FCM - Corporate Travel Consultant (Sandia) - Remote, USA",
-      "company": "Flight Centre Travel Group",
+      "id": "himalayas:group-o:Customer Service Representative",
+      "title": "Customer Service Representative",
+      "company": "Group O",
       "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Corporate-Travel-Consultant Corporate-Travel-Agent Travel-Consultant Travel-Operations-Specialist Mid-level Full Time",
+      "url": "https://himalayas.app/jobs/group-o",
+      "tags": "Customer-Service Call-Center-Representative Customer-Support-Representative Customer-Service-Associate Entry-level Full Time",
       "source": "Himalayas",
-      "salary": "$60k – $67k",
+      "salary": "$16 – $16",
       "employment_type": "Full Time",
-      "excerpt": "Corporate Travel Consultant (Sandia Team) FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
+      "excerpt": "Group O is seeking a Call Center Customer Service Representative responsible for efficient and courteous responses to customer questions and concerns.",
       "posted_date": "",
-      "first_seen": "2026-09-10T18:14:08.376753+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:codekeeper:Sales Representative",
-      "title": "Sales Representative",
-      "company": "Codekeeper",
-      "location": "South Africa",
-      "url": "https://himalayas.app/jobs/codekeeper",
-      "tags": "Sales SaaS-Sales-Representative Inside-Sales-Representative Account-Executive Entry-level Full Time",
-      "source": "Himalayas",
-      "salary": "$10k – $100k",
-      "employment_type": "Full Time",
-      "excerpt": "Sales Representative Are you a tech-savvy sales professional who lives and breathes modern web SaaS?",
-      "posted_date": "",
-      "first_seen": "2026-09-06T09:13:39.146484+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "first_seen": "2026-09-25T18:23:55.867863+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Junior"
       ]
     },
     {
-      "id": "himalayas:fctgcareers:FCM - Corporate Travel Consultant (Warwick Team) - USA",
-      "title": "FCM - Corporate Travel Consultant (Warwick Team) - USA",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Corporate-Travel-Consultant Travel-Consultant Corporate-Travel-Agent Mid-level Full Time",
+      "id": "himalayas:sezzle:Senior Software Engineer (Chile)",
+      "title": "Senior Software Engineer (Chile)",
+      "company": "Sezzle",
+      "location": "Chile",
+      "url": "https://himalayas.app/jobs/sezzle",
+      "tags": "Software-Engineer Backend-Engineer Full-Stack-Developer Golang-Developer Senior Full Time",
       "source": "Himalayas",
-      "salary": "$60k – $67k",
+      "salary": "$5k – $10k",
       "employment_type": "Full Time",
-      "excerpt": "Corporate Travel Consultant (Warwick Team) FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
+      "excerpt": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments,…",
       "posted_date": "",
-      "first_seen": "2026-08-18T13:48:09.568200+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "first_seen": "2026-08-19T20:34:11.008443+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "himalayas:fctgcareers:FCM - Corporate Travel Consultant (Bechtel) - Remote, USA",
-      "title": "FCM - Corporate Travel Consultant (Bechtel) - Remote, USA",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "url": "https://himalayas.app/jobs/fctgcareers",
-      "tags": "Corporate-Travel-Consultant Travel-Consultant Corporate-Travel-Agent Mid-level Full Time",
-      "source": "Himalayas",
-      "salary": "$28 – $28",
-      "employment_type": "Full Time",
-      "excerpt": "Corporate Travel Consultant (Bechtel Team) FCM takes a holistic approach to corporate travel, specializing in managing national and global travel programs for medium and large businesses.",
-      "posted_date": "",
-      "first_seen": "2026-08-10T08:43:06.732168+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
+        "Backend",
+        "Full Stack"
       ]
     },
     {
@@ -16407,7 +16353,7 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: Australia URL: http://yooli.co Job description We are seeking a highly skilled Senior Software Engineer to join our team and contribute to the transformative tech evolution in healthcare.&nbsp; This…",
       "posted_date": "Wed, 05 Aug 2026 05:52:46 +0000",
       "first_seen": "2026-08-05T08:44:06.903719+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16425,9 +16371,28 @@ window.JOB_DATA = {
       "excerpt": "Role Title: Military Operations & IHL Expert Role Type: Contractor Location: Remote micro1 is engaging Military Operations & IHL Experts to contribute to a prominent defense-policy and humanitarian-law project.",
       "posted_date": "",
       "first_seen": "2026-08-04T15:27:02.734508+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
+      ]
+    },
+    {
+      "id": "himalayas:sezzle:Senior Software Engineer (Mexico)",
+      "title": "Senior Software Engineer (Mexico)",
+      "company": "Sezzle",
+      "location": "Mexico",
+      "url": "https://himalayas.app/jobs/sezzle",
+      "tags": "Software-Engineer Backend-Engineer Full-Stack-Developer Software-Architect Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$5k – $10k",
+      "employment_type": "Full Time",
+      "excerpt": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments,…",
+      "posted_date": "",
+      "first_seen": "2026-07-21T23:01:47.930880+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend",
+        "Full Stack"
       ]
     },
     {
@@ -16443,7 +16408,7 @@ window.JOB_DATA = {
       "excerpt": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive,…",
       "posted_date": "2026-12-07T01:10:52",
       "first_seen": "2026-07-09T11:15:34.875646+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16461,9 +16426,46 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: NYC and TLV URL: http://a.team/ai-jobs?utm_source=wwr&amp;utm_medium=post&amp;utm_campaign=wwrai Senior Independent AI Engineer / Architect Remote | Americas, Europe, or Israel Most AI engineers can find…",
       "posted_date": "Sun, 16 Jun 2024 18:08:52 +0000",
       "first_seen": "2026-06-01T16:44:31.953223+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
+      ]
+    },
+    {
+      "id": "himalayas:group-o:Bilingual Customer Service Representative",
+      "title": "Bilingual Customer Service Representative",
+      "company": "Group O",
+      "location": "United States",
+      "url": "https://himalayas.app/jobs/group-o",
+      "tags": "Customer-Service Call-Center-Representative Customer-Support-Representative Bilingual-Customer-Service-Representative Entry-level Full Time",
+      "source": "Himalayas",
+      "salary": "$17 – $17",
+      "employment_type": "Full Time",
+      "excerpt": "Group O is seeking a Bilingual (English/Spanish) Call Center Customer Service Representative responsible for efficient and courteous responses to customer questions and concerns.",
+      "posted_date": "",
+      "first_seen": "2026-05-28T18:15:45.504122+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Junior"
+      ]
+    },
+    {
+      "id": "himalayas:sezzle:Senior Software Engineer (Brazil)",
+      "title": "Senior Software Engineer (Brazil)",
+      "company": "Sezzle",
+      "location": "Brazil",
+      "url": "https://himalayas.app/jobs/sezzle",
+      "tags": "Software-Engineer Backend-Engineer Full-Stack-Engineer Golang-Developer Software-Architect Senior Full Time",
+      "source": "Himalayas",
+      "salary": "$5k – $10k",
+      "employment_type": "Full Time",
+      "excerpt": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments,…",
+      "posted_date": "",
+      "first_seen": "2026-05-22T08:25:40.447027+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Backend",
+        "Full Stack"
       ]
     },
     {
@@ -16479,7 +16481,7 @@ window.JOB_DATA = {
       "excerpt": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and…",
       "posted_date": "2026-12-14T20:34:41",
       "first_seen": "2026-05-11T04:50:07.297735+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Full Stack"
       ]
@@ -16497,7 +16499,7 @@ window.JOB_DATA = {
       "excerpt": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This…",
       "posted_date": "2026-12-11T20:18:13",
       "first_seen": "2026-05-11T04:50:07.297735+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Frontend"
       ]
@@ -16515,7 +16517,7 @@ window.JOB_DATA = {
       "excerpt": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while…",
       "posted_date": "2026-12-08T21:48:02",
       "first_seen": "2026-05-11T04:50:07.297735+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16533,7 +16535,7 @@ window.JOB_DATA = {
       "excerpt": "Our organization is seeking content writers to create articles and blog posts on a variety of topics. The rate of pay is $20 per 100 words (this comes out to approximately $100 per article or $50 per hour). Some topics…",
       "posted_date": "2026-12-04T16:53:08",
       "first_seen": "2026-05-11T04:50:07.297735+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16551,25 +16553,7 @@ window.JOB_DATA = {
       "excerpt": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a freelance, project-based writing role. The ideal candidate has…",
       "posted_date": "2026-12-02T20:02:27",
       "first_seen": "2026-05-11T04:50:07.297735+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
-      "categories": [
-        "Other"
-      ]
-    },
-    {
-      "id": "wwr:https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
-      "title": "Storetasker: Senior Shopify Developer (Remote + Flexible)",
-      "company": "Storetasker",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "tags": "",
-      "source": "WeWorkRemotely",
-      "salary": "",
-      "employment_type": "",
-      "excerpt": "Headquarters: Brooklyn, NY URL: https://resources.storetasker.com/become-an-expert?apply=true&amp;source=weworkremotely_best_2021 Shopify developers love to freelance with Storetasker. Endless, quality clients: from…",
-      "posted_date": "Mon, 13 May 2024 03:14:30 +0000",
-      "first_seen": "2026-05-11T04:50:07.297735+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
@@ -16587,7 +16571,25 @@ window.JOB_DATA = {
       "excerpt": "Headquarters: NYC and TLV URL: https://build.a.team/wwrfastrackreferral Imagine choosing your projects, collaborating with the best, and keeping every dollar you earn. At A·Team, we’ve turned this vision into reality…",
       "posted_date": "Sun, 16 Jun 2024 17:30:51 +0000",
       "first_seen": "2026-05-11T04:50:07.297735+00:00",
-      "last_seen": "2026-12-29T00:53:07.112102+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
+      "title": "Storetasker: Senior Shopify Developer (Remote + Flexible)",
+      "company": "Storetasker",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "tags": "",
+      "source": "WeWorkRemotely",
+      "salary": "",
+      "employment_type": "",
+      "excerpt": "Headquarters: Brooklyn, NY URL: https://resources.storetasker.com/become-an-expert?apply=true&amp;source=weworkremotely_best_2021 Shopify developers love to freelance with Storetasker. Endless, quality clients: from…",
+      "posted_date": "Mon, 13 May 2024 03:14:30 +0000",
+      "first_seen": "2026-05-11T04:50:07.297735+00:00",
+      "last_seen": "2026-12-29T07:58:48.041757+00:00",
       "categories": [
         "Other"
       ]
