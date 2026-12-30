@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-29T22:38:00.371172+00:00",
-  "total_jobs": 913,
-  "live_count": 913,
+  "last_updated": "2026-12-30T03:20:47.212349+00:00",
+  "total_jobs": 914,
+  "live_count": 914,
   "retained_count": 0,
   "retention_hours": 10,
   "sources": {
@@ -10,8 +10,8 @@
       "matched": 10
     },
     "WeWorkRemotely": {
-      "scanned": 323,
-      "matched": 323
+      "scanned": 324,
+      "matched": 324
     },
     "Arbeitnow": {
       "scanned": 300,
